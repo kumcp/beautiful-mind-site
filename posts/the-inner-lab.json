@@ -1,0 +1,544 @@
+{
+  "posts": [
+    {
+      "id": "psy",
+      "parent": "root",
+      "order": 35,
+      "color": "psy",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The Inner Lab",
+        "tease": "Psychology",
+        "key": "Your mind runs experiments on you every day. These are the results.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Phòng thí nghiệm bên trong",
+        "tease": "Tâm lý học",
+        "key": "Tâm trí bạn làm thí nghiệm trên chính bạn mỗi ngày. Đây là kết quả.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-t-cases",
+      "parent": "psy",
+      "order": 36,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Strange cases",
+        "tease": "When normal people act strangely",
+        "key": "Ordinary people, ordinary places, oddly predictable behaviour.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Những trường hợp kỳ lạ",
+        "tease": "Khi người bình thường hành xử kỳ lạ",
+        "key": "Người bình thường, nơi chốn bình thường, hành vi dễ đoán đến lạ.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-bystander",
+      "parent": "psy-t-cases",
+      "order": 39,
+      "color": "",
+      "related": [
+        "soc-loafing",
+        "soc-freeride"
+      ],
+      "sources": [
+        {
+          "label": "Darley & Latané (1968), Bystander intervention in emergencies",
+          "url": "https://doi.org/10.1037/h0025589"
+        },
+        {
+          "label": "Philpot et al. (2019), Would I be helped? Cross-national CCTV footage, American Psychologist",
+          "url": "https://doi.org/10.1037/amp0000469"
+        }
+      ],
+      "en": {
+        "title": "Why a crowd doesn't help",
+        "tease": "Is help less likely when more people are watching?",
+        "key": "In a crowd, each person waits for someone else to act. Yet real-world footage shows that, most of the time, someone does.",
+        "body": "## The idea\nIn 1968, John Darley and Bibb Latané staged an emergency: a participant heard, over an intercom, another student having a seizure. When people believed they were the only listener, **85%** went to help before the recording ended. When they believed four others were also listening, only **31%** did.\n\n## In your day\n- A car alarm blares in a car park and nobody even looks up.\n- A group chat asks \"can someone check this?\" and fifty people read it. Nobody replies.\n\n## Why it works this way\nTwo forces. **Diffusion of responsibility**: the more people present, the smaller each person's share of duty feels. **Pluralistic ignorance**: everyone looks calm, because everyone is checking whether the others look worried, so the situation seems less serious than it is.\n\n## But wait\nThe story behind the research, the 1964 murder of Kitty Genovese with \"38 silent witnesses\", was later shown to be badly exaggerated. And a 2019 study of CCTV footage of 219 real public conflicts in three countries found that **in 9 out of 10 cases at least one bystander intervened**, and more bystanders made help *more* likely overall. Each individual may hesitate, but crowds often contain a helper.\n\n## Try this\nIf you need help in public, **point at one person**: \"You, in the blue jacket, please call an ambulance.\" It breaks the diffusion instantly. In a team, assign one owner to every task instead of \"someone\".",
+        "stat": "85% → 31%",
+        "statLabel": "people who helped quickly when alone, versus with four other 'witnesses' (1968)"
+      },
+      "vi": {
+        "title": "Vì sao đám đông không giúp",
+        "tease": "Có phải càng nhiều người nhìn thì càng ít ai giúp?",
+        "key": "Trong đám đông, mỗi người chờ người khác hành động. Thế nhưng video ngoài đời thực cho thấy, phần lớn thời gian, vẫn có người ra tay.",
+        "body": "## Ý tưởng\nNăm 1968, John Darley và Bibb Latané dàn dựng một tình huống khẩn cấp: người tham gia nghe qua bộ đàm một sinh viên khác lên cơn co giật. Khi tin rằng mình là người nghe duy nhất, **85%** đi giúp trước khi đoạn ghi âm kết thúc. Khi tin rằng có bốn người khác cũng đang nghe, chỉ **31%** làm vậy.\n\n## Trong đời thường\n- Còi báo động xe kêu inh ỏi trong bãi đỗ và không ai thèm ngẩng lên.\n- Một nhóm chat hỏi \"ai kiểm tra giúp cái này được không?\" và năm mươi người đọc. Không ai trả lời.\n\n## Vì sao lại như vậy\nHai lực tác động. **Khuếch tán trách nhiệm**: càng đông người, phần trách nhiệm của mỗi người càng có vẻ nhỏ. **Sự ngộ nhận tập thể**: ai cũng trông bình tĩnh, vì ai cũng đang xem người khác có lo không, nên tình huống có vẻ ít nghiêm trọng hơn thực tế.\n\n## Nhưng khoan đã\nCâu chuyện đằng sau nghiên cứu, vụ sát hại Kitty Genovese năm 1964 với \"38 nhân chứng im lặng\", về sau được chứng minh là bị phóng đại nặng. Và một nghiên cứu năm 2019 phân tích camera an ninh của 219 vụ xung đột nơi công cộng ở ba quốc gia cho thấy **trong 9/10 trường hợp có ít nhất một người đứng xem can thiệp**, và nhìn chung đông người thì khả năng được giúp *cao hơn*. Mỗi cá nhân có thể chần chừ, nhưng đám đông thường có một người giúp.\n\n## Thử ngay\nNếu bạn cần giúp nơi công cộng, hãy **chỉ vào một người**: \"Anh áo khoác xanh, gọi cấp cứu giúp tôi.\" Nó phá vỡ sự khuếch tán ngay lập tức. Trong một nhóm, hãy giao mỗi việc cho một người chịu trách nhiệm thay vì \"ai đó\".",
+        "stat": "",
+        "statLabel": "số người giúp nhanh khi ở một mình, so với khi có bốn 'nhân chứng' khác (1968)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-spotlight",
+      "parent": "psy-t-cases",
+      "order": 40,
+      "color": "",
+      "related": [
+        "hb-bits",
+        "mh-anxiety"
+      ],
+      "sources": [
+        {
+          "label": "Gilovich, Medvec & Savitsky (2000), The spotlight effect in social judgment",
+          "url": "https://doi.org/10.1037/0022-3514.78.2.211"
+        }
+      ],
+      "en": {
+        "title": "Nobody is watching (as much as you think)",
+        "tease": "How many people really noticed your mistake?",
+        "key": "We feel as if a spotlight follows us. In reality, other people notice us about half as much as we imagine.",
+        "body": "## The idea\nThomas Gilovich and colleagues asked students to walk into a room wearing a T-shirt with a large picture of the singer Barry Manilow, which in that crowd was embarrassing. The wearers guessed that about **half** the room noticed. In fact, only about **a quarter** did. They called it the **spotlight effect**.\n\n## In your day\n- You stumble over a word in a presentation and replay it all evening. The audience forgot it within seconds.\n- A bad hair day feels like world news. Most people are busy worrying about their own hair.\n\n## Why it works this way\nYou are the centre of your own experience, so your own details feel huge. It is hard to step outside that view and see how small a part you play in everyone else's attention, which, remember, runs at about ten bits per second.\n\n## But wait\nThe effect has a flip side: people also underestimate how much others notice their *good* contributions. And in small, close groups, people do notice more. The spotlight is dimmer, not off.\n\n## Try this\nBefore a social risk, ask: **\"How much time did I spend last week thinking about someone else's small mistake?\"** Probably close to none. That is roughly how much they will spend on yours.",
+        "stat": "50% vs 23%",
+        "statLabel": "how many people students thought noticed their embarrassing T-shirt, versus how many did"
+      },
+      "vi": {
+        "title": "Chẳng ai nhìn bạn (nhiều như bạn nghĩ)",
+        "tease": "Thật ra có bao nhiêu người để ý lỗi của bạn?",
+        "key": "Ta cảm thấy như có một chiếc đèn sân khấu đi theo mình. Thực tế, người khác để ý tới ta chỉ khoảng một nửa so với ta tưởng.",
+        "body": "## Ý tưởng\nThomas Gilovich và cộng sự nhờ sinh viên bước vào phòng mặc chiếc áo phông in hình lớn ca sĩ Barry Manilow, thứ mà với đám đông đó là đáng ngượng. Người mặc đoán khoảng **một nửa** căn phòng để ý. Thực tế, chỉ khoảng **một phần tư**. Họ gọi đó là **hiệu ứng đèn sân khấu**.\n\n## Trong đời thường\n- Bạn vấp một chữ khi thuyết trình và nghĩ lại cả buổi tối. Khán giả quên nó sau vài giây.\n- Một ngày tóc xấu có cảm giác như tin thời sự. Phần lớn mọi người bận lo tóc của chính họ.\n\n## Vì sao lại như vậy\nBạn là trung tâm trải nghiệm của chính mình, nên chi tiết của bạn có vẻ khổng lồ. Thật khó bước ra khỏi góc nhìn đó để thấy mình chiếm phần nhỏ thế nào trong sự chú ý của người khác, thứ mà, nhớ nhé, chỉ chạy khoảng mười bit mỗi giây.\n\n## Nhưng khoan đã\nHiệu ứng này có mặt trái: người ta cũng đánh giá thấp mức độ người khác để ý những đóng góp *tốt* của mình. Và trong những nhóm nhỏ, thân thiết, người ta để ý nhiều hơn. Đèn mờ hơn, chứ không tắt.\n\n## Thử ngay\nTrước một rủi ro xã hội, hãy hỏi: **\"Tuần trước mình dành bao nhiêu thời gian nghĩ về lỗi nhỏ của người khác?\"** Có lẽ gần như không. Đó cũng là khoảng thời gian họ sẽ dành cho lỗi của bạn.",
+        "stat": "50% so với 23%",
+        "statLabel": "số người sinh viên nghĩ đã để ý chiếc áo phông đáng ngượng, so với số người thực sự để ý"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-sunk",
+      "parent": "psy-t-cases",
+      "order": 41,
+      "color": "",
+      "related": [
+        "hb-belief",
+        "soc-pareto"
+      ],
+      "sources": [
+        {
+          "label": "Arkes & Blumer (1985), The psychology of sunk cost",
+          "url": "https://doi.org/10.1016/0749-5978(85)90049-4"
+        },
+        {
+          "label": "Kahneman & Tversky (1979), Prospect theory",
+          "url": "https://doi.org/10.2307/1914185"
+        }
+      ],
+      "en": {
+        "title": "Why we finish bad films",
+        "tease": "Why is it so hard to walk away?",
+        "key": "Money, time or love already spent cannot be recovered, yet it pulls us forward. The sunk cost trap feels like loyalty but works like a leash.",
+        "body": "## The idea\nIn 1985, Hal Arkes and Catherine Blumer sold season tickets for a theatre at three prices, assigned at random. People who paid **full price** went to more plays in the first half of the season than those who got discounts. Same plays, same people. The only difference was what they had already paid.\n\n## In your day\n- Finishing a meal you dislike because \"I paid for it\".\n- Staying in a project, a course or a relationship because \"I've already put in three years\".\n- Keeping an old, unreliable car because you just spent money on repairs.\n\n## Why it works this way\nWalking away feels like admitting the past investment was wasted, and that hurts. We also want to look consistent to others. Loss aversion (losses feel roughly twice as strong as equal gains, according to Kahneman and Tversky's work) makes \"cutting losses\" feel like losing twice.\n\n## But wait\nPersistence is not always a bias. Some things, like learning an instrument, only pay off after a long, dull middle. The question is whether the *future* looks worth it, not whether the past was expensive.\n\n## Try this\nAsk the **fresh start question**: \"If I were starting today, with what I know now, would I choose this?\" If the answer is no, the past investment is not a reason to continue. It is only a reason it hurts to stop.",
+        "stat": "Full price",
+        "statLabel": "theatre-goers who paid it attended more plays than those given a random discount"
+      },
+      "vi": {
+        "title": "Vì sao ta xem hết phim dở",
+        "tease": "Vì sao bỏ đi lại khó đến vậy?",
+        "key": "Tiền bạc, thời gian hay tình cảm đã bỏ ra không thể lấy lại, nhưng chúng vẫn kéo ta đi tiếp. Bẫy chi phí chìm có cảm giác như lòng trung thành nhưng hoạt động như sợi xích.",
+        "body": "## Ý tưởng\nNăm 1985, Hal Arkes và Catherine Blumer bán vé cả mùa của một nhà hát với ba mức giá, chia ngẫu nhiên. Người trả **giá đầy đủ** đi xem nhiều vở hơn trong nửa đầu mùa so với người được giảm giá. Cùng vở diễn, cùng kiểu người. Khác biệt duy nhất là số tiền họ đã trả.\n\n## Trong đời thường\n- Ăn hết món mình không thích vì \"đã trả tiền rồi\".\n- Ở lại một dự án, một khóa học hay một mối quan hệ vì \"đã bỏ ra ba năm rồi\".\n- Giữ chiếc xe cũ hay hỏng vì vừa mới tốn tiền sửa.\n\n## Vì sao lại như vậy\nBỏ đi có cảm giác như thừa nhận khoản đầu tư quá khứ là lãng phí, và điều đó đau. Ta cũng muốn trông nhất quán trước người khác. Sự e ngại mất mát (mất cảm thấy nặng khoảng gấp đôi được, theo nghiên cứu của Kahneman và Tversky) khiến \"cắt lỗ\" có cảm giác như mất hai lần.\n\n## Nhưng khoan đã\nKiên trì không phải lúc nào cũng là thiên kiến. Có những thứ, như học một nhạc cụ, chỉ đền đáp sau một chặng giữa dài và tẻ nhạt. Câu hỏi là *tương lai* có đáng không, chứ không phải quá khứ có đắt không.\n\n## Thử ngay\nHãy hỏi **câu hỏi khởi đầu mới**: \"Nếu bắt đầu từ hôm nay, với những gì mình biết bây giờ, mình có chọn điều này không?\" Nếu câu trả lời là không, khoản đầu tư quá khứ không phải lý do để tiếp tục. Nó chỉ là lý do khiến việc dừng lại đau.",
+        "stat": "Giá đầy đủ",
+        "statLabel": "người mua vé nhà hát giá này đi xem nhiều vở hơn người được giảm giá ngẫu nhiên"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-t-train",
+      "parent": "psy",
+      "order": 37,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Training the mind",
+        "tease": "Can a brain be trained like a muscle?",
+        "key": "Your brain physically changes with what you do. The question is what you are training it for.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Rèn luyện tâm trí",
+        "tease": "Não có thể được tập như cơ bắp?",
+        "key": "Não bạn thay đổi về mặt vật lý theo những gì bạn làm. Câu hỏi là bạn đang tập nó để làm gì.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-plastic",
+      "parent": "psy-t-train",
+      "order": 42,
+      "color": "",
+      "related": [
+        "ai-frozen",
+        "vs-cowork"
+      ],
+      "sources": [
+        {
+          "label": "Maguire et al. (2000), Navigation-related structural change in the hippocampi of taxi drivers, PNAS",
+          "url": "https://doi.org/10.1073/pnas.070039597"
+        },
+        {
+          "label": "Woollett & Maguire (2011), Acquiring 'the Knowledge' of London's layout drives structural brain changes",
+          "url": "https://doi.org/10.1016/j.cub.2011.11.018"
+        }
+      ],
+      "en": {
+        "title": "The brain that rewires",
+        "tease": "Can a job change the shape of your brain?",
+        "key": "London taxi drivers who memorise the city grow a larger hippocampus. Your brain is shaped by what you repeatedly ask it to do.",
+        "body": "## The idea\nTo earn a licence, London taxi drivers learn \"The Knowledge\": around 25,000 streets and thousands of landmarks. Neuroscientist Eleanor Maguire scanned their brains. The rear part of their **hippocampus**, a region for spatial memory, was larger than in other people, and larger the longer they had driven.\n\n## In your day\n- After a few weeks typing on a new keyboard layout, your fingers \"know\" it without you.\n- Musicians who start young show measurable differences in brain areas for hearing and finger control.\n- Daily GPS use is linked to weaker spatial memory: the same plasticity, running the other way.\n\n## Why it works this way\nNeurons that fire together strengthen their connections. Paths that are used get faster; paths that are not used get pruned. The brain is constantly adjusting itself to the demands placed on it. This is **neuroplasticity**.\n\n## The evidence\nMaguire's 2000 study was cross-sectional, so it could have been that people with bigger hippocampi chose taxi driving. A follow-up (Woollett & Maguire, 2011) tracked trainees over four years: those who qualified showed grey-matter growth; those who failed did not.\n\n## But wait\nPlasticity has a cost. The taxi drivers were slightly worse at some other visual memory tasks. Brains trade, they don't just add. And plasticity slows with age, though it never stops.\n\n## Try this\nChoose one skill and give it daily, slightly-too-hard practice for eight weeks. Measure before and after. You are not just learning. You are re-wiring.",
+        "stat": "25,000 streets",
+        "statLabel": "roughly what London cab drivers memorise for 'The Knowledge'"
+      },
+      "vi": {
+        "title": "Bộ não tự đi dây lại",
+        "tease": "Một công việc có thể thay đổi hình dạng não bạn?",
+        "key": "Tài xế taxi London học thuộc cả thành phố có hồi hải mã lớn hơn. Não bạn được định hình bởi những gì bạn liên tục yêu cầu nó làm.",
+        "body": "## Ý tưởng\nĐể có giấy phép, tài xế taxi London phải học \"The Knowledge\": khoảng 25.000 con phố và hàng nghìn địa danh. Nhà thần kinh học Eleanor Maguire chụp não họ. Phần sau của **hồi hải mã**, vùng phụ trách trí nhớ không gian, lớn hơn ở người khác, và càng lớn khi họ lái xe càng lâu.\n\n## Trong đời thường\n- Sau vài tuần gõ trên một kiểu bàn phím mới, ngón tay bạn \"biết\" nó mà không cần bạn.\n- Người học nhạc từ nhỏ có những khác biệt đo được ở vùng não cho thính giác và điều khiển ngón tay.\n- Dùng GPS hằng ngày gắn với trí nhớ không gian kém hơn: cùng một tính dẻo, chạy theo chiều ngược lại.\n\n## Vì sao lại như vậy\nNơ-ron cùng phát xung thì kết nối giữa chúng mạnh lên. Lối nào được dùng thì nhanh hơn; lối không dùng bị cắt tỉa. Não liên tục tự điều chỉnh theo yêu cầu đặt lên nó. Đây là **tính dẻo thần kinh**.\n\n## Bằng chứng\nNghiên cứu năm 2000 của Maguire là nghiên cứu cắt ngang, nên có thể chính người có hồi hải mã lớn mới chọn nghề taxi. Một nghiên cứu tiếp theo (Woollett & Maguire, 2011) theo dõi học viên trong bốn năm: người thi đỗ có chất xám tăng; người trượt thì không.\n\n## Nhưng khoan đã\nTính dẻo có cái giá. Tài xế taxi kém hơn chút ở một số bài kiểm tra trí nhớ thị giác khác. Não đánh đổi, chứ không chỉ cộng thêm. Và tính dẻo chậm dần theo tuổi, dù không bao giờ dừng hẳn.\n\n## Thử ngay\nChọn một kỹ năng và tập mỗi ngày ở mức hơi quá sức trong tám tuần. Đo trước và sau. Bạn không chỉ đang học. Bạn đang đi dây lại.",
+        "stat": "25.000 con phố",
+        "statLabel": "khoảng số đường mà tài xế taxi London học thuộc cho kỳ thi 'The Knowledge'"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-learn",
+      "parent": "psy-plastic",
+      "order": 43,
+      "color": "",
+      "related": [
+        "ai-reversal",
+        "vs-cowork"
+      ],
+      "sources": [
+        {
+          "label": "Roediger & Karpicke (2006), Test-enhanced learning, Psychological Science",
+          "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x"
+        },
+        {
+          "label": "Cepeda et al. (2006), Distributed practice in verbal recall tasks: a review",
+          "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+        }
+      ],
+      "en": {
+        "title": "Learning that sticks",
+        "tease": "Why rereading your notes doesn't work",
+        "key": "Rereading feels productive but fades fast. Testing yourself feels harder, and that difficulty is exactly what makes learning last.",
+        "body": "## The idea\nHenry Roediger and Jeffrey Karpicke had students learn a text. One group read it four times. Another read it once and then practised recalling it three times. Five minutes later the rereaders did better. **One week later**, the self-testing group remembered about 61% versus 40%.\n\n## In your day\n- You recognise every slide when you reread them, then blank in the meeting when someone asks a question.\n- You know a route as a passenger but get lost when you have to drive it yourself.\n\n## Why it works this way\nRecognising something is easy, so it creates a feeling of fluency, an illusion of knowing. **Retrieving** it from memory is effortful, and every successful retrieval strengthens the path to it. Researchers call this a *desirable difficulty*.\n\n## Two companions\n- **Spacing**: review after a day, then a few days, then a week. Spread-out practice beats cramming.\n- **Interleaving**: mix different types of problems instead of doing ten of the same kind in a row.\n\n## But wait\nTesting works best with feedback: check the answer after you try. Testing yourself on things you never learned only makes you practise guessing.\n\n## Try this\nAfter any meeting, book or course, close it and write the three main points from memory. Then check. Ten minutes, and you will keep far more.",
+        "stat": "61% vs 40%",
+        "statLabel": "recalled after a week: students who tested themselves vs students who reread"
+      },
+      "vi": {
+        "title": "Học để nhớ lâu",
+        "tease": "Vì sao đọc lại ghi chép không hiệu quả?",
+        "key": "Đọc lại có cảm giác hiệu quả nhưng phai rất nhanh. Tự kiểm tra thì khó hơn, và chính cái khó đó khiến việc học bền lâu.",
+        "body": "## Ý tưởng\nHenry Roediger và Jeffrey Karpicke cho sinh viên học một bài đọc. Một nhóm đọc bốn lần. Nhóm kia đọc một lần rồi tập nhớ lại ba lần. Năm phút sau, nhóm đọc lại làm tốt hơn. **Một tuần sau**, nhóm tự kiểm tra nhớ được khoảng 61% so với 40%.\n\n## Trong đời thường\n- Bạn nhận ra mọi slide khi đọc lại, rồi đứng hình trong cuộc họp khi ai đó đặt câu hỏi.\n- Bạn biết đường khi ngồi ghế phụ nhưng lạc khi phải tự lái.\n\n## Vì sao lại như vậy\nNhận ra một thứ thì dễ, nên nó tạo cảm giác trôi chảy, một ảo tưởng rằng mình biết. **Truy xuất** nó từ trí nhớ thì tốn sức, và mỗi lần truy xuất thành công củng cố lối đi tới nó. Các nhà nghiên cứu gọi đây là *khó khăn đáng mong muốn*.\n\n## Hai người bạn đồng hành\n- **Giãn cách**: ôn sau một ngày, rồi vài ngày, rồi một tuần. Tập rải rác thắng học nhồi.\n- **Xen kẽ**: trộn các dạng bài khác nhau thay vì làm mười bài cùng một dạng liên tiếp.\n\n## Nhưng khoan đã\nTự kiểm tra hiệu quả nhất khi có phản hồi: thử xong thì xem đáp án. Tự kiểm tra những thứ chưa từng học chỉ khiến bạn tập đoán mò.\n\n## Thử ngay\nSau mỗi cuộc họp, cuốn sách hay khóa học, hãy gấp nó lại và viết ba ý chính theo trí nhớ. Rồi kiểm tra. Mười phút, và bạn sẽ giữ được nhiều hơn hẳn.",
+        "stat": "61% so với 40%",
+        "statLabel": "nhớ được sau một tuần: sinh viên tự kiểm tra so với sinh viên đọc lại"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-sleep",
+      "parent": "psy-learn",
+      "order": 44,
+      "color": "",
+      "related": [
+        "mys-dream",
+        "ai-frozen",
+        "mh-tools"
+      ],
+      "sources": [
+        {
+          "label": "Diekelmann & Born (2010), The memory function of sleep, Nature Reviews Neuroscience",
+          "url": "https://doi.org/10.1038/nrn2762"
+        },
+        {
+          "label": "Wilson & McNaughton (1994), Reactivation of hippocampal ensemble memories during sleep, Science",
+          "url": "https://doi.org/10.1126/science.8036517"
+        }
+      ],
+      "en": {
+        "title": "Sleep is part of studying",
+        "tease": "What does your brain do with the day while you sleep?",
+        "key": "During sleep the brain replays and sorts the day's learning. Cutting sleep to study more is like deleting half your notes.",
+        "body": "## The idea\nIn rats running a maze, researchers recorded \"place cells\" that fire at specific spots. During later sleep, the same cells fired again **in the same order**, compressed and faster: the brain was replaying the route. Similar replay is now seen in humans.\n\n## In your day\n- A tricky piano passage or a new game level feels easier the morning after.\n- An exam-week all-nighter feels productive, but the material is foggy two days later.\n\n## Why it works this way\nFollowing the *complementary learning systems* idea, the hippocampus records the day quickly, and during sleep it **replays** those memories to the cortex, where they are linked with older knowledge. Deep sleep seems to help facts; REM sleep may help emotional memories and creative connections.\n\n## The evidence\nA major review by Susanne Diekelmann and Jan Born (2010) gathered decades of studies: sleep after learning reliably improves memory compared with the same time awake.\n\n## But wait\nNot every study finds big effects, and the exact roles of different sleep stages are still debated. But no serious study finds that sleep *hurts* learning.\n\n## Try this\nStudy the hardest material in the evening and review it briefly the next morning. And treat a full night before an exam as part of the revision plan, not a break from it.",
+        "stat": "Replay",
+        "statLabel": "neurons re-fire the day's patterns during sleep, faster than in real life"
+      },
+      "vi": {
+        "title": "Ngủ cũng là một phần của học",
+        "tease": "Não làm gì với cả ngày của bạn khi bạn ngủ?",
+        "key": "Trong giấc ngủ, não phát lại và sắp xếp những gì học được trong ngày. Cắt giấc ngủ để học thêm giống như xóa đi một nửa ghi chép.",
+        "body": "## Ý tưởng\nỞ chuột chạy mê cung, các nhà nghiên cứu ghi lại \"tế bào vị trí\" phát xung ở những điểm cụ thể. Trong giấc ngủ sau đó, chính các tế bào ấy phát xung lại **theo đúng thứ tự**, được nén và nhanh hơn: não đang phát lại lộ trình. Hiện tượng phát lại tương tự nay đã được thấy ở người.\n\n## Trong đời thường\n- Một đoạn piano khó hay một màn game mới có vẻ dễ hơn vào sáng hôm sau.\n- Thức trắng đêm trước kỳ thi có cảm giác hiệu quả, nhưng hai ngày sau kiến thức mờ mịt.\n\n## Vì sao lại như vậy\nTheo ý tưởng *hệ thống học tập bổ trợ*, hồi hải mã ghi nhanh cả ngày, và trong giấc ngủ nó **phát lại** những ký ức đó cho vỏ não, nơi chúng được nối với kiến thức cũ. Giấc ngủ sâu có vẻ giúp ghi nhớ sự kiện; giấc ngủ REM có thể giúp ký ức cảm xúc và những liên kết sáng tạo.\n\n## Bằng chứng\nBài tổng quan lớn của Susanne Diekelmann và Jan Born (2010) gom hàng chục năm nghiên cứu: ngủ sau khi học cải thiện trí nhớ một cách đáng tin cậy so với thức cùng khoảng thời gian đó.\n\n## Nhưng khoan đã\nKhông phải nghiên cứu nào cũng thấy tác động lớn, và vai trò chính xác của từng giai đoạn ngủ vẫn còn tranh luận. Nhưng chưa có nghiên cứu nghiêm túc nào thấy ngủ *hại* việc học.\n\n## Thử ngay\nHọc phần khó nhất vào buổi tối và ôn nhanh vào sáng hôm sau. Và coi một đêm ngủ đủ trước kỳ thi là một phần kế hoạch ôn tập, không phải giờ nghỉ.",
+        "stat": "Phát lại",
+        "statLabel": "nơ-ron phát lại các mẫu hình của ngày trong lúc ngủ, nhanh hơn ngoài đời"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-practice",
+      "parent": "psy-t-train",
+      "order": 45,
+      "color": "",
+      "related": [
+        "ai-jagged",
+        "soc-luck"
+      ],
+      "sources": [
+        {
+          "label": "Macnamara, Hambrick & Oswald (2014), Deliberate practice and performance, Psychological Science",
+          "url": "https://doi.org/10.1177/0956797614535810"
+        },
+        {
+          "label": "Ericsson, Krampe & Tesch-Römer (1993), The role of deliberate practice",
+          "url": "https://doi.org/10.1037/0033-295X.100.3.363"
+        }
+      ],
+      "en": {
+        "title": "Practice is not the whole story",
+        "tease": "Is 10,000 hours really the magic number?",
+        "key": "Deliberate practice matters a lot in games and music, and much less in most jobs. Talent, timing and teaching fill the rest.",
+        "body": "## The idea\nThe \"10,000-hour rule\", popularised by Malcolm Gladwell, came from Anders Ericsson's study of violinists: the best had practised the most. The real message was about **deliberate practice**: focused, feedback-rich work on your weaknesses, not just hours.\n\n## In your day\n- Someone has \"20 years of experience\", which turns out to be one year repeated twenty times.\n- A friend who plays football every weekend doesn't improve. A friend who drills one weak skill with a coach does.\n\n## The evidence\nIn 2014, Brooke Macnamara and colleagues pooled 88 studies. Deliberate practice explained about **26%** of performance differences in games like chess, **21%** in music, **18%** in sports, **4%** in education, and **less than 1%** in professions. Practice matters, but less than the myth suggests, especially where tasks are less predictable.\n\n## Why it works this way\nPractice works best in \"kind\" environments with stable rules and clear feedback (chess, scales, free throws). In messy environments, such as management or sales, the rules shift and feedback is slow, so other factors weigh more: starting ability, quality of coaching, luck, and transfer from other experiences.\n\n## But wait\nThe low figure for professions partly reflects how hard it is to measure \"practice\" at work. It does not mean improvement at work is impossible. It means **hours alone** won't do it.\n\n## Try this\nTurn experience into practice: pick one skill, get specific feedback every week, and work on the part you are worst at, not the part you enjoy.",
+        "stat": "26% → <1%",
+        "statLabel": "of skill differences explained by practice, from games down to professions"
+      },
+      "vi": {
+        "title": "Luyện tập chưa phải là tất cả",
+        "tease": "10.000 giờ có thật là con số thần kỳ?",
+        "key": "Luyện tập có chủ đích quan trọng nhiều trong trò chơi và âm nhạc, và ít hơn hẳn trong phần lớn công việc. Tài năng, thời điểm và cách dạy lấp phần còn lại.",
+        "body": "## Ý tưởng\n\"Quy tắc 10.000 giờ\", được Malcolm Gladwell phổ biến, bắt nguồn từ nghiên cứu của Anders Ericsson về những người chơi violin: người giỏi nhất đã luyện nhiều nhất. Thông điệp thật nói về **luyện tập có chủ đích**: tập trung, có phản hồi, nhắm vào điểm yếu, chứ không chỉ là số giờ.\n\n## Trong đời thường\n- Một người có \"20 năm kinh nghiệm\", hóa ra là một năm lặp lại hai mươi lần.\n- Người bạn đá bóng mỗi cuối tuần không tiến bộ. Người bạn tập riêng một kỹ năng yếu cùng huấn luyện viên thì có.\n\n## Bằng chứng\nNăm 2014, Brooke Macnamara và cộng sự gộp 88 nghiên cứu. Luyện tập có chủ đích giải thích khoảng **26%** khác biệt về thành tích ở các trò chơi như cờ vua, **21%** ở âm nhạc, **18%** ở thể thao, **4%** ở giáo dục, và **dưới 1%** ở các nghề nghiệp. Luyện tập quan trọng, nhưng ít hơn huyền thoại, nhất là ở những việc khó đoán.\n\n## Vì sao lại như vậy\nLuyện tập hiệu quả nhất trong môi trường \"tử tế\", với luật ổn định và phản hồi rõ ràng (cờ vua, gam nhạc, ném phạt). Trong môi trường hỗn độn như quản lý hay bán hàng, luật thay đổi và phản hồi chậm, nên các yếu tố khác nặng ký hơn: năng lực ban đầu, chất lượng huấn luyện, may mắn, và sự chuyển giao từ những trải nghiệm khác.\n\n## Nhưng khoan đã\nCon số thấp ở các nghề một phần phản ánh việc rất khó đo \"luyện tập\" ở nơi làm việc. Nó không có nghĩa là không thể tiến bộ trong công việc. Nó có nghĩa là **chỉ có số giờ** thì không đủ.\n\n## Thử ngay\nBiến kinh nghiệm thành luyện tập: chọn một kỹ năng, nhận phản hồi cụ thể mỗi tuần, và tập phần bạn kém nhất, không phải phần bạn thích.",
+        "stat": "",
+        "statLabel": "sự khác biệt về kỹ năng được giải thích bởi luyện tập, từ trò chơi xuống tới các nghề nghiệp"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-attention",
+      "parent": "psy-t-train",
+      "order": 46,
+      "color": "",
+      "related": [
+        "hb-bits",
+        "mh-adhd",
+        "hb-optimize"
+      ],
+      "sources": [
+        {
+          "label": "Killingsworth & Gilbert (2010), A wandering mind is an unhappy mind, Science",
+          "url": "https://doi.org/10.1126/science.1192439"
+        },
+        {
+          "label": "Goyal et al. (2014), Meditation programs for psychological stress and well-being, JAMA Internal Medicine",
+          "url": "https://doi.org/10.1001/jamainternmed.2013.13018"
+        }
+      ],
+      "en": {
+        "title": "Training attention",
+        "tease": "Where does your mind go when you're not looking?",
+        "key": "Your mind wanders almost half the time, and a wandering mind tends to be a less happy one. Attention can be trained, a little at a time.",
+        "body": "## The idea\nMatthew Killingsworth and Daniel Gilbert built an app that pinged about 2,250 people at random moments: \"What are you doing? What are you thinking about? How happy are you?\" People's minds were wandering **47%** of the time, and they were generally less happy when wandering, even to pleasant topics.\n\n## In your day\n- You read a whole page and realise you absorbed nothing.\n- You arrive somewhere and can't remember the journey, because you spent it rehearsing an argument.\n\n## Why it works this way\nThe brain has a **default mode network** that switches on when tasks are undemanding. It is useful for planning and imagining, but it also loops through worries. Attention is the skill of noticing that you've drifted, and coming back.\n\n## The evidence\nA 2014 meta-analysis in *JAMA Internal Medicine* (Goyal et al.) found moderate evidence that meditation programmes improve anxiety, depression and pain. Effects on attention are real but modest, about what you'd expect from any trained skill.\n\n## But wait\nMind-wandering is not the enemy. It supports creativity and planning. The goal is choice: wander on purpose, focus on purpose.\n\n## Try this\nTwo minutes a day: focus on your breath, and each time your mind drifts, silently note \"thinking\" and return. The return is the repetition, like a muscle curl for attention.",
+        "stat": "47%",
+        "statLabel": "of waking hours spent thinking about something other than what we're doing"
+      },
+      "vi": {
+        "title": "Rèn luyện sự chú ý",
+        "tease": "Tâm trí bạn đi đâu khi bạn không để ý?",
+        "key": "Tâm trí bạn lang thang gần một nửa thời gian, và một tâm trí lang thang thường kém vui hơn. Sự chú ý có thể rèn luyện, từng chút một.",
+        "body": "## Ý tưởng\nMatthew Killingsworth và Daniel Gilbert làm một ứng dụng nhắn ngẫu nhiên cho khoảng 2.250 người: \"Bạn đang làm gì? Đang nghĩ gì? Vui đến mức nào?\" Tâm trí người ta lang thang **47%** thời gian, và họ thường kém vui hơn khi lang thang, kể cả khi nghĩ về điều dễ chịu.\n\n## Trong đời thường\n- Bạn đọc hết một trang và nhận ra chẳng đọng lại gì.\n- Bạn tới nơi mà không nhớ đường đi, vì cả quãng đường bận tập dượt một cuộc tranh cãi.\n\n## Vì sao lại như vậy\nNão có một **mạng lưới mặc định** bật lên khi việc đang làm không đòi hỏi nhiều. Nó hữu ích cho lập kế hoạch và tưởng tượng, nhưng cũng hay xoay vòng những nỗi lo. Chú ý là kỹ năng nhận ra mình đã trôi đi, và quay lại.\n\n## Bằng chứng\nMột phân tích tổng hợp năm 2014 trên *JAMA Internal Medicine* (Goyal và cộng sự) tìm thấy bằng chứng mức vừa rằng các chương trình thiền giúp cải thiện lo âu, trầm cảm và đau. Tác động lên sự chú ý là có thật nhưng khiêm tốn, như mọi kỹ năng được rèn luyện.\n\n## Nhưng khoan đã\nTâm trí lang thang không phải kẻ thù. Nó hỗ trợ sáng tạo và lập kế hoạch. Mục tiêu là được chọn: lang thang có chủ đích, tập trung có chủ đích.\n\n## Thử ngay\nHai phút mỗi ngày: tập trung vào hơi thở, và mỗi lần tâm trí trôi đi, thầm ghi nhận \"đang nghĩ\" rồi quay lại. Lần quay lại chính là một lần tập, như một lần co cơ cho sự chú ý.",
+        "stat": "",
+        "statLabel": "thời gian thức dành cho việc nghĩ về điều khác với việc đang làm"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-t-energy",
+      "parent": "psy",
+      "order": 38,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Mind energy and volume",
+        "tease": "How much can a mind hold, and why it gets tired",
+        "key": "Willpower, mental fatigue, memory space. Some of what you've heard is myth, and some is stranger than the myth.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Năng lượng và dung lượng tâm trí",
+        "tease": "Tâm trí chứa được bao nhiêu, và vì sao nó mệt",
+        "key": "Ý chí, mệt mỏi tinh thần, không gian trí nhớ. Một số điều bạn từng nghe là huyền thoại, và một số còn kỳ lạ hơn huyền thoại.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-willpower",
+      "parent": "psy-t-energy",
+      "order": 47,
+      "color": "",
+      "related": [
+        "hb-habit",
+        "psy-fatigue",
+        "mh-burnout"
+      ],
+      "sources": [
+        {
+          "label": "Hagger et al. (2016), A multilab preregistered replication of the ego-depletion effect",
+          "url": "https://doi.org/10.1177/1745691616652873"
+        },
+        {
+          "label": "Job, Dweck & Walton (2010), Ego depletion: is it all in your head?",
+          "url": "https://doi.org/10.1177/0956797610384745"
+        }
+      ],
+      "en": {
+        "title": "Is willpower a battery?",
+        "tease": "Can you really run out of self-control?",
+        "key": "The famous idea that willpower drains like a battery largely failed to replicate. How you think about your willpower seems to matter more.",
+        "body": "## The idea\nIn 1998, Roy Baumeister's lab reported that people who resisted warm cookies (eating radishes instead) gave up sooner on an impossible puzzle. The idea of **ego depletion**, willpower as a limited fuel, spread through books, offices and diets.\n\n## In your day\n- You eat well all day, then raid the fridge at night and blame your \"used-up\" willpower.\n- After a day of difficult conversations, you snap at someone at home.\n\n## The evidence\nIn 2016, **23 laboratories** ran the same pre-registered depletion experiment with over 2,000 participants. The average effect was close to zero. Meanwhile, Veronika Job, Carol Dweck and Greg Walton found that people who *believe* willpower is limited show more depletion than people who believe it is not.\n\n## Why it might work this way\nSelf-control may work less like fuel and more like **motivation and attention**: after effort, priorities shift towards rest and reward. That feels like \"running out\", but it's closer to the brain deciding the effort is no longer worth it.\n\n## But wait\nMental fatigue is real (see the next idea). The debate is about *why* it happens and whether a quick task really drains a reserve. Tiredness, hunger and stress certainly make self-control harder.\n\n## Try this\nDon't rely on willpower at all where you can avoid it. Design your environment: keep the biscuits out of sight, put the running shoes by the door. **Structure beats strength.**",
+        "stat": "23 labs",
+        "statLabel": "re-ran the classic willpower-depletion test and found almost no effect"
+      },
+      "vi": {
+        "title": "Ý chí có phải là cục pin?",
+        "tease": "Bạn có thật sự cạn kiệt tự chủ?",
+        "key": "Ý tưởng nổi tiếng rằng ý chí cạn dần như pin phần lớn đã thất bại khi được kiểm chứng lại. Cách bạn nghĩ về ý chí của mình có vẻ quan trọng hơn.",
+        "body": "## Ý tưởng\nNăm 1998, phòng thí nghiệm của Roy Baumeister báo cáo rằng người phải cưỡng lại bánh quy nóng (ăn củ cải thay vào) bỏ cuộc sớm hơn với một câu đố không có lời giải. Ý tưởng **cạn kiệt bản ngã**, ý chí như một nguồn nhiên liệu có hạn, lan khắp sách vở, công sở và chế độ ăn kiêng.\n\n## Trong đời thường\n- Bạn ăn uống lành mạnh cả ngày, rồi đêm khuya lục tủ lạnh và đổ lỗi cho ý chí \"đã dùng hết\".\n- Sau một ngày toàn những cuộc nói chuyện khó, bạn cáu gắt với người nhà.\n\n## Bằng chứng\nNăm 2016, **23 phòng thí nghiệm** cùng chạy một thí nghiệm cạn kiệt đã đăng ký trước với hơn 2.000 người tham gia. Tác động trung bình gần bằng không. Trong khi đó, Veronika Job, Carol Dweck và Greg Walton phát hiện người *tin* rằng ý chí có hạn cho thấy cạn kiệt nhiều hơn người tin rằng nó không có hạn.\n\n## Vì sao có thể như vậy\nTự chủ có thể giống **động lực và sự chú ý** hơn là nhiên liệu: sau khi gắng sức, ưu tiên chuyển sang nghỉ ngơi và phần thưởng. Cảm giác như \"hết pin\", nhưng gần với việc não quyết định gắng sức không còn đáng nữa.\n\n## Nhưng khoan đã\nMệt mỏi tinh thần là có thật (xem ý tưởng tiếp theo). Tranh luận là về *vì sao* nó xảy ra và liệu một việc ngắn có thật sự rút cạn một kho dự trữ. Mệt, đói và căng thẳng chắc chắn khiến tự chủ khó hơn.\n\n## Thử ngay\nĐừng dựa vào ý chí ở bất cứ đâu bạn tránh được. Thiết kế môi trường: cất bánh khỏi tầm mắt, để sẵn giày chạy ở cửa. **Cấu trúc thắng sức mạnh.**",
+        "stat": "23 phòng thí nghiệm",
+        "statLabel": "làm lại thí nghiệm kinh điển về cạn kiệt ý chí và gần như không thấy tác động"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-fatigue",
+      "parent": "psy-t-energy",
+      "order": 48,
+      "color": "",
+      "related": [
+        "ai-energy",
+        "mh-burnout",
+        "psy-willpower"
+      ],
+      "sources": [
+        {
+          "label": "Wiehler et al. (2022), A neuro-metabolic account of why daylong cognitive work alters the control of economic decisions, Current Biology",
+          "url": "https://doi.org/10.1016/j.cub.2022.07.010"
+        }
+      ],
+      "en": {
+        "title": "Why thinking hard makes you tired",
+        "tease": "What actually builds up in a tired brain?",
+        "key": "After hours of hard thinking, a chemical by-product builds up in the brain's control area, and choices shift towards the easy option.",
+        "body": "## The idea\nIf the brain uses about the same energy whether you think hard or not, why do you feel drained after a day of focus? In 2022, Antonius Wiehler, Mathias Pessiglione and colleagues measured brain chemistry during a long workday of demanding tasks. In the **lateral prefrontal cortex**, a region for control, a substance called **glutamate** built up.\n\n## In your day\n- At 6 p.m. you choose the takeaway over cooking, and the familiar show over the new film.\n- Late-day decisions at work become \"just approve it\".\n\n## The evidence\nPeople doing the hard version of the tasks showed higher glutamate and, by the end of the day, more often chose **small rewards now** over larger rewards later. Their pupils also showed less effort. The authors suggest fatigue is a signal to stop before the build-up interferes with function.\n\n## Why it matters\nFatigue is not weakness. It may be a protective brake. Sleep appears to clear these by-products, which is one reason \"sleeping on it\" improves decisions.\n\n## But wait\nThis is one well-designed study. Bigger picture questions, such as how breaks, caffeine or exercise change the build-up, are still open.\n\n## Try this\nPut your most important decisions in the first half of your day. In the afternoon, use checklists and defaults so a tired brain can still make good choices.",
+        "stat": "Glutamate",
+        "statLabel": "builds up in the prefrontal cortex after a day of hard mental work (2022)"
+      },
+      "vi": {
+        "title": "Vì sao nghĩ nhiều lại mệt",
+        "tease": "Điều gì thật sự tích tụ trong một bộ não mệt?",
+        "key": "Sau nhiều giờ suy nghĩ căng thẳng, một sản phẩm phụ hóa học tích tụ ở vùng điều khiển của não, và lựa chọn nghiêng dần về phương án dễ.",
+        "body": "## Ý tưởng\nNếu não dùng lượng năng lượng gần như nhau dù bạn nghĩ nhiều hay không, vì sao bạn kiệt sức sau một ngày tập trung? Năm 2022, Antonius Wiehler, Mathias Pessiglione và cộng sự đo hóa học não trong một ngày làm việc dài với những nhiệm vụ khó. Ở **vỏ não trước trán bên**, vùng phụ trách kiểm soát, một chất gọi là **glutamate** tích tụ lại.\n\n## Trong đời thường\n- Lúc 6 giờ chiều bạn chọn gọi đồ ăn thay vì nấu, và chọn chương trình quen thay vì bộ phim mới.\n- Những quyết định cuối ngày ở chỗ làm thành \"thôi duyệt đi\".\n\n## Bằng chứng\nNgười làm phiên bản khó của nhiệm vụ có glutamate cao hơn và, cuối ngày, hay chọn **phần thưởng nhỏ ngay** thay vì phần thưởng lớn hơn sau này. Đồng tử của họ cũng cho thấy ít gắng sức hơn. Các tác giả cho rằng mệt mỏi là tín hiệu để dừng trước khi sự tích tụ ảnh hưởng tới chức năng.\n\n## Vì sao điều này quan trọng\nMệt mỏi không phải yếu đuối. Nó có thể là một chiếc phanh bảo vệ. Giấc ngủ có vẻ dọn sạch những sản phẩm phụ này, một lý do khiến \"ngủ một đêm rồi tính\" giúp quyết định tốt hơn.\n\n## Nhưng khoan đã\nĐây là một nghiên cứu được thiết kế tốt. Những câu hỏi lớn hơn, như nghỉ giải lao, cà phê hay vận động thay đổi sự tích tụ ra sao, vẫn còn bỏ ngỏ.\n\n## Thử ngay\nĐặt những quyết định quan trọng nhất vào nửa đầu ngày. Buổi chiều, hãy dùng danh sách kiểm tra và lựa chọn mặc định để bộ não mệt vẫn chọn đúng.",
+        "stat": "",
+        "statLabel": "tích tụ trong vỏ não trước trán sau một ngày làm việc trí óc căng thẳng (2022)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-residue",
+      "parent": "psy-fatigue",
+      "order": 49,
+      "color": "",
+      "related": [
+        "hb-optimize",
+        "hb-bits"
+      ],
+      "sources": [
+        {
+          "label": "Leroy, S. (2009), Why is it so hard to do my work? Organizational Behavior and Human Decision Processes",
+          "url": "https://doi.org/10.1016/j.obhdp.2009.04.002"
+        }
+      ],
+      "en": {
+        "title": "Attention residue",
+        "tease": "Why switching tasks leaves part of you behind",
+        "key": "When you jump from one task to another, part of your attention stays stuck on the first one. You start the new task with less of yourself.",
+        "body": "## The idea\nOrganisational researcher Sophie Leroy asked people to switch from one task to another, sometimes before finishing the first. Those who switched with the first task unfinished kept thinking about it, and **performed worse** on the next one. She called it **attention residue**.\n\n## In your day\n- You glance at an email \"for a second\" before a meeting, and spend the meeting half-composing the reply.\n- You come back from lunch and need fifteen minutes to remember what you were doing.\n\n## Why it works this way\nUnfinished goals stay active in the mind; the brain keeps them ready so you can return. That's useful for remembering, but it competes with the task in front of you for the same narrow channel.\n\n## But wait\nSome residue can be cleared quickly. Leroy found that writing a short plan for the unfinished task, \"where I stopped, what's next\", reduced the residue.\n\n## Try this\nBefore switching, take 30 seconds to write a **parking note**: \"Stopped at… Next step is…\". Your brain can let go once it trusts the note.",
+        "stat": "Residue",
+        "statLabel": "thoughts about the previous task that keep running in the background"
+      },
+      "vi": {
+        "title": "Dư âm chú ý",
+        "tease": "Vì sao chuyển việc lại để quên một phần của bạn?",
+        "key": "Khi bạn nhảy từ việc này sang việc khác, một phần sự chú ý vẫn mắc lại ở việc đầu. Bạn bắt đầu việc mới với ít bản thân hơn.",
+        "body": "## Ý tưởng\nNhà nghiên cứu tổ chức Sophie Leroy cho người tham gia chuyển từ việc này sang việc khác, đôi khi trước khi xong việc đầu. Những người chuyển khi việc đầu còn dở tiếp tục nghĩ về nó, và **làm kém hơn** ở việc tiếp theo. Bà gọi đó là **dư âm chú ý**.\n\n## Trong đời thường\n- Bạn liếc email \"một giây\" trước cuộc họp, và dành cả buổi họp để nghĩ nửa chừng câu trả lời.\n- Bạn quay lại sau bữa trưa và cần mười lăm phút để nhớ mình đang làm gì.\n\n## Vì sao lại như vậy\nMục tiêu chưa xong vẫn hoạt động trong tâm trí; não giữ chúng sẵn sàng để bạn quay lại. Điều đó có ích cho việc nhớ, nhưng nó tranh giành cùng một kênh hẹp với việc đang ở trước mặt.\n\n## Nhưng khoan đã\nMột phần dư âm có thể được dọn nhanh. Leroy phát hiện viết một kế hoạch ngắn cho việc dở dang, \"dừng ở đâu, bước tiếp là gì\", làm giảm dư âm.\n\n## Thử ngay\nTrước khi chuyển việc, dành 30 giây viết một **ghi chú đỗ xe**: \"Dừng ở… Bước tiếp là…\". Não bạn có thể buông khi nó tin vào ghi chú.",
+        "stat": "Dư âm",
+        "statLabel": "những ý nghĩ về việc trước cứ chạy ngầm phía sau"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "psy-volume",
+      "parent": "psy-t-energy",
+      "order": 50,
+      "color": "",
+      "related": [
+        "hb-bits",
+        "ai-energy"
+      ],
+      "sources": [
+        {
+          "label": "Cowan (2001), The magical number 4 in short-term memory",
+          "url": "https://doi.org/10.1017/S0140525X01003922"
+        },
+        {
+          "label": "Brady et al. (2008), Visual long-term memory has a massive storage capacity, PNAS",
+          "url": "https://doi.org/10.1073/pnas.0803390105"
+        },
+        {
+          "label": "Pietschnig et al. (2015), Meta-analysis of associations between human brain volume and intelligence",
+          "url": "https://doi.org/10.1016/j.neubiorev.2015.09.017"
+        }
+      ],
+      "en": {
+        "title": "How much can a mind hold?",
+        "tease": "Do you really use only 10% of your brain?",
+        "key": "You hold only about four things in mind at once, yet long-term memory can store thousands of detailed images. A tiny desk on top of an enormous library.",
+        "body": "## The idea\nTwo very different numbers describe your mind. **Working memory**, the mental desk where you juggle things right now, holds about **four chunks** (Cowan, 2001). **Long-term memory** is vast: in one study, people viewed 2,500 images for three seconds each, then picked the exact image they'd seen from a near-identical pair about 87% of the time.\n\n## In your day\n- You forget a phone number between reading it and dialling, but remember a holiday from twenty years ago.\n- Splitting a number into groups (090 · 123 · 4567) makes it easy. Chunking packs more onto the desk.\n\n## Myths to drop\n- **\"We only use 10% of our brain.\"** Brain scans show activity across virtually all regions over a day. Damage to almost any area causes problems.\n- **\"Bigger brain, smarter person.\"** Across studies, brain size and IQ correlate only modestly (about r = 0.24). Organisation matters more than volume.\n\n## Why it works this way\nA small desk is fast and flexible. A huge library is slow to search but keeps a lifetime. Thinking well is mostly about moving the right books to the desk at the right time.\n\n## But wait\n\"Four chunks\" depends on what counts as a chunk. Experts hold more because their chunks are bigger: a chess master sees a whole pattern where a beginner sees ten pieces.\n\n## Try this\nWhen explaining something, give **no more than three or four points** at a time. You are designing for the desk, not the library.",
+        "stat": "4 vs 2,500",
+        "statLabel": "items in working memory, versus detailed images people recognised after one viewing"
+      },
+      "vi": {
+        "title": "Tâm trí chứa được bao nhiêu?",
+        "tease": "Bạn thật sự chỉ dùng 10% bộ não?",
+        "key": "Bạn chỉ giữ được khoảng bốn thứ trong đầu cùng lúc, nhưng trí nhớ dài hạn có thể chứa hàng nghìn hình ảnh chi tiết. Một chiếc bàn nhỏ xíu trên một thư viện khổng lồ.",
+        "body": "## Ý tưởng\nHai con số rất khác nhau mô tả tâm trí bạn. **Trí nhớ làm việc**, chiếc bàn tinh thần nơi bạn xoay xở mọi thứ ngay lúc này, giữ khoảng **bốn cụm** (Cowan, 2001). **Trí nhớ dài hạn** thì rộng mênh mông: trong một nghiên cứu, người tham gia xem 2.500 hình ảnh, mỗi hình ba giây, rồi chọn đúng hình đã xem trong một cặp gần giống hệt nhau khoảng 87% số lần.\n\n## Trong đời thường\n- Bạn quên số điện thoại giữa lúc đọc và lúc bấm, nhưng nhớ một kỳ nghỉ từ hai mươi năm trước.\n- Tách số thành nhóm (090 · 123 · 4567) khiến nó dễ nhớ. Gom cụm xếp được nhiều hơn lên bàn.\n\n## Những huyền thoại nên bỏ\n- **\"Chúng ta chỉ dùng 10% bộ não.\"** Hình ảnh não cho thấy hoạt động ở hầu như mọi vùng trong một ngày. Tổn thương gần như bất kỳ vùng nào cũng gây ra vấn đề.\n- **\"Não to hơn, người thông minh hơn.\"** Qua các nghiên cứu, kích thước não và IQ chỉ tương quan vừa phải (khoảng r = 0,24). Cách tổ chức quan trọng hơn thể tích.\n\n## Vì sao lại như vậy\nMột chiếc bàn nhỏ thì nhanh và linh hoạt. Một thư viện khổng lồ tìm chậm nhưng giữ được cả đời. Nghĩ giỏi phần lớn là chuyển đúng cuốn sách lên bàn vào đúng lúc.\n\n## Nhưng khoan đã\n\"Bốn cụm\" tùy vào thế nào được tính là một cụm. Chuyên gia giữ được nhiều hơn vì cụm của họ lớn hơn: kiện tướng cờ vua thấy cả một thế cờ ở chỗ người mới thấy mười quân cờ.\n\n## Thử ngay\nKhi giải thích điều gì, đừng đưa **quá ba hay bốn ý** một lúc. Bạn đang thiết kế cho chiếc bàn, không phải thư viện.",
+        "stat": "4 so với 2.500",
+        "statLabel": "món trong trí nhớ làm việc, so với số hình ảnh chi tiết người ta nhận ra sau một lần xem"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}

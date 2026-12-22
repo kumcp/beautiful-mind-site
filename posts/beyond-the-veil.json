@@ -1,0 +1,406 @@
+{
+  "posts": [
+    {
+      "id": "mys",
+      "parent": "root",
+      "order": 51,
+      "color": "mys",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Beyond the Veil",
+        "tease": "Mysticism, premonitions and dreams",
+        "key": "Tarot cards, premonitions, dreams that seem to know. What is really happening when the future seems to whisper?",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Bên kia bức màn",
+        "tease": "Huyền bí, linh cảm và giấc mơ",
+        "key": "Bài tarot, linh cảm, những giấc mơ như biết trước. Thật ra điều gì đang xảy ra khi tương lai dường như thì thầm?",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-t-future",
+      "parent": "mys",
+      "order": 52,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Reading the future",
+        "tease": "Tarot, premonitions, gut feelings",
+        "key": "Why do some readings feel uncannily true? The answer says more about minds than about cards.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Đọc tương lai",
+        "tease": "Tarot, linh cảm, trực giác",
+        "key": "Vì sao có những quẻ bói đúng đến rợn người? Câu trả lời nói về tâm trí nhiều hơn là về lá bài.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-tarot",
+      "parent": "mys-t-future",
+      "order": 55,
+      "color": "",
+      "related": [
+        "ai-halluc",
+        "hb-belief",
+        "vs-whyai"
+      ],
+      "sources": [
+        {
+          "label": "Forer (1949), The fallacy of personal validation, Journal of Abnormal and Social Psychology",
+          "url": "https://doi.org/10.1037/h0059240"
+        },
+        {
+          "label": "Barnum effect (overview)",
+          "url": "https://en.wikipedia.org/wiki/Barnum_effect"
+        }
+      ],
+      "en": {
+        "title": "Why tarot feels true",
+        "tease": "How can random cards describe your life so well?",
+        "key": "Tarot works less like a window to the future and more like a mirror. Vague, meaningful words invite you to fill in your own story.",
+        "body": "## The idea\nIn 1948, psychologist Bertram Forer gave his students a personality test, then handed each a \"personal\" description. They rated its accuracy **4.26 out of 5**. Every student had received the same text, mostly taken from a horoscope book. Lines like *\"You have a great need for other people to like you\"* fit almost everyone. This is the **Forer** or **Barnum effect**.\n\n## In your day\n- A horoscope that is \"so me\" this week, and would have been \"so me\" last week too.\n- A personality quiz online that seems to understand you after ten questions.\n\n## Why it works this way\nA tarot card is rich with symbols: a tower falling, a figure walking away. Your brain is a **meaning-making machine**: it searches its own memories for the best match and finds one. The hits feel striking and are remembered; the misses fade. A skilled reader also watches your reactions and adjusts.\n\n## What tarot can genuinely do\nMany people use tarot not to predict but to **reflect**. Like the Rorschach inkblot, the card is a prompt: \"What does this image make you think of in your situation?\" That can surface feelings you hadn't put into words. That is a real psychological effect, and it doesn't require the cards to know anything.\n\n## But wait\nControlled tests have not found that readers predict events better than chance. The comfort, the clarity and the conversation can still be valuable. Just let the decision stay yours.\n\n## Try this\nNext time a reading or a horoscope feels accurate, ask: **\"Would this also fit my friend?\"** If yes, the accuracy came from you.",
+        "stat": "4.26 / 5",
+        "statLabel": "how accurate students rated a 'personal' profile that everyone actually received"
+      },
+      "vi": {
+        "title": "Vì sao tarot có vẻ đúng",
+        "tease": "Sao những lá bài ngẫu nhiên lại tả đúng cuộc đời bạn?",
+        "key": "Tarot hoạt động giống một tấm gương hơn là một ô cửa nhìn vào tương lai. Những lời mơ hồ nhưng đầy ý nghĩa mời bạn tự điền câu chuyện của mình vào.",
+        "body": "## Ý tưởng\nNăm 1948, nhà tâm lý học Bertram Forer cho sinh viên làm một bài trắc nghiệm tính cách, rồi phát cho mỗi người một bản mô tả \"cá nhân\". Họ chấm độ chính xác **4,26 trên 5**. Mọi sinh viên nhận cùng một văn bản, phần lớn lấy từ một cuốn sách tử vi. Những câu như *\"Bạn rất cần người khác yêu mến mình\"* hợp với hầu hết mọi người. Đây là **hiệu ứng Forer** hay **hiệu ứng Barnum**.\n\n## Trong đời thường\n- Tử vi tuần này \"đúng mình quá\", và tuần trước cũng sẽ \"đúng mình quá\".\n- Một bài trắc nghiệm tính cách trên mạng như hiểu bạn chỉ sau mười câu hỏi.\n\n## Vì sao lại như vậy\nMột lá tarot chứa đầy biểu tượng: tòa tháp sụp đổ, một bóng người quay lưng bước đi. Não bạn là một **cỗ máy tạo nghĩa**: nó lục tìm trong ký ức của chính nó điều khớp nhất và tìm ra. Những lần trúng thì ấn tượng và được nhớ; những lần trật thì phai đi. Một người đọc bài giỏi còn quan sát phản ứng của bạn và điều chỉnh.\n\n## Điều tarot thật sự làm được\nNhiều người dùng tarot không để dự đoán mà để **suy ngẫm**. Như vết mực Rorschach, lá bài là một gợi ý: \"Hình ảnh này khiến bạn nghĩ tới điều gì trong hoàn cảnh của mình?\" Điều đó có thể làm nổi lên những cảm xúc bạn chưa gọi thành lời. Đó là tác động tâm lý có thật, và nó không cần lá bài biết gì cả.\n\n## Nhưng khoan đã\nCác thử nghiệm có kiểm soát chưa thấy người đọc bài dự đoán sự kiện tốt hơn may rủi. Sự an ủi, sự sáng tỏ và cuộc trò chuyện vẫn có giá trị. Chỉ cần để quyết định vẫn là của bạn.\n\n## Thử ngay\nLần tới khi một quẻ bói hay lá số có vẻ chính xác, hãy hỏi: **\"Câu này có hợp với bạn mình không?\"** Nếu có, độ chính xác đến từ bạn.",
+        "stat": "4,26 / 5",
+        "statLabel": "là mức sinh viên chấm độ chính xác cho một bản mô tả 'cá nhân' mà thật ra ai cũng nhận được giống nhau"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-barnum",
+      "parent": "mys-tarot",
+      "order": 56,
+      "color": "",
+      "related": [
+        "vs-whyai"
+      ],
+      "sources": [
+        {
+          "label": "Cold reading (overview)",
+          "url": "https://en.wikipedia.org/wiki/Cold_reading"
+        }
+      ],
+      "en": {
+        "title": "The art of the vague sentence",
+        "tease": "Which sentences fit everyone?",
+        "key": "Cold reading uses a small set of language tricks that make generic statements feel personal. Once you can hear them, you can't unhear them.",
+        "body": "## The idea\nMentalists and fortune tellers often use **cold reading**: getting accurate-sounding results with no prior information. Magician and researcher Ian Rowland catalogued the techniques. They work in readings, in sales, and sometimes in AI chatbots too.\n\n## The main tricks\n- **The rainbow ruse**: \"You can be very outgoing, but there are times you need to be alone.\" Both halves, so it fits.\n- **The Barnum statement**: \"You have unused potential.\" True of nearly everyone.\n- **Shotgunning**: throwing many guesses quickly (\"I'm seeing a J… or an older man… a recent change?\") and building on whatever gets a reaction.\n- **The fishing question**: \"Does the name Maria mean anything to you?\" A miss is forgotten. A hit feels magical.\n\n## In your day\n- A salesperson saying \"You strike me as someone who values quality.\"\n- A job interviewer told \"I'm a perfectionist but I'm working on it.\"\n\n## Why it works this way\nWe remember hits and forget misses, and we actively help: we explain the connection ourselves. Afterwards, we recall the reader having said it.\n\n## But wait\nNot every reader is consciously tricking anyone. Many genuinely believe in what they do, and the techniques can arise naturally from paying close attention to people.\n\n## Try this\nRecord a reading or a horoscope and write each statement on paper. Mark how many would fit anyone. It's an eye-opening five minutes.",
+        "stat": "Rainbow ruse",
+        "statLabel": "a statement that includes a trait and its opposite, so it always fits"
+      },
+      "vi": {
+        "title": "Nghệ thuật của câu nói mơ hồ",
+        "tease": "Câu nào hợp với tất cả mọi người?",
+        "key": "Đọc nguội (cold reading) dùng một bộ mẹo ngôn ngữ nhỏ khiến những câu chung chung nghe như dành riêng cho bạn. Một khi đã nghe ra, bạn sẽ không thể bỏ qua chúng.",
+        "body": "## Ý tưởng\nCác nhà ảo thuật tâm lý và thầy bói thường dùng **đọc nguội**: cho ra kết quả nghe chính xác mà không cần thông tin trước. Nhà ảo thuật kiêm nhà nghiên cứu Ian Rowland đã hệ thống hóa các kỹ thuật này. Chúng hiệu quả trong xem bói, trong bán hàng, và đôi khi trong cả chatbot AI.\n\n## Những mẹo chính\n- **Mẹo cầu vồng**: \"Bạn có thể rất hướng ngoại, nhưng cũng có lúc bạn cần ở một mình.\" Cả hai vế, nên luôn đúng.\n- **Câu Barnum**: \"Bạn còn nhiều tiềm năng chưa khai thác.\" Đúng với gần như mọi người.\n- **Bắn tỉa**: tung ra nhiều phỏng đoán nhanh (\"Tôi thấy một chữ T… hoặc một người đàn ông lớn tuổi… một thay đổi gần đây?\") rồi bám vào bất cứ điều gì khiến bạn phản ứng.\n- **Câu hỏi thả câu**: \"Cái tên Mai có ý nghĩa gì với bạn không?\" Trật thì bị quên. Trúng thì như phép màu.\n\n## Trong đời thường\n- Người bán hàng nói \"Trông anh là người coi trọng chất lượng.\"\n- Ứng viên phỏng vấn nói \"Tôi là người cầu toàn nhưng đang sửa dần.\"\n\n## Vì sao lại như vậy\nTa nhớ những lần trúng và quên những lần trật, và ta còn chủ động giúp: tự giải thích mối liên hệ. Về sau, ta nhớ rằng chính người đọc bài đã nói ra điều đó.\n\n## Nhưng khoan đã\nKhông phải người đọc bài nào cũng cố ý lừa ai. Nhiều người thật lòng tin vào điều họ làm, và các kỹ thuật này có thể tự nhiên hình thành từ việc chú ý kỹ đến con người.\n\n## Thử ngay\nGhi âm một buổi xem bói hoặc một lá số tử vi và chép từng câu ra giấy. Đánh dấu những câu hợp với bất kỳ ai. Năm phút đáng mở mang tầm mắt.",
+        "stat": "Mẹo cầu vồng",
+        "statLabel": "một câu chứa cả một tính cách lẫn điều ngược lại, nên lúc nào cũng đúng"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-precog",
+      "parent": "mys-t-future",
+      "order": 57,
+      "color": "",
+      "related": [
+        "ai-forecast",
+        "mys-retro",
+        "mys-dejavu"
+      ],
+      "sources": [
+        {
+          "label": "Bem (2011), Feeling the future, Journal of Personality and Social Psychology",
+          "url": "https://doi.org/10.1037/a0021524"
+        },
+        {
+          "label": "Ritchie, Wiseman & French (2012), Failing the future, PLOS ONE",
+          "url": "https://doi.org/10.1371/journal.pone.0033423"
+        },
+        {
+          "label": "Galak et al. (2012), Correcting the past: failures to replicate psi",
+          "url": "https://doi.org/10.1037/a0029709"
+        }
+      ],
+      "en": {
+        "title": "Feeling the future",
+        "tease": "Did a scientist prove that people can sense the future?",
+        "key": "In 2011 a respected psychology journal published nine experiments suggesting people could feel future events. What happened next changed science itself.",
+        "body": "## The idea\nIn 2011, Cornell psychologist Daryl Bem published *\"Feeling the Future\"* in a top journal. In nine experiments with over 1,000 students, eight showed small effects suggesting that future events influenced present responses. For example, people seemed to remember words better if they practised them *after* the memory test.\n\n## In your day\n- You think of a friend and, minutes later, they call.\n- You \"had a bad feeling\" about a trip, and something went wrong.\n\n## What happened next\nOther scientists tried to repeat the experiments exactly. Stuart Ritchie, Richard Wiseman and Christopher French ran three replications: nothing. Galak and colleagues ran seven experiments with **3,289 participants**: no effect. The result helped trigger psychology's **replication crisis**, and led to reforms such as pre-registering studies before collecting data.\n\n## Why it felt real\nBem's methods were standard for the time. That was the problem. Flexible analysis, many possible comparisons and small samples can produce \"significant\" results from noise. If the standard methods could \"prove\" precognition, the standard methods needed fixing.\n\n## And the friend who called?\nYou think of many people every day, and many people call you. You only notice the overlaps. Coincidences feel meaningful because the brain is built to spot patterns, not to count misses.\n\n## Try this\nKeep a premonition diary for a month: write every \"feeling\" before you know the outcome. Then score it. Most people find their hit rate quietly returns to chance.",
+        "stat": "3,289",
+        "statLabel": "participants in replication attempts that found no effect"
+      },
+      "vi": {
+        "title": "Cảm thấy tương lai",
+        "tease": "Có nhà khoa học đã chứng minh con người cảm nhận được tương lai?",
+        "key": "Năm 2011, một tạp chí tâm lý học uy tín đăng chín thí nghiệm cho thấy con người có thể cảm nhận sự kiện trong tương lai. Điều xảy ra sau đó đã thay đổi chính khoa học.",
+        "body": "## Ý tưởng\nNăm 2011, nhà tâm lý học Daryl Bem của Đại học Cornell công bố *\"Feeling the Future\"* (Cảm thấy tương lai) trên một tạp chí hàng đầu. Trong chín thí nghiệm với hơn 1.000 sinh viên, tám thí nghiệm cho thấy tác động nhỏ gợi ý rằng sự kiện tương lai ảnh hưởng tới phản ứng hiện tại. Ví dụ, người ta dường như nhớ từ tốt hơn nếu luyện chúng *sau* bài kiểm tra trí nhớ.\n\n## Trong đời thường\n- Bạn nghĩ tới một người bạn và vài phút sau họ gọi điện.\n- Bạn \"có linh cảm xấu\" về một chuyến đi, và có chuyện không hay xảy ra.\n\n## Chuyện gì xảy ra sau đó\nCác nhà khoa học khác cố lặp lại đúng các thí nghiệm. Stuart Ritchie, Richard Wiseman và Christopher French làm ba lần: không có gì. Galak và cộng sự làm bảy thí nghiệm với **3.289 người tham gia**: không có tác động. Kết quả đó góp phần châm ngòi **khủng hoảng tái lập** của tâm lý học, và dẫn tới những cải cách như đăng ký trước nghiên cứu trước khi thu thập dữ liệu.\n\n## Vì sao nó có vẻ thật\nPhương pháp của Bem là chuẩn mực thời đó. Đó mới là vấn đề. Phân tích linh hoạt, nhiều phép so sánh và mẫu nhỏ có thể tạo ra kết quả \"có ý nghĩa thống kê\" từ nhiễu. Nếu phương pháp chuẩn có thể \"chứng minh\" khả năng biết trước, thì phương pháp chuẩn cần được sửa.\n\n## Còn người bạn đã gọi điện?\nMỗi ngày bạn nghĩ tới nhiều người, và nhiều người gọi cho bạn. Bạn chỉ để ý những lần trùng. Sự trùng hợp có vẻ đầy ý nghĩa vì não được tạo ra để nhận ra khuôn mẫu, không phải để đếm những lần trật.\n\n## Thử ngay\nGhi nhật ký linh cảm trong một tháng: viết ra mọi \"cảm giác\" trước khi biết kết quả. Rồi chấm điểm. Phần lớn mọi người thấy tỉ lệ trúng lặng lẽ quay về mức may rủi.",
+        "stat": "3.289",
+        "statLabel": "người tham gia các thí nghiệm lặp lại, không tìm thấy tác động nào"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-intuition",
+      "parent": "mys-precog",
+      "order": 58,
+      "color": "",
+      "related": [
+        "vs-whybrain",
+        "psy-practice"
+      ],
+      "sources": [
+        {
+          "label": "Kahneman & Klein (2009), Conditions for intuitive expertise: a failure to disagree, American Psychologist",
+          "url": "https://doi.org/10.1037/a0016755"
+        },
+        {
+          "label": "Recognition-primed decision (Klein, overview)",
+          "url": "https://en.wikipedia.org/wiki/Recognition-primed_decision"
+        }
+      ],
+      "en": {
+        "title": "Intuition is fast memory",
+        "tease": "Where does a gut feeling come from?",
+        "key": "Some gut feelings are real knowledge, delivered too fast to explain. They are trustworthy only where you've had years of clear feedback.",
+        "body": "## The idea\nPsychologist Gary Klein interviewed firefighters about decisions made in seconds. One commander led his team into a burning house, sprayed water on the kitchen, and suddenly ordered everyone out, without knowing why. Moments later, the floor collapsed. The fire was in the basement. Later he realised the room was **too hot and too quiet** for a kitchen fire. His \"sixth sense\" was years of experience matching a pattern faster than words.\n\n## In your day\n- An experienced driver brakes before consciously noticing a child near the road.\n- A seasoned teacher senses a student is struggling before any test shows it.\n\n## When to trust it\nDaniel Kahneman, a sceptic of intuition, and Klein, a defender, wrote a joint paper in 2009. They agreed that intuition is reliable only when two conditions hold:\n- The environment is **regular enough** to have patterns (fires, chess, medicine).\n- You've had **lots of practice with fast, clear feedback**.\nStock picking and long-range forecasting fail the test, so gut feelings there are mostly confidence, not knowledge.\n\n## But wait\nIntuition also carries our biases. A \"bad feeling\" about a person can be a learned stereotype rather than a real signal.\n\n## Try this\nWhen you feel a strong hunch, ask: **\"Have I had hundreds of chances to learn this pattern, with quick feedback?\"** If yes, listen. If no, slow down.",
+        "stat": "2 conditions",
+        "statLabel": "for trustworthy intuition: a regular environment and fast, clear feedback"
+      },
+      "vi": {
+        "title": "Trực giác là trí nhớ nhanh",
+        "tease": "Linh cảm đến từ đâu?",
+        "key": "Có những linh cảm là kiến thức thật, đến quá nhanh để giải thích. Chúng chỉ đáng tin ở nơi bạn đã có nhiều năm phản hồi rõ ràng.",
+        "body": "## Ý tưởng\nNhà tâm lý học Gary Klein phỏng vấn lính cứu hỏa về những quyết định trong vài giây. Một chỉ huy dẫn đội vào một ngôi nhà đang cháy, phun nước vào bếp, rồi đột nhiên ra lệnh mọi người ra ngoài, không biết vì sao. Ngay sau đó, sàn nhà sụp. Đám cháy nằm ở tầng hầm. Về sau ông nhận ra căn phòng **quá nóng và quá im** cho một đám cháy bếp. \"Giác quan thứ sáu\" của ông là nhiều năm kinh nghiệm khớp mẫu nhanh hơn lời nói.\n\n## Trong đời thường\n- Một tài xế lâu năm phanh trước cả khi ý thức được có đứa trẻ gần lòng đường.\n- Một giáo viên dày dạn cảm nhận học sinh đang gặp khó trước khi bài kiểm tra nào cho thấy.\n\n## Khi nào nên tin\nDaniel Kahneman, người hoài nghi trực giác, và Klein, người bảo vệ nó, cùng viết một bài báo năm 2009. Họ đồng ý rằng trực giác chỉ đáng tin khi có hai điều kiện:\n- Môi trường **đủ quy luật** để có khuôn mẫu (cháy nhà, cờ vua, y khoa).\n- Bạn đã **luyện tập nhiều với phản hồi nhanh, rõ ràng**.\nChọn cổ phiếu và dự báo dài hạn không qua được bài kiểm tra này, nên linh cảm ở đó phần lớn là tự tin, không phải hiểu biết.\n\n## Nhưng khoan đã\nTrực giác cũng mang theo thiên kiến của ta. Một \"cảm giác xấu\" về một người có thể là định kiến đã học chứ không phải tín hiệu thật.\n\n## Thử ngay\nKhi có linh cảm mạnh, hãy hỏi: **\"Mình đã có hàng trăm cơ hội học khuôn mẫu này, với phản hồi nhanh chưa?\"** Nếu có, hãy lắng nghe. Nếu không, chậm lại.",
+        "stat": "2 điều kiện",
+        "statLabel": "để trực giác đáng tin: môi trường có quy luật và phản hồi nhanh, rõ"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-t-time",
+      "parent": "mys",
+      "order": 53,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Can tomorrow touch today?",
+        "tease": "Does the future reach backwards?",
+        "key": "Physics allows some strange things about time. Your mind allows stranger ones.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Ngày mai có chạm tới hôm nay?",
+        "tease": "Tương lai có vươn ngược về quá khứ?",
+        "key": "Vật lý cho phép vài điều kỳ lạ về thời gian. Tâm trí bạn cho phép những điều còn kỳ lạ hơn.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-retro",
+      "parent": "mys-t-time",
+      "order": 59,
+      "color": "",
+      "related": [
+        "phy-quantum",
+        "phy-now",
+        "mys-precog"
+      ],
+      "sources": [
+        {
+          "label": "Jacques et al. (2007), Experimental realization of Wheeler's delayed-choice gedanken experiment, Science",
+          "url": "https://doi.org/10.1126/science.1136303"
+        },
+        {
+          "label": "Rosenthal & Jacobson (1968), Pygmalion in the classroom (overview)",
+          "url": "https://en.wikipedia.org/wiki/Pygmalion_effect"
+        }
+      ],
+      "en": {
+        "title": "Does the future change the present?",
+        "tease": "Can a choice made later affect what already happened?",
+        "key": "In quantum experiments, a later measurement seems to decide an earlier path. In daily life, your picture of the future does change your present.",
+        "body": "## The idea\nIn the 1970s, physicist John Wheeler proposed a thought experiment: let a particle of light enter a device, and **only after it is inside**, decide whether to measure it as a wave or a particle. In 2007, a French team actually ran it. The light behaved as if it had \"known\" in advance which measurement would be chosen.\n\n## What it does and doesn't mean\nIt does not let anyone send messages to the past. The best reading is that the particle doesn't have a definite path until it is measured; the *story* of its past is only completed by the measurement. A few physicists explore **retrocausal** interpretations, where future conditions really constrain the past, but these remain a minority view.\n\n## The everyday version\nIn human life, the future really does reach back, through **expectations**:\n- **Placebo**: expecting relief can reduce pain, through real changes in the brain.\n- **Self-fulfilling prophecy**: in Rosenthal and Jacobson's 1968 study, teachers told that some pupils were \"about to bloom\" saw those pupils gain more (the size of this effect is debated).\n- A trip next week makes this week feel lighter.\n\n## In your day\n- Dreading a Monday meeting ruins your Sunday. The meeting hasn't happened, but it's already acting on you.\n\n## But wait\nExpectation effects are real but limited. Believing you'll pass an exam doesn't replace studying for it.\n\n## Try this\nWrite one sentence describing next week as you'd like it to go. You can't change the future by wishing, but you will change what you notice and do today.",
+        "stat": "Delayed choice",
+        "statLabel": "experiments where the measurement is chosen after the particle is already on its way"
+      },
+      "vi": {
+        "title": "Tương lai có thay đổi hiện tại?",
+        "tease": "Một lựa chọn đưa ra sau có thể ảnh hưởng điều đã xảy ra?",
+        "key": "Trong thí nghiệm lượng tử, một phép đo sau dường như quyết định con đường trước đó. Trong đời thường, hình dung của bạn về tương lai thật sự thay đổi hiện tại.",
+        "body": "## Ý tưởng\nVào những năm 1970, nhà vật lý John Wheeler đề xuất một thí nghiệm tưởng tượng: cho một hạt ánh sáng đi vào một thiết bị, và **chỉ sau khi nó đã ở bên trong**, mới quyết định đo nó như sóng hay như hạt. Năm 2007, một nhóm người Pháp đã thực sự làm thí nghiệm này. Ánh sáng hành xử như thể nó đã \"biết\" trước phép đo nào sẽ được chọn.\n\n## Nó có nghĩa gì và không có nghĩa gì\nNó không cho phép ai gửi tin nhắn về quá khứ. Cách hiểu tốt nhất là hạt không có con đường xác định cho tới khi được đo; *câu chuyện* về quá khứ của nó chỉ hoàn tất khi phép đo diễn ra. Một số nhà vật lý khám phá những cách diễn giải **nhân quả ngược**, trong đó điều kiện tương lai thật sự ràng buộc quá khứ, nhưng đó vẫn là quan điểm thiểu số.\n\n## Phiên bản đời thường\nTrong đời sống con người, tương lai thật sự vươn ngược lại, thông qua **kỳ vọng**:\n- **Giả dược**: mong đợi được giảm đau có thể làm giảm đau, qua những thay đổi thật trong não.\n- **Lời tiên tri tự ứng nghiệm**: trong nghiên cứu năm 1968 của Rosenthal và Jacobson, giáo viên được báo rằng một số học sinh \"sắp bứt phá\" đã thấy những học sinh đó tiến bộ nhiều hơn (mức độ của hiệu ứng này còn tranh cãi).\n- Một chuyến đi tuần sau khiến tuần này nhẹ nhõm hơn.\n\n## Trong đời thường\n- Nỗi sợ cuộc họp sáng thứ Hai làm hỏng cả Chủ nhật. Cuộc họp chưa diễn ra, nhưng nó đã tác động lên bạn.\n\n## Nhưng khoan đã\nHiệu ứng kỳ vọng có thật nhưng có giới hạn. Tin rằng mình sẽ đỗ không thay được việc học.\n\n## Thử ngay\nViết một câu mô tả tuần tới theo cách bạn muốn nó diễn ra. Bạn không thể thay đổi tương lai bằng ước muốn, nhưng bạn sẽ thay đổi những gì bạn để ý và làm hôm nay.",
+        "stat": "Chọn trễ",
+        "statLabel": "thí nghiệm trong đó phép đo được chọn sau khi hạt đã lên đường"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-t-dream",
+      "parent": "mys",
+      "order": 54,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Dreams",
+        "tease": "The theatre that opens every night",
+        "key": "Every night you build worlds, forget most of them, and wake up slightly changed.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Giấc mơ",
+        "tease": "Nhà hát mở cửa mỗi đêm",
+        "key": "Mỗi đêm bạn dựng nên những thế giới, quên gần hết, và thức dậy đã khác đi một chút.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-dream",
+      "parent": "mys-t-dream",
+      "order": 60,
+      "color": "",
+      "related": [
+        "psy-sleep",
+        "ai-frozen",
+        "mh-trauma"
+      ],
+      "sources": [
+        {
+          "label": "Revonsuo (2000), The reinterpretation of dreams: threat simulation",
+          "url": "https://doi.org/10.1017/S0140525X00004015"
+        },
+        {
+          "label": "Wamsley et al. (2010), Dreaming of a learning task is associated with enhanced sleep-dependent memory consolidation, Current Biology",
+          "url": "https://doi.org/10.1016/j.cub.2010.03.027"
+        },
+        {
+          "label": "Hoel (2021), The overfitted brain: dreams evolved to assist generalization, Patterns",
+          "url": "https://doi.org/10.1016/j.patter.2021.100244"
+        }
+      ],
+      "en": {
+        "title": "Why we dream",
+        "tease": "Is your brain rehearsing, sorting, or preventing you from overthinking?",
+        "key": "No single theory explains dreams. The leading ideas: rehearsing threats, sorting memories, processing emotions, and keeping the brain from getting too rigid.",
+        "body": "## The idea\nMost adults pass through four to six sleep cycles a night, with periods of vivid REM dreaming adding up to around two hours. You'll forget nearly all of it. Why build these worlds at all?\n\n## In your day\n- Exam dreams years after your last exam.\n- A problem that seemed impossible at night feels clearer in the morning.\n\n## Four leading theories\n- **Threat rehearsal** (Antti Revonsuo, 2000): dreams simulate dangers, like being chased, so we can practise responses safely.\n- **Memory processing**: in one study, people who dreamed about a maze task they had just learned improved far more than those who didn't (Wamsley et al., 2010).\n- **Emotional processing**: REM sleep may soften the emotional sting of difficult experiences.\n- **The overfitted brain** (Erik Hoel, 2021): borrowing from AI, dreams inject strange, noisy experiences so the brain doesn't become too rigidly tuned to the day's routine, just as engineers add noise to stop AI models from overfitting.\n\n## But wait\nAn older idea, **activation-synthesis** (Hobson and McCarley, 1977), suggests dreams are partly the brain making a story out of random activity. Probably several of these are true at once.\n\n## Try this\nKeep a notebook by the bed and write anything you remember the moment you wake. Within two weeks most people recall far more dreams, and start seeing their own patterns.",
+        "stat": "~2 hours",
+        "statLabel": "of dreaming most adults do each night, most of it forgotten"
+      },
+      "vi": {
+        "title": "Vì sao ta mơ",
+        "tease": "Não bạn đang diễn tập, sắp xếp, hay ngăn bạn nghĩ quá nhiều?",
+        "key": "Không có lý thuyết nào giải thích trọn vẹn giấc mơ. Những ý tưởng hàng đầu: diễn tập mối nguy, sắp xếp ký ức, xử lý cảm xúc, và giữ cho não không trở nên quá cứng nhắc.",
+        "body": "## Ý tưởng\nPhần lớn người lớn trải qua bốn đến sáu chu kỳ ngủ mỗi đêm, với những giai đoạn mơ REM sống động cộng lại khoảng hai giờ. Bạn sẽ quên gần như tất cả. Vậy sao phải dựng nên những thế giới đó?\n\n## Trong đời thường\n- Mơ đi thi nhiều năm sau kỳ thi cuối cùng.\n- Một vấn đề có vẻ bế tắc ban đêm lại sáng sủa hơn vào buổi sáng.\n\n## Bốn lý thuyết hàng đầu\n- **Diễn tập mối nguy** (Antti Revonsuo, 2000): giấc mơ mô phỏng nguy hiểm, như bị rượt đuổi, để ta tập phản ứng một cách an toàn.\n- **Xử lý ký ức**: trong một nghiên cứu, người mơ về một nhiệm vụ mê cung vừa học tiến bộ hơn hẳn người không mơ (Wamsley và cộng sự, 2010).\n- **Xử lý cảm xúc**: giấc ngủ REM có thể làm dịu vết đau cảm xúc của những trải nghiệm khó khăn.\n- **Bộ não khớp quá mức** (Erik Hoel, 2021): mượn từ AI, giấc mơ bơm vào những trải nghiệm lạ lùng, nhiễu loạn để não không bị điều chỉnh quá khít với nếp sinh hoạt hằng ngày, giống như kỹ sư thêm nhiễu để mô hình AI không bị \"học vẹt\" (overfitting).\n\n## Nhưng khoan đã\nMột ý tưởng cũ hơn, **kích hoạt-tổng hợp** (Hobson và McCarley, 1977), cho rằng giấc mơ phần nào là não dựng chuyện từ hoạt động ngẫu nhiên. Có lẽ vài lý thuyết cùng đúng một lúc.\n\n## Thử ngay\nĐể một cuốn sổ cạnh giường và ghi bất cứ gì bạn nhớ ngay khi thức dậy. Trong hai tuần, phần lớn mọi người nhớ được nhiều giấc mơ hơn hẳn, và bắt đầu thấy khuôn mẫu của riêng mình.",
+        "stat": "~2 giờ",
+        "statLabel": "là thời gian mơ mỗi đêm của phần lớn người lớn, gần như quên hết"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-lucid",
+      "parent": "mys-dream",
+      "order": 61,
+      "color": "",
+      "related": [
+        "psy-attention"
+      ],
+      "sources": [
+        {
+          "label": "Saunders et al. (2016), Lucid dreaming incidence: a quality effects meta-analysis",
+          "url": "https://doi.org/10.1016/j.concog.2016.06.002"
+        },
+        {
+          "label": "Konkoly et al. (2021), Real-time dialogue between experimenters and dreamers during REM sleep, Current Biology",
+          "url": "https://doi.org/10.1016/j.cub.2021.01.026"
+        }
+      ],
+      "en": {
+        "title": "Knowing you're dreaming",
+        "tease": "Can you talk to someone who is asleep?",
+        "key": "About half of people have had at least one lucid dream. In 2021, researchers held two-way conversations with people who were dreaming.",
+        "body": "## The idea\nA **lucid dream** is one where you realise you're dreaming, and sometimes can steer it. A 2016 meta-analysis found about **55%** of people have had at least one, and about a quarter have them monthly.\n\n## In your day\n- The moment in a dream when something feels off, like a clock with strange numbers, and you think \"wait…\"\n\n## The evidence\nIn the 1980s, Stephen LaBerge proved lucid dreams were real: dreamers made pre-agreed **eye movements** (left-right-left-right) that showed up on sleep monitors while they were clearly in REM sleep. In 2021, teams in four countries went further: they asked sleeping, lucid participants simple maths questions, and the dreamers answered correctly with eye signals, **from inside the dream**.\n\n## Why it matters\nLucid dreaming is being explored for treating recurring nightmares: realising \"this is a dream\" can let people change the ending.\n\n## But wait\nTrying hard to induce lucid dreams can disturb sleep quality. It is a curiosity to explore gently, not a performance target.\n\n## Try this\nA few times a day, ask yourself \"Am I dreaming?\" and check something, such as reading a line of text twice. The habit can carry into dreams, where text usually changes on second reading.",
+        "stat": "55%",
+        "statLabel": "of people have had at least one lucid dream"
+      },
+      "vi": {
+        "title": "Biết mình đang mơ",
+        "tease": "Có thể nói chuyện với người đang ngủ không?",
+        "key": "Khoảng một nửa số người từng có ít nhất một giấc mơ sáng suốt. Năm 2021, các nhà nghiên cứu đã trò chuyện hai chiều với người đang mơ.",
+        "body": "## Ý tưởng\n**Giấc mơ sáng suốt** (lucid dream) là giấc mơ mà bạn nhận ra mình đang mơ, và đôi khi điều khiển được nó. Một phân tích tổng hợp năm 2016 cho thấy khoảng **55%** mọi người từng có ít nhất một lần, và khoảng một phần tư có hằng tháng.\n\n## Trong đời thường\n- Khoảnh khắc trong mơ khi có gì đó sai sai, như chiếc đồng hồ hiện những con số lạ, và bạn nghĩ \"khoan đã…\"\n\n## Bằng chứng\nVào những năm 1980, Stephen LaBerge chứng minh giấc mơ sáng suốt là có thật: người mơ thực hiện những cử động mắt đã hẹn trước (trái-phải-trái-phải) hiện rõ trên máy theo dõi giấc ngủ trong lúc họ đang ở giai đoạn REM. Năm 2021, các nhóm ở bốn quốc gia đi xa hơn: họ hỏi những người đang ngủ và mơ sáng suốt các câu toán đơn giản, và người mơ trả lời đúng bằng tín hiệu mắt, **từ bên trong giấc mơ**.\n\n## Vì sao điều này quan trọng\nGiấc mơ sáng suốt đang được nghiên cứu để chữa ác mộng lặp lại: nhận ra \"đây là mơ\" có thể giúp người ta thay đổi cái kết.\n\n## Nhưng khoan đã\nCố gắng quá mức để tạo ra giấc mơ sáng suốt có thể làm giảm chất lượng giấc ngủ. Hãy khám phá nhẹ nhàng như một điều thú vị, đừng biến nó thành chỉ tiêu.\n\n## Thử ngay\nVài lần mỗi ngày, hãy tự hỏi \"Mình có đang mơ không?\" và kiểm tra một điều, như đọc một dòng chữ hai lần. Thói quen này có thể theo vào giấc mơ, nơi chữ thường thay đổi khi đọc lần thứ hai.",
+        "stat": "",
+        "statLabel": "số người từng có ít nhất một giấc mơ sáng suốt"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mys-dejavu",
+      "parent": "mys-t-dream",
+      "order": 62,
+      "color": "",
+      "related": [
+        "ai-memory",
+        "mys-precog"
+      ],
+      "sources": [
+        {
+          "label": "Cleary & Claxton (2018), Déjà vu: an illusion of prediction, Psychological Science",
+          "url": "https://doi.org/10.1177/0956797617743018"
+        },
+        {
+          "label": "Littlewood's law (overview)",
+          "url": "https://en.wikipedia.org/wiki/Littlewood%27s_law"
+        }
+      ],
+      "en": {
+        "title": "Déjà vu and the 'prophetic' dream",
+        "tease": "Why do some moments feel like they've happened before?",
+        "key": "Déjà vu feels like seeing the future. Experiments show it's familiarity without memory, and it doesn't actually predict what comes next.",
+        "body": "## The idea\nAbout two-thirds of people have felt **déjà vu**: the eerie sense that this exact moment has happened before. Many also feel they know what will happen next.\n\n## The evidence\nCognitive psychologist Anne Cleary recreated déjà vu in the lab using virtual scenes whose layout matched a scene people had seen earlier but couldn't recall. People felt déjà vu, and often a strong feeling that they could **predict** the next turn. When tested, they couldn't predict it any better than chance (Cleary & Claxton, 2018). The feeling of prediction was real; the prediction was not.\n\n## In your day\n- Walking into a café in a new city that \"feels familiar\", because its layout matches one you know but have forgotten.\n- A dream about a friend, then a message from them the next day.\n\n## The maths of 'prophetic' dreams\nMathematician J. E. Littlewood suggested that if we call a one-in-a-million event a \"miracle\", an ordinary person, noticing about one event per second for eight waking hours, will experience one roughly **every month**. With billions of people dreaming several dreams a night, some dreams will match tomorrow's news by pure chance, and those are the ones that get told.\n\n## But wait\nVery frequent, intense déjà vu can occasionally be linked to certain kinds of seizures. If it comes with confusion or lost time, mention it to a doctor.\n\n## Try this\nWhen déjà vu strikes, enjoy it, then look around: which detail feels familiar? You're catching your memory working behind the scenes.",
+        "stat": "~1 per month",
+        "statLabel": "how often a one-in-a-million coincidence happens to an ordinary person (Littlewood's law)"
+      },
+      "vi": {
+        "title": "Déjà vu và giấc mơ 'tiên tri'",
+        "tease": "Vì sao có những khoảnh khắc như đã từng xảy ra?",
+        "key": "Déjà vu có cảm giác như nhìn thấy tương lai. Thí nghiệm cho thấy nó là cảm giác quen thuộc mà không có ký ức, và nó không thật sự đoán được điều gì sắp tới.",
+        "body": "## Ý tưởng\nKhoảng hai phần ba số người từng trải qua **déjà vu**: cảm giác kỳ lạ rằng chính khoảnh khắc này đã từng xảy ra. Nhiều người còn cảm thấy mình biết điều gì sắp tới.\n\n## Bằng chứng\nNhà tâm lý học nhận thức Anne Cleary tái tạo déjà vu trong phòng thí nghiệm bằng những cảnh ảo có bố cục khớp với một cảnh người tham gia đã xem trước đó nhưng không nhớ ra. Họ cảm thấy déjà vu, và thường có cảm giác mạnh rằng mình có thể **đoán** khúc rẽ tiếp theo. Khi kiểm tra, họ không đoán đúng hơn may rủi (Cleary & Claxton, 2018). Cảm giác dự đoán là thật; còn dự đoán thì không.\n\n## Trong đời thường\n- Bước vào một quán cà phê ở thành phố lạ mà \"thấy quen\", vì bố cục của nó giống một nơi bạn biết nhưng đã quên.\n- Mơ thấy một người bạn, rồi hôm sau nhận tin nhắn của họ.\n\n## Toán học của giấc mơ 'tiên tri'\nNhà toán học J. E. Littlewood cho rằng nếu ta gọi một sự kiện một-phần-triệu là \"phép màu\", thì một người bình thường, để ý khoảng một sự kiện mỗi giây trong tám giờ thức, sẽ gặp một phép màu khoảng **mỗi tháng một lần**. Với hàng tỉ người mơ vài giấc mỗi đêm, sẽ có những giấc mơ trùng với tin tức ngày mai hoàn toàn do ngẫu nhiên, và đó là những giấc mơ được kể lại.\n\n## Nhưng khoan đã\nDéjà vu rất thường xuyên và dữ dội đôi khi có thể liên quan tới một số dạng co giật. Nếu nó đi kèm lú lẫn hay mất khoảng thời gian, hãy nói với bác sĩ.\n\n## Thử ngay\nKhi déjà vu xuất hiện, hãy tận hưởng nó, rồi nhìn quanh: chi tiết nào thấy quen? Bạn đang bắt gặp trí nhớ của mình làm việc sau hậu trường.",
+        "stat": "~1 lần/tháng",
+        "statLabel": "là tần suất một sự trùng hợp một-phần-triệu xảy ra với một người bình thường (định luật Littlewood)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}

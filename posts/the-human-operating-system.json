@@ -1,0 +1,355 @@
+{
+  "posts": [
+    {
+      "id": "hb",
+      "parent": "root",
+      "order": 18,
+      "color": "hb",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The Human Operating System",
+        "tease": "Everyday human behaviour",
+        "key": "Why you scroll, crave, repeat and believe, and who is really deciding.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Hệ điều hành của con người",
+        "tease": "Hành vi thường ngày của con người",
+        "key": "Vì sao bạn lướt, thèm muốn, lặp lại và tin tưởng, và ai thực sự đang quyết định.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-t-reward",
+      "parent": "hb",
+      "order": 30,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The reward machine",
+        "tease": "Craving, liking, scrolling",
+        "key": "Something in your head keeps score. It doesn't always score what you think.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Cỗ máy phần thưởng",
+        "tease": "Thèm muốn, thích thú, lướt mạng",
+        "key": "Có thứ gì đó trong đầu bạn đang ghi điểm. Nó không phải lúc nào cũng ghi điều bạn nghĩ.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-scroll",
+      "parent": "hb-t-reward",
+      "order": 19,
+      "color": "",
+      "related": [
+        "mh-anxiety",
+        "hb-want",
+        "soc-norms"
+      ],
+      "sources": [
+        {
+          "label": "Ferster & Skinner (1957), Schedules of Reinforcement",
+          "url": "https://en.wikipedia.org/wiki/Schedules_of_Reinforcement"
+        },
+        {
+          "label": "Baumeister et al. (2001), Bad is stronger than good, Review of General Psychology",
+          "url": "https://doi.org/10.1037/1089-2680.5.4.323"
+        },
+        {
+          "label": "Orben & Przybylski (2019), The association between adolescent well-being and digital technology use, Nature Human Behaviour",
+          "url": "https://doi.org/10.1038/s41562-018-0506-1"
+        },
+        {
+          "label": "BBC (2018), Aza Raskin on infinite scroll",
+          "url": "https://www.bbc.com/news/technology-44640959"
+        }
+      ],
+      "en": {
+        "title": "The slot machine in your pocket",
+        "tease": "Why can't you put the phone down?",
+        "key": "Endless feeds use the same reward schedule as slot machines. Unpredictable rewards keep the thumb moving long after the enjoyment stops.",
+        "body": "## The idea\nIn the 1950s, B. F. Skinner found that animals rewarded on an **unpredictable schedule** (sometimes after 3 presses, sometimes after 30) pressed harder and longer than animals rewarded predictably. Slot machines run on this principle. So does the feed in your pocket.\n\n## In your day\nYou unlock your phone to check the time. Twenty minutes later you put it down and still don't know what time it is. Each swipe *might* bring something great: a message, a laugh, outrage. The \"might\" is the hook.\n- Checking messages 'one last time' before sleep, three times.\n- Pulling down to refresh when you already know nothing new is there.\n\n## Why it works this way\n- **Variable reward.** Pull-to-refresh works like a slot lever.\n- **No stopping cues.** A newspaper ends and an episode ends. Infinite scroll removes the natural \"done\" moment. Its inventor, Aza Raskin, has publicly said he regrets the effect it has had.\n- **Negativity bias.** Bad news grabs us harder than good news (Baumeister et al., 2001, *\"Bad is stronger than good\"*). For ancestors, missing a threat cost more than missing a fruit. Feeds learn this and serve threats.\n\n## But wait\n\"Phone addiction\" is not a formal diagnosis, and the average effect is smaller than headlines suggest. A study of over 350,000 adolescents found that digital technology use explained at most 0.4% of the variation in their well-being (Orben & Przybylski, 2019). For some people the effect is large. For many it is modest. Look at your own pattern, not the panic.\n\n## Try this\nPut the stopping cues back:\n- Turn the screen grayscale in the evening, which makes colour rewards duller.\n- Move feed apps off your home screen. One extra tap breaks autopilot.\n- Decide the endpoint before you start: \"until the kettle boils.\"",
+        "stat": "0.4%",
+        "statLabel": "of the variation in teen well-being explained by tech use, in a study of 350,000+ adolescents"
+      },
+      "vi": {
+        "title": "Máy đánh bạc trong túi bạn",
+        "tease": "Vì sao bạn không thể đặt điện thoại xuống?",
+        "key": "Newsfeed vô tận dùng cùng lịch thưởng với máy đánh bạc. Phần thưởng khó đoán giữ ngón tay di chuyển rất lâu sau khi niềm vui đã hết.",
+        "body": "## Ý tưởng\nVào những năm 1950, B. F. Skinner phát hiện động vật được thưởng theo **lịch không đoán trước** (lúc sau 3 lần nhấn, lúc sau 30 lần) nhấn mạnh hơn và lâu hơn động vật được thưởng đều đặn. Máy đánh bạc chạy theo nguyên lý này. Newsfeed trong túi bạn cũng vậy.\n\n## Trong đời thường\nBạn mở điện thoại để xem giờ. Hai mươi phút sau bạn đặt nó xuống và vẫn không biết mấy giờ. Mỗi lần lướt *có thể* mang đến điều gì đó tuyệt vời: một tin nhắn, một tràng cười, một cơn phẫn nộ. Chữ \"có thể\" chính là lưỡi câu.\n- Kiểm tra tin nhắn \"lần cuối\" trước khi ngủ, ba lần.\n- Kéo xuống để làm mới dù biết chắc chẳng có gì mới.\n\n## Vì sao lại như vậy\n- **Phần thưởng biến thiên.** Kéo để làm mới hoạt động như cần gạt máy đánh bạc.\n- **Không có điểm dừng.** Tờ báo có trang cuối, tập phim có hồi kết. Cuộn vô tận xóa đi khoảnh khắc \"xong rồi\" tự nhiên. Người phát minh ra nó, Aza Raskin, đã công khai nói ông hối tiếc về tác động của nó.\n- **Thiên kiến tiêu cực.** Tin xấu níu ta mạnh hơn tin tốt (Baumeister và cộng sự, 2001, *\"Cái xấu mạnh hơn cái tốt\"*). Với tổ tiên, bỏ lỡ một mối nguy đắt hơn bỏ lỡ một trái cây. Newsfeed học được điều này và phục vụ mối nguy.\n\n## Nhưng khoan đã\n\"Nghiện điện thoại\" không phải chẩn đoán chính thức, và tác động trung bình nhỏ hơn tít báo gợi ý. Một nghiên cứu trên hơn 350.000 thanh thiếu niên cho thấy việc dùng công nghệ số giải thích tối đa 0,4% sự khác biệt về hạnh phúc của họ (Orben & Przybylski, 2019). Với một số người, tác động lớn. Với nhiều người, nó vừa phải. Hãy nhìn vào khuôn mẫu của chính bạn, không phải sự hoảng loạn.\n\n## Thử ngay\nĐặt lại những điểm dừng:\n- Chuyển màn hình sang đen trắng vào buổi tối, khiến phần thưởng màu sắc nhạt đi.\n- Dời ứng dụng newsfeed khỏi màn hình chính. Một lần chạm thêm phá vỡ chế độ lái tự động.\n- Quyết định điểm kết thúc trước khi bắt đầu: \"cho tới khi ấm nước sôi.\"",
+        "stat": "0,4%",
+        "statLabel": "sự khác biệt về hạnh phúc ở tuổi teen được giải thích bởi việc dùng công nghệ, trong nghiên cứu hơn 350.000 người"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-like",
+      "parent": "hb-t-reward",
+      "order": 20,
+      "color": "",
+      "related": [
+        "soc-matthew",
+        "vs-whybrain"
+      ],
+      "sources": [
+        {
+          "label": "Zajonc (1968), Attitudinal effects of mere exposure",
+          "url": "https://doi.org/10.1037/h0025848"
+        },
+        {
+          "label": "Salimpoor et al. (2011), Anatomically distinct dopamine release during anticipation and experience of peak emotion to music, Nature Neuroscience",
+          "url": "https://doi.org/10.1038/nn.2726"
+        },
+        {
+          "label": "Reber, Schwarz & Winkielman (2004), Processing fluency and aesthetic pleasure",
+          "url": "https://doi.org/10.1207/s15327957pspr0804_3"
+        },
+        {
+          "label": "Berlyne, D. E. (1971), Aesthetics and Psychobiology",
+          "url": "https://en.wikipedia.org/wiki/Daniel_Berlyne"
+        }
+      ],
+      "en": {
+        "title": "Why we like what we like",
+        "tease": "Why does the fifth listen sound better?",
+        "key": "We like what the brain can predict, plus a small surprise it can resolve. Familiarity breeds comfort, and a twist breeds delight.",
+        "body": "## The idea\nLiking is not random. Much of it comes down to **how easily the brain can process something**, and whether it delivers a small, satisfying surprise.\n\n## In your day\nA song you disliked on first listen becomes a favourite by the fifth. Many pop hits reuse the same four chords. The best stories feel both inevitable and surprising.\n- Ordering the same dish at your favourite restaurant, again.\n- A redesigned app feels wrong for a week, then feels normal, then the old one looks strange.\n\n## Why it works this way\n- **Mere exposure.** Robert Zajonc (1968) showed that people like shapes, words and faces more simply because they've seen them before. Familiar means safe, and safe feels good.\n- **Processing fluency.** Things that are easy to process feel more true and more beautiful (Reber, Schwarz & Winkielman, 2004).\n- **Anticipation.** A 2011 brain-imaging study by Salimpoor and colleagues found dopamine release both *before* and *during* the peak moments of favourite music. Part of the pleasure is the prediction itself.\n\n## The designer's version\nIndustrial designer Raymond Loewy called it **MAYA: Most Advanced Yet Acceptable**. Give people something new, but only one step beyond what they already know.\n\n## But wait\nToo much familiarity tips into boredom. Psychologist Daniel Berlyne described an inverted U: pleasure rises with complexity, then falls. Identity matters too. We often like things because of what liking them says about us.\n\n## Try this\n- To get an idea accepted: make it **80% familiar and 20% new**.\n- To grow your own taste: give something new **3–5 exposures** before you decide.",
+        "stat": "MAYA",
+        "statLabel": "Most Advanced Yet Acceptable: new, but only one step beyond the familiar"
+      },
+      "vi": {
+        "title": "Vì sao ta thích điều ta thích",
+        "tease": "Vì sao lần nghe thứ năm lại hay hơn?",
+        "key": "Ta thích những gì não đoán trước được, cộng một chút bất ngờ nó giải được. Quen thuộc sinh ra dễ chịu, và một cú twist sinh ra thích thú.",
+        "body": "## Ý tưởng\nSở thích không ngẫu nhiên. Phần lớn nó phụ thuộc vào **việc não xử lý một thứ dễ đến đâu**, và liệu nó có mang lại một bất ngờ nhỏ, thỏa mãn hay không.\n\n## Trong đời thường\nMột bài hát bạn không thích lần đầu trở thành bài yêu thích vào lần thứ năm. Nhiều bản hit dùng lại cùng bốn hợp âm. Những câu chuyện hay nhất vừa có vẻ tất yếu vừa bất ngờ.\n- Lại gọi đúng món cũ ở quán quen.\n- Một ứng dụng đổi giao diện trông sai sai cả tuần, rồi bình thường, rồi giao diện cũ lại trông lạ.\n\n## Vì sao lại như vậy\n- **Hiệu ứng tiếp xúc đơn thuần.** Robert Zajonc (1968) cho thấy người ta thích hình, chữ và khuôn mặt hơn chỉ vì đã thấy chúng trước đó. Quen nghĩa là an toàn, và an toàn thì dễ chịu.\n- **Sự trôi chảy khi xử lý.** Thứ dễ xử lý có vẻ đúng hơn và đẹp hơn (Reber, Schwarz & Winkielman, 2004).\n- **Sự mong đợi.** Một nghiên cứu hình ảnh não năm 2011 của Salimpoor và cộng sự phát hiện dopamine được giải phóng cả *trước* và *trong* những khoảnh khắc cao trào của bản nhạc yêu thích. Một phần niềm vui chính là việc dự đoán.\n\n## Phiên bản của nhà thiết kế\nNhà thiết kế công nghiệp Raymond Loewy gọi nó là **MAYA: Most Advanced Yet Acceptable** (mới nhất nhưng vẫn chấp nhận được). Cho người ta thứ gì đó mới, nhưng chỉ vượt một bước so với những gì họ đã biết.\n\n## Nhưng khoan đã\nQuá quen thì thành chán. Nhà tâm lý học Daniel Berlyne mô tả một đường chữ U ngược: niềm vui tăng theo độ phức tạp, rồi giảm. Bản sắc cũng quan trọng. Ta thường thích thứ gì đó vì việc thích nó nói lên điều gì về ta.\n\n## Thử ngay\n- Để một ý tưởng được chấp nhận: làm nó **80% quen thuộc và 20% mới**.\n- Để mở rộng gu của chính mình: cho điều mới **3–5 lần tiếp xúc** trước khi quyết định.",
+        "stat": "",
+        "statLabel": "Mới nhất nhưng vẫn chấp nhận được: mới, nhưng chỉ cách điều quen thuộc một bước"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-want",
+      "parent": "hb-t-reward",
+      "order": 21,
+      "color": "",
+      "related": [
+        "mh-depression",
+        "hb-scroll"
+      ],
+      "sources": [
+        {
+          "label": "Schultz, Dayan & Montague (1997), A neural substrate of prediction and reward, Science",
+          "url": "https://doi.org/10.1126/science.275.5306.1593"
+        },
+        {
+          "label": "Berridge & Robinson (2016), Liking, wanting, and the incentive-sensitization theory of addiction",
+          "url": "https://doi.org/10.1037/amp0000059"
+        },
+        {
+          "label": "Gruber, Gelman & Ranganath (2014), States of curiosity modulate hippocampus-dependent learning, Neuron",
+          "url": "https://doi.org/10.1016/j.neuron.2014.08.060"
+        }
+      ],
+      "en": {
+        "title": "Wanting is not liking",
+        "tease": "Why do you crave what you don't enjoy?",
+        "key": "The brain runs separate systems for wanting (dopamine) and for enjoying (small 'hedonic hotspots'). Modern life can trigger the first without feeding the second.",
+        "body": "## The idea\nYou need food, safety and connection to survive. But the brain does not just track survival. It runs a reward system that keeps you **moving towards** things. The surprise from neuroscience is that *wanting* and *liking* are different machines.\n\n## The mechanism\n- **Prediction error.** Wolfram Schultz (1997) showed that dopamine neurons fire when a reward is *better than expected*. Once a reward is predictable, they fire at the cue instead, and they dip when an expected reward doesn't arrive.\n- **Wanting, not pleasure.** Kent Berridge and Terry Robinson found that rats with dopamine depleted still showed \"liking\" reactions to sugar, but would not work to get it. Dopamine drives the chase, not the joy.\n- **Liking hotspots.** Actual pleasure comes from small \"hedonic hotspots\" using opioid and endocannabinoid signals: tiny regions, easily outvoted by the much larger wanting system.\n\n## Survival plus brain benefit\nCuriosity uses the same circuitry. Gruber and colleagues (2014) found that when people are curious, reward areas activate and they even remember unrelated information better. The brain rewards **information** as if it were food. That is why a cliff-hanger or an unread badge feels like hunger.\n\n## In your day\nCraving the notification more than enjoying the message. Filling the cart more eagerly than using what arrives.\n- The parcel is more exciting on its way than after it arrives.\n- Craving one more episode, then barely remembering it the next day.\n\n## But wait\nThis is simplified. Dopamine also shapes learning and movement, and \"dopamine detox\" is a misnomer, since you cannot fast from a neurotransmitter. The useful part is the distinction, not the slogan.\n\n## Try this\nBefore acting on a craving, ask: **\"Will I like this, or do I only want it?\"** Afterwards, score the enjoyment from 1 to 10. Within a week the numbers will tell you which wants are worth it.",
+        "stat": "2 systems",
+        "statLabel": "one for wanting, one for enjoying, and they often disagree"
+      },
+      "vi": {
+        "title": "Muốn không phải là thích",
+        "tease": "Vì sao bạn thèm thứ mà bạn chẳng thấy vui?",
+        "key": "Não vận hành hai hệ thống riêng: muốn (dopamine) và tận hưởng ('điểm nóng khoái cảm' nhỏ bé). Cuộc sống hiện đại có thể kích hoạt hệ thứ nhất mà không nuôi hệ thứ hai.",
+        "body": "## Ý tưởng\nBạn cần thức ăn, an toàn và kết nối để sống. Nhưng não không chỉ theo dõi sự sống còn. Nó vận hành một hệ thống phần thưởng giữ bạn **tiến về phía** mọi thứ. Điều bất ngờ từ khoa học thần kinh là *muốn* và *thích* là hai cỗ máy khác nhau.\n\n## Cơ chế\n- **Sai số dự đoán.** Wolfram Schultz (1997) cho thấy nơ-ron dopamine phát xung khi phần thưởng *tốt hơn mong đợi*. Khi phần thưởng đã dự đoán được, chúng phát xung ở tín hiệu báo trước, và giảm xuống khi phần thưởng mong đợi không tới.\n- **Muốn, không phải khoái lạc.** Kent Berridge và Terry Robinson phát hiện chuột bị cạn dopamine vẫn có phản ứng \"thích\" với đường, nhưng không chịu bỏ công để có nó. Dopamine thúc đẩy cuộc rượt đuổi, không phải niềm vui.\n- **Điểm nóng khoái cảm.** Niềm vui thật đến từ những \"điểm nóng\" nhỏ dùng tín hiệu opioid và endocannabinoid: những vùng tí hon, dễ bị hệ thống muốn lớn hơn nhiều lấn át.\n\n## Sinh tồn cộng lợi ích cho não\nSự tò mò dùng chung mạch này. Gruber và cộng sự (2014) phát hiện khi người ta tò mò, vùng phần thưởng kích hoạt và họ còn nhớ tốt hơn cả thông tin không liên quan. Não thưởng cho **thông tin** như thể nó là thức ăn. Vì thế một đoạn kết lửng hay một chấm đỏ chưa đọc lại có cảm giác như cơn đói.\n\n## Trong đời thường\nThèm thông báo hơn là tận hưởng tin nhắn. Hăng hái thêm hàng vào giỏ hơn là dùng những gì được giao tới.\n- Gói hàng hấp dẫn khi đang trên đường hơn là khi đã tới.\n- Thèm thêm một tập phim, rồi hôm sau gần như chẳng nhớ gì.\n\n## Nhưng khoan đã\nĐây là cách nói đơn giản hóa. Dopamine còn định hình việc học và vận động, và \"cai dopamine\" là cách gọi sai, vì bạn không thể nhịn một chất dẫn truyền thần kinh. Phần hữu ích là sự phân biệt, không phải khẩu hiệu.\n\n## Thử ngay\nTrước khi chiều theo một cơn thèm, hãy hỏi: **\"Mình sẽ thích điều này, hay chỉ đang muốn nó?\"** Sau đó, chấm mức tận hưởng từ 1 đến 10. Trong một tuần, những con số sẽ cho bạn biết cơn muốn nào đáng giá.",
+        "stat": "2 hệ thống",
+        "statLabel": "một để muốn, một để tận hưởng, và chúng thường bất đồng"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-t-auto",
+      "parent": "hb",
+      "order": 31,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Autopilot and bandwidth",
+        "tease": "Habits and the narrow pipe",
+        "key": "Most of your day runs without you. That's not a bug.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Lái tự động và băng thông",
+        "tease": "Thói quen và đường ống hẹp",
+        "key": "Phần lớn ngày của bạn tự chạy mà không cần bạn. Đó không phải lỗi.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-habit",
+      "parent": "hb-t-auto",
+      "order": 22,
+      "color": "",
+      "related": [
+        "psy-willpower",
+        "mh-tools"
+      ],
+      "sources": [
+        {
+          "label": "Wood, Quinn & Kashy (2002), Habits in everyday life",
+          "url": "https://doi.org/10.1037/0022-3514.83.6.1281"
+        },
+        {
+          "label": "Lally et al. (2010), How are habits formed, European Journal of Social Psychology",
+          "url": "https://doi.org/10.1002/ejsp.674"
+        },
+        {
+          "label": "Graybiel (2008), Habits, rituals, and the evaluative brain",
+          "url": "https://doi.org/10.1146/annurev.neuro.29.051605.112851"
+        },
+        {
+          "label": "Gollwitzer & Sheeran (2006), Implementation intentions and goal achievement",
+          "url": "https://doi.org/10.1016/S0065-2601(06)38002-1"
+        },
+        {
+          "label": "Cowan (2001), The magical number 4 in short-term memory, Behavioral and Brain Sciences",
+          "url": "https://doi.org/10.1017/S0140525X01003922"
+        }
+      ],
+      "en": {
+        "title": "Habits: the brain's autopilot",
+        "tease": "Who drove you home today?",
+        "key": "Habits are the brain's compression trick. Repeated actions are packed into one automatic routine so attention is free for what's new. What they save is mostly attention, more than calories.",
+        "body": "## The idea\nAbout **43%** of daily actions are performed almost every day, in the same context, often while thinking about something else (Wood, Quinn & Kashy, 2002). Habits are not a flaw. They are how a limited mind copes with an unlimited world.\n\n## The mechanism\nMIT neuroscientist Ann Graybiel recorded rats learning a maze. At first, the basal ganglia were active throughout the run. Once the route became a habit, activity spiked at the **start and the end** and went quiet in between. The brain had packed the whole sequence into one unit, a process called **chunking**.\n\n## Is it about saving energy?\nPartly, but not the way people think. Your brain burns about 20 watts whether you're solving equations or daydreaming. Hard thinking adds only a little. The scarce resource habits save is **attention**: working memory holds only around four chunks at once (Cowan, 2001). Automating the routine frees those slots for what is new or dangerous. So yes, it's efficiency, but of bandwidth more than calories.\n\n## How long does it take?\nLally and colleagues (2010) found a median of **66 days** for a new behaviour to become automatic, ranging from 18 to 254 days. \"21 days\" is a myth.\n\n## In your day\nYou drive home and don't remember the drive. You reach for your phone at every red light.\n- Typing your old password after you changed it.\n- Reaching for a light switch in a house you moved out of years ago.\n\n## But wait\nHabits are tied to context, so they break when the context changes. Moving house or starting a new job is a rare window to rebuild routines.\n\n## Try this\nDesign the cue rather than relying on willpower: **\"After I [existing habit], I will [tiny new habit].\"** These *implementation intentions* had a medium-to-large effect on reaching goals across 94 studies (Gollwitzer & Sheeran, 2006).",
+        "stat": "43%",
+        "statLabel": "of daily actions are habits, done almost every day in the same context"
+      },
+      "vi": {
+        "title": "Thói quen: chế độ lái tự động của não",
+        "tease": "Ai đã lái xe đưa bạn về nhà hôm nay?",
+        "key": "Thói quen là mẹo nén của não. Hành động lặp lại được đóng gói thành một quy trình tự động để chú ý được rảnh cho điều mới. Thứ chúng tiết kiệm chủ yếu là sự chú ý, hơn là calo.",
+        "body": "## Ý tưởng\nKhoảng **43%** hành động hằng ngày được thực hiện gần như mỗi ngày, trong cùng bối cảnh, thường trong lúc đang nghĩ chuyện khác (Wood, Quinn & Kashy, 2002). Thói quen không phải khiếm khuyết. Đó là cách một tâm trí giới hạn đối phó với một thế giới vô hạn.\n\n## Cơ chế\nNhà thần kinh học Ann Graybiel của MIT ghi lại hoạt động não của chuột khi học đi mê cung. Ban đầu, hạch nền hoạt động suốt quãng đường. Khi lộ trình thành thói quen, hoạt động bùng lên ở **điểm bắt đầu và kết thúc** và im lặng ở giữa. Não đã đóng gói cả chuỗi thành một đơn vị, một quá trình gọi là **gom cụm** (chunking).\n\n## Có phải để tiết kiệm năng lượng?\nMột phần, nhưng không theo cách người ta nghĩ. Não đốt khoảng 20 watt dù bạn giải phương trình hay mơ màng. Suy nghĩ căng thẳng chỉ cộng thêm chút ít. Nguồn lực khan hiếm mà thói quen tiết kiệm là **sự chú ý**: trí nhớ làm việc chỉ giữ được khoảng bốn cụm cùng lúc (Cowan, 2001). Tự động hóa thói quen giải phóng những chỗ đó cho điều mới hoặc nguy hiểm. Vậy đúng, đó là hiệu quả, nhưng là hiệu quả băng thông nhiều hơn calo.\n\n## Mất bao lâu?\nLally và cộng sự (2010) cho thấy trung vị là **66 ngày** để một hành vi mới trở nên tự động, dao động từ 18 đến 254 ngày. \"21 ngày\" là chuyện hoang đường.\n\n## Trong đời thường\nBạn lái xe về nhà mà không nhớ gì về quãng đường. Bạn với lấy điện thoại ở mỗi đèn đỏ.\n- Gõ mật khẩu cũ sau khi đã đổi.\n- Với tay tìm công tắc đèn ở căn nhà bạn đã dọn đi từ nhiều năm.\n\n## Nhưng khoan đã\nThói quen gắn với bối cảnh, nên chúng gãy khi bối cảnh thay đổi. Chuyển nhà hay đổi việc là cánh cửa hiếm hoi để xây lại thói quen.\n\n## Thử ngay\nThiết kế tín hiệu thay vì dựa vào ý chí: **\"Sau khi tôi [thói quen sẵn có], tôi sẽ [thói quen mới tí hon].\"** Những *ý định thực thi* này có tác động từ trung bình đến lớn tới việc đạt mục tiêu qua 94 nghiên cứu (Gollwitzer & Sheeran, 2006).",
+        "stat": "",
+        "statLabel": "hành động hằng ngày là thói quen, làm gần như mỗi ngày trong cùng bối cảnh"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-bits",
+      "parent": "hb-t-auto",
+      "order": 23,
+      "color": "",
+      "related": [
+        "psy-attention",
+        "mh-adhd",
+        "psy-volume"
+      ],
+      "sources": [
+        {
+          "label": "Zheng & Meister (2025), The unbearable slowness of being: Why do we live at 10 bits/s? Neuron",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39694032/"
+        },
+        {
+          "label": "Coupé et al. (2019), Different languages, similar encoding efficiency, Science Advances",
+          "url": "https://doi.org/10.1126/sciadv.aaw2594"
+        },
+        {
+          "label": "Caltech Magazine: The remarkably slow speed of thought",
+          "url": "https://magazine.caltech.edu/post/speed-of-thought-meister-zheng"
+        },
+        {
+          "label": "Cowan (2001), The magical number 4 in short-term memory, Behavioral and Brain Sciences",
+          "url": "https://doi.org/10.1017/S0140525X01003922"
+        }
+      ],
+      "en": {
+        "title": "Ten bits per second",
+        "tease": "How fast is a thought?",
+        "key": "Your senses take in around a billion bits per second, but conscious thought and action run at about 10. You are a narrow pipe under a firehose.",
+        "body": "## The idea\nIn 2024, Caltech neuroscientists Jieyu Zheng and Markus Meister asked a simple question: how fast does human behaviour actually process information? Across typing, speaking, playing video games, solving Rubik's cubes and memory contests, the answer kept landing near **10 bits per second**.\n\n## The gap\nYour sensory systems take in information at around **a billion bits per second**. Somewhere between eye and action, the stream is cut by a factor of about 100 million. The authors call this \"the unbearable slowness of being.\"\n\n## More evidence\n- **Speech converges too.** Coupé and colleagues (2019) compared 17 languages. Some are spoken fast with less information per syllable, others slowly with more. All converged on about **39 bits per second**.\n- **Working memory** holds around four chunks at a time (Cowan, 2001).\n\n## In your day\n- Three people talk at once in a meeting and you catch none of them.\n- A slide with twelve bullet points leaves the audience remembering zero.\n- You can't really read and listen to a podcast at the same time.\n- You can't follow two conversations at once at a party.\n- Turning the car radio down to find a parking space.\n\n## Why it might be this way\nZheng and Meister suggest that early brains evolved to steer one body along one path: *one thing at a time*. Massive parallel processing happens below awareness, but the conscious \"output channel\" stays single-lane.\n\n## But wait\nThe 10 bits figure describes the bottleneck of behaviour, not the whole brain. Unconsciously, your brain processes huge amounts in parallel: balance, faces, grammar. The pipe is narrow. The machinery behind it is not.\n\n## Try this\nFor every message you send: **one message, one ask.** Respect the other person's 10 bits.",
+        "stat": "10 bits/s",
+        "statLabel": "conscious throughput, against about a billion bits per second arriving at the senses"
+      },
+      "vi": {
+        "title": "Mười bit mỗi giây",
+        "tease": "Một ý nghĩ nhanh đến mức nào?",
+        "key": "Giác quan của bạn tiếp nhận khoảng một tỉ bit mỗi giây, nhưng suy nghĩ và hành động có ý thức chạy ở khoảng 10. Bạn là một đường ống hẹp dưới một vòi cứu hỏa.",
+        "body": "## Ý tưởng\nNăm 2024, hai nhà thần kinh học của Caltech, Jieyu Zheng và Markus Meister, đặt một câu hỏi đơn giản: hành vi con người thực sự xử lý thông tin nhanh đến đâu? Qua gõ phím, nói, chơi game, giải Rubik và thi trí nhớ, câu trả lời cứ rơi quanh **10 bit mỗi giây**.\n\n## Khoảng cách\nCác hệ giác quan của bạn tiếp nhận thông tin ở mức khoảng **một tỉ bit mỗi giây**. Ở đâu đó giữa mắt và hành động, dòng chảy bị cắt đi khoảng 100 triệu lần. Các tác giả gọi đây là \"sự chậm chạp không chịu nổi của tồn tại\".\n\n## Thêm bằng chứng\n- **Lời nói cũng hội tụ.** Coupé và cộng sự (2019) so sánh 17 ngôn ngữ. Có ngôn ngữ nói nhanh với ít thông tin mỗi âm tiết, có ngôn ngữ nói chậm với nhiều hơn. Tất cả hội tụ về khoảng **39 bit mỗi giây**.\n- **Trí nhớ làm việc** giữ khoảng bốn cụm cùng lúc (Cowan, 2001).\n\n## Trong đời thường\n- Ba người nói cùng lúc trong cuộc họp và bạn chẳng nghe được ai.\n- Một slide có mười hai gạch đầu dòng khiến khán giả nhớ được con số không.\n- Bạn không thể thực sự vừa đọc vừa nghe podcast.\n- Ở bữa tiệc, bạn không theo kịp hai cuộc trò chuyện cùng lúc.\n- Vặn nhỏ radio trên xe để tìm chỗ đỗ.\n\n## Vì sao có thể như vậy\nZheng và Meister cho rằng những bộ não đầu tiên tiến hóa để điều khiển một cơ thể trên một lối đi: *mỗi lần một việc*. Xử lý song song khổng lồ diễn ra bên dưới ý thức, nhưng \"kênh đầu ra\" có ý thức vẫn chỉ một làn.\n\n## Nhưng khoan đã\nCon số 10 bit mô tả nút thắt cổ chai của hành vi, không phải toàn bộ não. Một cách vô thức, não xử lý song song khối lượng khổng lồ: thăng bằng, khuôn mặt, ngữ pháp. Đường ống thì hẹp. Cỗ máy phía sau thì không.\n\n## Thử ngay\nVới mỗi tin nhắn bạn gửi: **một tin nhắn, một yêu cầu.** Hãy tôn trọng 10 bit của người khác.",
+        "stat": "",
+        "statLabel": "lưu lượng có ý thức, so với khoảng một tỉ bit mỗi giây đến từ giác quan"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-optimize",
+      "parent": "hb-t-auto",
+      "order": 24,
+      "color": "",
+      "related": [
+        "psy-residue",
+        "hb-bits"
+      ],
+      "sources": [
+        {
+          "label": "Simon, H. A. (1971), Designing organizations for an information-rich world",
+          "url": "https://en.wikipedia.org/wiki/Attention_economy"
+        },
+        {
+          "label": "APA: Multitasking, switching costs",
+          "url": "https://www.apa.org/topics/research/multitasking"
+        },
+        {
+          "label": "Rayner et al. (2016), So much to read, so little time, Psychological Science in the Public Interest",
+          "url": "https://doi.org/10.1177/1529100615623267"
+        },
+        {
+          "label": "Mark, G. (2023), Attention Span",
+          "url": "https://gloriamark.com/attention-span/"
+        },
+        {
+          "label": "Baird et al. (2012), Inspired by distraction: mind wandering facilitates creative incubation, Psychological Science",
+          "url": "https://doi.org/10.1177/0956797612446024"
+        }
+      ],
+      "en": {
+        "title": "Should we optimise the flow?",
+        "tease": "Is more information making you know less?",
+        "key": "We cannot widen the 10-bit pipe, so the optimisation is not more input. It is better filtering, compression and timing, while protecting empty time.",
+        "body": "## The idea\nIn 1971 the economist Herbert Simon wrote: *\"A wealth of information creates a poverty of attention.\"* We built a world of infinite input for a mind with a fixed output. So yes, we need to optimise, but in the opposite direction from most \"productivity\" advice.\n\n## What doesn't work\n- **More input, faster.** A major review of speed-reading research (Rayner et al., 2016) found a trade-off: as reading speed rises, comprehension falls.\n- **Multitasking.** Switching between tasks has a measurable cost each time (Rubinstein, Meyer & Evans, 2001). The American Psychological Association notes that frequent switching can cost up to 40% of productive time.\n- **Constant interruptions.** Gloria Mark, who studies attention at UC Irvine, reports that people take on average around 23 minutes to return to an interrupted task.\n\n## What works\n- **Compress.** Turn information into chunks: a story, a framework, a rule of three. Lead with the conclusion (BLUF: *bottom line up front*).\n- **Filter.** Choose your inputs on purpose. Batch notifications two or three times a day.\n- **Time it.** Protect blocks for deep work, and put shallow work in its own slot.\n- **Offload, but understand.** Notes and AI can hold details. Make sure *you* hold the meaning.\n\n## In your day\nA team lead rewrites her weekly update from 14 paragraphs into: *one-line status, three bullets, one decision needed by Friday.* Replies go from zero to same-day.\n- Thirty browser tabs open, none of them read.\n- A week of meetings that 'shared information', and nobody remembers what was decided.\n\n## But wait\nOver-optimisation kills serendipity. Mind-wandering and boredom help creativity: Baird and colleagues (2012) found that an undemanding task during a break improved creative problem-solving afterwards. **Optimise away the noise, not the empty space.**\n\n## Try this\nA message template you can reuse:\n```\nStatus: (one line)\nKey points: (max 3 bullets)\nI need from you: (one ask + deadline)\n```",
+        "stat": "40%",
+        "statLabel": "of productive time that frequent task-switching can cost, according to the APA"
+      },
+      "vi": {
+        "title": "Có nên tối ưu dòng chảy?",
+        "tease": "Nhiều thông tin hơn có đang khiến bạn biết ít hơn?",
+        "key": "Ta không thể nới rộng đường ống 10 bit, nên tối ưu không phải là thêm đầu vào. Mà là lọc, nén và chọn thời điểm tốt hơn, đồng thời bảo vệ những khoảng trống.",
+        "body": "## Ý tưởng\nNăm 1971, nhà kinh tế học Herbert Simon viết: *\"Sự giàu có về thông tin tạo ra sự nghèo nàn về chú ý.\"* Chúng ta xây một thế giới đầu vào vô tận cho một tâm trí có đầu ra cố định. Vậy đúng, ta cần tối ưu, nhưng theo hướng ngược lại với phần lớn lời khuyên \"năng suất\".\n\n## Điều không hiệu quả\n- **Thêm đầu vào, nhanh hơn.** Một tổng quan lớn về nghiên cứu đọc nhanh (Rayner và cộng sự, 2016) cho thấy có sự đánh đổi: tốc độ đọc tăng thì mức hiểu giảm.\n- **Làm nhiều việc cùng lúc.** Chuyển đổi giữa các việc có cái giá đo được mỗi lần (Rubinstein, Meyer & Evans, 2001). Hiệp hội Tâm lý học Hoa Kỳ (APA) lưu ý chuyển đổi thường xuyên có thể làm mất tới 40% thời gian làm việc hiệu quả.\n- **Bị ngắt quãng liên tục.** Gloria Mark, người nghiên cứu sự chú ý tại UC Irvine, cho biết trung bình người ta mất khoảng 23 phút để quay lại một việc bị ngắt.\n\n## Điều hiệu quả\n- **Nén.** Biến thông tin thành các cụm: một câu chuyện, một khung, quy tắc ba điểm. Nói kết luận trước (BLUF: *bottom line up front*).\n- **Lọc.** Chọn đầu vào có chủ đích. Gom thông báo lại xem hai, ba lần mỗi ngày.\n- **Chọn thời điểm.** Bảo vệ những khối thời gian cho việc sâu, và xếp việc nông vào khung riêng.\n- **Phó thác, nhưng phải hiểu.** Ghi chép và AI có thể giữ chi tiết. Hãy chắc rằng *bạn* giữ ý nghĩa.\n\n## Trong đời thường\nMột trưởng nhóm viết lại báo cáo tuần từ 14 đoạn thành: *một dòng tình trạng, ba gạch đầu dòng, một quyết định cần trước thứ Sáu.* Số phản hồi từ con số không thành ngay trong ngày.\n- Ba mươi tab trình duyệt đang mở, chẳng tab nào được đọc.\n- Một tuần họp hành để \"chia sẻ thông tin\", và chẳng ai nhớ đã quyết định gì.\n\n## Nhưng khoan đã\nTối ưu quá mức giết chết sự tình cờ. Mơ màng và buồn chán giúp sáng tạo: Baird và cộng sự (2012) phát hiện làm một việc nhẹ nhàng trong giờ nghỉ cải thiện khả năng giải quyết vấn đề sáng tạo sau đó. **Hãy tối ưu bỏ đi tiếng ồn, không phải khoảng trống.**\n\n## Thử ngay\nMột khuôn mẫu tin nhắn dùng lại được:\n```\nTình trạng: (một dòng)\nĐiểm chính: (tối đa 3 gạch đầu dòng)\nTôi cần từ bạn: (một yêu cầu + hạn chót)\n```",
+        "stat": "",
+        "statLabel": "thời gian làm việc hiệu quả có thể mất vì chuyển đổi việc liên tục, theo APA"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}

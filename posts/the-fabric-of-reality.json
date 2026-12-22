@@ -1,0 +1,303 @@
+{
+  "posts": [
+    {
+      "id": "phy",
+      "parent": "root",
+      "order": 77,
+      "color": "phy",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The Fabric of Reality",
+        "tease": "Physics: quantum and relativity",
+        "key": "Time bends, particles hesitate, and your phone quietly corrects for both.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Tấm vải của thực tại",
+        "tease": "Vật lý: lượng tử và tương đối",
+        "key": "Thời gian bị bẻ cong, hạt vật chất lưỡng lự, và điện thoại của bạn lặng lẽ hiệu chỉnh cả hai.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-t-quantum",
+      "parent": "phy",
+      "order": 78,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The quantum world",
+        "tease": "Where reality runs on probability",
+        "key": "At the smallest scales, things don't have one place until you look. And yet your phone depends on it.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Thế giới lượng tử",
+        "tease": "Nơi thực tại vận hành bằng xác suất",
+        "key": "Ở thang nhỏ nhất, mọi thứ không có một vị trí duy nhất cho tới khi bạn nhìn. Thế nhưng điện thoại của bạn phụ thuộc vào điều đó.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-quantum",
+      "parent": "phy-t-quantum",
+      "order": 80,
+      "color": "",
+      "related": [
+        "mys-retro",
+        "phy-qmind"
+      ],
+      "sources": [
+        {
+          "label": "Tonomura et al. (1989), Demonstration of single-electron buildup of an interference pattern, American Journal of Physics",
+          "url": "https://doi.org/10.1119/1.16104"
+        },
+        {
+          "label": "Double-slit experiment (overview)",
+          "url": "https://en.wikipedia.org/wiki/Double-slit_experiment"
+        }
+      ],
+      "en": {
+        "title": "Reality runs on probability",
+        "tease": "Can one particle go through two doors at once?",
+        "key": "Fire single electrons at two slits and, one dot at a time, they build a pattern only waves can make. Nature deals in probabilities, and your phone relies on it.",
+        "body": "## The idea\nIn 1989, a team at Hitachi fired electrons **one at a time** at a barrier with two slits. Each electron landed as a single dot. But as thousands of dots accumulated, they formed stripes, an **interference pattern** that only makes sense if each electron somehow passed through both slits like a wave. Check which slit it went through, and the stripes vanish.\n\n## In your day\n- Your phone's chips contain billions of transistors, designed using quantum theory.\n- LEDs, lasers in barcode scanners, and MRI scanners in hospitals all depend on quantum effects.\n- The Sun shines partly thanks to **quantum tunnelling**: protons in its core fuse even though, by classical physics, they shouldn't have enough energy to get close enough.\n\n## Why it works this way\nQuantum mechanics describes particles with a **wave function**, which gives the probability of finding them in each place. Before a measurement, a particle can be in a **superposition** of possibilities. The measurement gives one definite result, with odds set by the wave function (the Born rule).\n\n## But wait\nWhat \"measurement\" really means is still debated. Interpretations range from the wave function \"collapsing\", to every possibility happening in branching worlds. All of them predict the same experimental results. The maths works perfectly; the meaning is still argued about a century later.\n\n## Try this\nNext time someone uses \"quantum\" to sell a product, ask: **which quantum effect, and at what scale?** Real quantum effects are tiny and fragile. Marketing ones rarely are.",
+        "stat": "Billions",
+        "statLabel": "of transistors in your phone, each working because of quantum physics"
+      },
+      "vi": {
+        "title": "Thực tại vận hành bằng xác suất",
+        "tease": "Một hạt có thể đi qua hai cửa cùng lúc?",
+        "key": "Bắn từng electron một qua hai khe và, từng chấm một, chúng tạo nên một hoa văn chỉ sóng mới tạo được. Tự nhiên vận hành bằng xác suất, và điện thoại của bạn dựa vào điều đó.",
+        "body": "## Ý tưởng\nNăm 1989, một nhóm tại Hitachi bắn electron **từng hạt một** vào một tấm chắn có hai khe. Mỗi electron rơi xuống thành một chấm. Nhưng khi hàng nghìn chấm tích tụ, chúng tạo thành những vạch sọc, một **vân giao thoa** chỉ có nghĩa nếu mỗi electron bằng cách nào đó đi qua cả hai khe như một con sóng. Kiểm tra xem nó đi qua khe nào, và những vạch sọc biến mất.\n\n## Trong đời thường\n- Chip trong điện thoại chứa hàng tỉ bóng bán dẫn, được thiết kế dựa trên lý thuyết lượng tử.\n- Đèn LED, tia laser trong máy quét mã vạch, và máy chụp cộng hưởng từ (MRI) ở bệnh viện đều dựa vào hiệu ứng lượng tử.\n- Mặt Trời phát sáng một phần nhờ **hiệu ứng đường hầm lượng tử**: các proton trong lõi hợp nhất dù, theo vật lý cổ điển, chúng không đủ năng lượng để tiến đủ gần nhau.\n\n## Vì sao lại như vậy\nCơ học lượng tử mô tả hạt bằng một **hàm sóng**, cho biết xác suất tìm thấy chúng ở mỗi nơi. Trước khi đo, một hạt có thể ở trạng thái **chồng chất** của nhiều khả năng. Phép đo cho ra một kết quả xác định, với tỉ lệ do hàm sóng quyết định (quy tắc Born).\n\n## Nhưng khoan đã\n\"Phép đo\" thật sự là gì vẫn còn tranh luận. Các cách diễn giải trải dài từ hàm sóng \"sụp đổ\", tới mọi khả năng đều xảy ra trong những thế giới rẽ nhánh. Tất cả đều dự đoán cùng một kết quả thí nghiệm. Toán học vận hành hoàn hảo; còn ý nghĩa thì vẫn bị tranh cãi sau một thế kỷ.\n\n## Thử ngay\nLần tới khi ai đó dùng chữ \"lượng tử\" để bán sản phẩm, hãy hỏi: **hiệu ứng lượng tử nào, và ở thang đo nào?** Hiệu ứng lượng tử thật thì nhỏ bé và mong manh. Hiệu ứng lượng tử trong quảng cáo thì hiếm khi như vậy.",
+        "stat": "Hàng tỉ",
+        "statLabel": "bóng bán dẫn trong điện thoại của bạn, mỗi cái hoạt động nhờ vật lý lượng tử"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-entangle",
+      "parent": "phy-quantum",
+      "order": 81,
+      "color": "",
+      "related": [
+        "mys-precog"
+      ],
+      "sources": [
+        {
+          "label": "Nobel Prize in Physics 2022 (press release)",
+          "url": "https://www.nobelprize.org/prizes/physics/2022/press-release/"
+        },
+        {
+          "label": "Yin et al. (2017), Satellite-based entanglement distribution over 1200 kilometers, Science",
+          "url": "https://doi.org/10.1126/science.aan3211"
+        }
+      ],
+      "en": {
+        "title": "Entanglement: spooky, but silent",
+        "tease": "Can two particles stay connected across space?",
+        "key": "Entangled particles show correlations that no hidden script could explain, even across 1,200 km. But they can't be used to send a message faster than light.",
+        "body": "## The idea\nEinstein called it \"spooky action at a distance\". Two particles can be prepared so their properties are linked: measure one, and you instantly know what you'll find for the other, however far away it is. In 1964, John Bell showed a way to test whether this could be explained by hidden pre-set instructions. Experiments said no.\n\n## The evidence\nThe 2022 Nobel Prize in Physics went to Alain Aspect, John Clauser and Anton Zeilinger for experiments that confirmed entanglement and violated Bell's inequalities. In 2017, China's Micius satellite distributed entangled photons to ground stations **1,200 km** apart.\n\n## In your day\n- Not much yet, but **quantum encryption** uses entanglement so any eavesdropping leaves detectable traces. Some banks and governments are testing it.\n\n## The crucial limit\nEntanglement creates **correlation, not communication**. Each person sees random results. Only when they compare notes, by ordinary slow channels, does the pattern appear. So no messages travel faster than light, and relativity is safe.\n\n## But wait\n\"Entanglement\" is often borrowed for claims about telepathy or soulmates. The physics doesn't support that: entanglement is fragile and breaks almost instantly in warm, noisy environments like a body.\n\n## Try this\nThink of entanglement like two sealed envelopes that always contain opposite cards, except that, weirder still, experiments show the cards weren't decided until someone opened one.",
+        "stat": "1,200 km",
+        "statLabel": "distance over which a Chinese satellite distributed entangled photons (2017)"
+      },
+      "vi": {
+        "title": "Vướng víu: kỳ quái, nhưng im lặng",
+        "tease": "Hai hạt có thể giữ liên kết xuyên không gian?",
+        "key": "Các hạt vướng víu cho thấy những tương quan không kịch bản ẩn nào giải thích được, kể cả cách nhau 1.200 km. Nhưng không thể dùng chúng để gửi tin nhắn nhanh hơn ánh sáng.",
+        "body": "## Ý tưởng\nEinstein gọi nó là \"tác động ma quái từ xa\". Hai hạt có thể được chuẩn bị sao cho tính chất của chúng gắn với nhau: đo một hạt, và ngay lập tức bạn biết mình sẽ thấy gì ở hạt kia, dù nó ở xa đến đâu. Năm 1964, John Bell chỉ ra cách kiểm tra liệu điều này có thể được giải thích bằng những chỉ dẫn ẩn đặt sẵn hay không. Thí nghiệm nói không.\n\n## Bằng chứng\nGiải Nobel Vật lý 2022 trao cho Alain Aspect, John Clauser và Anton Zeilinger vì các thí nghiệm xác nhận sự vướng víu và vi phạm bất đẳng thức Bell. Năm 2017, vệ tinh Mặc Tử của Trung Quốc phân phối các photon vướng víu tới những trạm mặt đất cách nhau **1.200 km**.\n\n## Trong đời thường\n- Chưa nhiều, nhưng **mã hóa lượng tử** dùng sự vướng víu để bất kỳ ai nghe lén cũng để lại dấu vết phát hiện được. Một số ngân hàng và chính phủ đang thử nghiệm.\n\n## Giới hạn then chốt\nVướng víu tạo ra **tương quan, không phải liên lạc**. Mỗi người thấy kết quả ngẫu nhiên. Chỉ khi họ so sánh ghi chép, qua những kênh bình thường, chậm chạp, khuôn mẫu mới hiện ra. Vì thế không có tin nhắn nào đi nhanh hơn ánh sáng, và thuyết tương đối vẫn an toàn.\n\n## Nhưng khoan đã\n\"Vướng víu\" hay bị mượn cho những tuyên bố về thần giao cách cảm hay tri kỷ. Vật lý không ủng hộ điều đó: sự vướng víu mong manh và vỡ gần như ngay lập tức trong môi trường ấm, nhiễu như cơ thể.\n\n## Thử ngay\nHãy hình dung vướng víu như hai phong bì dán kín luôn chứa hai lá bài ngược nhau, chỉ có điều, kỳ lạ hơn, thí nghiệm cho thấy lá bài chưa được quyết định cho tới khi ai đó mở một phong bì.",
+        "stat": "1.200 km",
+        "statLabel": "khoảng cách một vệ tinh Trung Quốc phân phối các photon vướng víu (2017)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-qmind",
+      "parent": "phy-quantum",
+      "order": 82,
+      "color": "",
+      "related": [
+        "vs-split",
+        "vs-whybrain"
+      ],
+      "sources": [
+        {
+          "label": "Tegmark (2000), Importance of quantum decoherence in brain processes, Physical Review E",
+          "url": "https://doi.org/10.1103/PhysRevE.61.4194"
+        },
+        {
+          "label": "Hameroff & Penrose (2014), Consciousness in the universe: a review of the 'Orch OR' theory, Physics of Life Reviews",
+          "url": "https://doi.org/10.1016/j.plrev.2013.08.002"
+        }
+      ],
+      "en": {
+        "title": "Is your mind quantum?",
+        "tease": "Could consciousness be a quantum effect?",
+        "key": "A famous theory says consciousness arises from quantum effects in brain cells. Most physicists doubt it: the brain is too warm and wet for quantum states to survive long enough.",
+        "body": "## The idea\nPhysicist Roger Penrose and anaesthesiologist Stuart Hameroff proposed **Orch-OR**: consciousness arises from quantum processes in tiny structures inside neurons called microtubules. It's a bold idea from serious scientists, and it captures something people feel: that mind is more than mechanism.\n\n## The objection\nIn 2000, physicist Max Tegmark calculated how long quantum superpositions could survive in the brain before the warm, noisy environment destroyed them (**decoherence**). His answer: about 10⁻¹³ to 10⁻²⁰ seconds. Neurons fire on timescales of about 10⁻³ seconds, billions of times slower. By then, the quantum effects would be long gone.\n\n## Quantum biology is real, though\n- Plants may use quantum effects in photosynthesis to move energy efficiently.\n- Some birds may navigate using quantum effects in eye proteins sensitive to Earth's magnetic field.\nSo life *can* use quantum tricks, but a link to consciousness remains unproven.\n\n## In your day\n- \"Quantum healing\", \"quantum energy\" bracelets and similar products use the word as decoration. None is backed by evidence.\n\n## But wait\nSupporters of Orch-OR have responded to the criticisms, and some recent experiments on anaesthesia and microtubules have kept the debate alive. It's a minority view, not a dead one.\n\n## Try this\nNotice that classical brains already explain a lot of mystery: billions of neurons predicting, remembering and dreaming. You don't need quantum magic for the mind to be astonishing.",
+        "stat": "10⁻¹³ s",
+        "statLabel": "or less: how long quantum superpositions could last in the brain, by one estimate"
+      },
+      "vi": {
+        "title": "Tâm trí bạn có phải lượng tử?",
+        "tease": "Ý thức có thể là một hiệu ứng lượng tử?",
+        "key": "Một lý thuyết nổi tiếng cho rằng ý thức sinh ra từ hiệu ứng lượng tử trong tế bào não. Phần lớn nhà vật lý nghi ngờ: não quá ấm và ẩm để trạng thái lượng tử tồn tại đủ lâu.",
+        "body": "## Ý tưởng\nNhà vật lý Roger Penrose và bác sĩ gây mê Stuart Hameroff đề xuất **Orch-OR**: ý thức sinh ra từ các quá trình lượng tử trong những cấu trúc tí hon bên trong nơ-ron gọi là vi ống. Đây là một ý tưởng táo bạo từ những nhà khoa học nghiêm túc, và nó chạm tới điều nhiều người cảm nhận: rằng tâm trí là thứ gì đó hơn một cỗ máy.\n\n## Phản bác\nNăm 2000, nhà vật lý Max Tegmark tính xem trạng thái chồng chất lượng tử có thể tồn tại bao lâu trong não trước khi môi trường ấm, nhiễu phá hủy chúng (**mất kết hợp**). Câu trả lời: khoảng 10⁻¹³ đến 10⁻²⁰ giây. Nơ-ron phát xung ở thang khoảng 10⁻³ giây, chậm hơn hàng tỉ lần. Khi đó, hiệu ứng lượng tử đã biến mất từ lâu.\n\n## Sinh học lượng tử thì có thật\n- Thực vật có thể dùng hiệu ứng lượng tử trong quang hợp để chuyển năng lượng hiệu quả.\n- Một số loài chim có thể định hướng nhờ hiệu ứng lượng tử trong protein ở mắt nhạy với từ trường Trái Đất.\nVậy sự sống *có thể* dùng mẹo lượng tử, nhưng mối liên hệ với ý thức vẫn chưa được chứng minh.\n\n## Trong đời thường\n- \"Chữa lành lượng tử\", vòng tay \"năng lượng lượng tử\" và các sản phẩm tương tự dùng chữ này như đồ trang trí. Không cái nào có bằng chứng.\n\n## Nhưng khoan đã\nNhững người ủng hộ Orch-OR đã phản hồi các phê bình, và một số thí nghiệm gần đây về thuốc mê và vi ống giữ cho cuộc tranh luận còn sống. Đây là quan điểm thiểu số, chứ chưa chết.\n\n## Thử ngay\nHãy để ý rằng những bộ não cổ điển đã giải thích được rất nhiều điều bí ẩn: hàng tỉ nơ-ron dự đoán, ghi nhớ và mơ. Bạn không cần phép màu lượng tử để tâm trí trở nên kỳ diệu.",
+        "stat": "10⁻¹³ giây",
+        "statLabel": "hoặc ngắn hơn: thời gian trạng thái chồng chất lượng tử có thể tồn tại trong não, theo một ước tính"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-t-rel",
+      "parent": "phy",
+      "order": 79,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Relativity in real life",
+        "tease": "Time is not the same for everyone",
+        "key": "Your head and your feet are not living in the same time. Neither are you and a satellite.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Thuyết tương đối trong đời thực",
+        "tease": "Thời gian không như nhau với mọi người",
+        "key": "Đầu và chân bạn không sống cùng một thời gian. Bạn và vệ tinh cũng vậy.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-time",
+      "parent": "phy-t-rel",
+      "order": 83,
+      "color": "",
+      "related": [
+        "mys-retro"
+      ],
+      "sources": [
+        {
+          "label": "Ashby (2003), Relativity in the Global Positioning System, Living Reviews in Relativity",
+          "url": "https://doi.org/10.12942/lrr-2003-1"
+        },
+        {
+          "label": "Chou et al. (2010), Optical clocks and relativity, Science",
+          "url": "https://doi.org/10.1126/science.1192720"
+        },
+        {
+          "label": "Hafele–Keating experiment (overview)",
+          "url": "https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment"
+        }
+      ],
+      "en": {
+        "title": "Time runs at different speeds",
+        "tease": "Why is your head ageing faster than your feet?",
+        "key": "Clocks tick faster higher up and slower when moving fast. Without correcting for it, your phone's GPS would drift by about 10 km a day.",
+        "body": "## The idea\nEinstein's relativity says time is not universal. **Moving clocks run slow** (special relativity), and **clocks deeper in gravity run slow** (general relativity). These aren't illusions. They are measurable, everyday facts.\n\n## In your day\n- **GPS**: satellites move fast (slowing their clocks by about 7 microseconds a day) but sit higher in Earth's weaker gravity (speeding them up by about 45). Net: they run about **38 microseconds a day fast**. Uncorrected, location errors would build up by roughly **10 km per day**. Your map app works because engineers built Einstein into the system.\n- **Your head and your feet**: in 2010, scientists using ultra-precise optical clocks detected time running faster when a clock was raised just **33 centimetres**. Your head literally ages a tiny bit faster than your feet.\n\n## The evidence\nIn 1971, Joseph Hafele and Richard Keating flew atomic clocks around the world on airliners. When compared with clocks left on the ground, they had gained or lost time just as relativity predicted.\n\n## Why it works this way\nThe speed of light is the same for everyone. For that to be true, space and time themselves must stretch and squeeze, depending on speed and gravity.\n\n## But wait\nIn daily life the effects are tiny: over a lifetime, living on a high floor might add up to a fraction of a millisecond. Relativity is everywhere, but quiet.\n\n## Try this\nOpen your map app and remember: it is checking timestamps from satellites that live in a slightly different time to you.",
+        "stat": "38 μs/day",
+        "statLabel": "how much faster GPS satellite clocks run than clocks on the ground"
+      },
+      "vi": {
+        "title": "Thời gian chạy ở những tốc độ khác nhau",
+        "tease": "Vì sao đầu bạn già nhanh hơn chân?",
+        "key": "Đồng hồ chạy nhanh hơn khi ở cao hơn và chậm hơn khi chuyển động nhanh. Nếu không hiệu chỉnh, GPS trong điện thoại sẽ trôi khoảng 10 km mỗi ngày.",
+        "body": "## Ý tưởng\nThuyết tương đối của Einstein nói thời gian không phổ quát. **Đồng hồ chuyển động chạy chậm hơn** (tương đối hẹp), và **đồng hồ nằm sâu hơn trong trường hấp dẫn chạy chậm hơn** (tương đối rộng). Đây không phải ảo giác. Chúng là những sự thật đo được, thường ngày.\n\n## Trong đời thường\n- **GPS**: vệ tinh chuyển động nhanh (làm đồng hồ chậm khoảng 7 micro giây mỗi ngày) nhưng ở cao, trong trường hấp dẫn yếu hơn của Trái Đất (làm đồng hồ nhanh khoảng 45). Kết quả: chúng chạy **nhanh khoảng 38 micro giây mỗi ngày**. Nếu không hiệu chỉnh, sai số vị trí sẽ tích tụ khoảng **10 km mỗi ngày**. Ứng dụng bản đồ của bạn hoạt động vì các kỹ sư đã đưa Einstein vào hệ thống.\n- **Đầu và chân bạn**: năm 2010, các nhà khoa học dùng đồng hồ quang học siêu chính xác phát hiện thời gian chạy nhanh hơn khi nâng đồng hồ lên chỉ **33 cm**. Đầu bạn, theo đúng nghĩa đen, già nhanh hơn chân bạn một chút xíu.\n\n## Bằng chứng\nNăm 1971, Joseph Hafele và Richard Keating mang đồng hồ nguyên tử bay vòng quanh thế giới trên máy bay chở khách. So với đồng hồ để lại dưới đất, chúng nhanh hoặc chậm đi đúng như thuyết tương đối dự đoán.\n\n## Vì sao lại như vậy\nTốc độ ánh sáng như nhau với mọi người. Để điều đó đúng, chính không gian và thời gian phải co giãn, tùy theo tốc độ và hấp dẫn.\n\n## Nhưng khoan đã\nTrong đời thường, tác động rất nhỏ: cả đời sống ở tầng cao có thể chỉ cộng thêm một phần nhỏ của mili giây. Thuyết tương đối có mặt khắp nơi, nhưng lặng lẽ.\n\n## Thử ngay\nMở ứng dụng bản đồ và nhớ rằng: nó đang kiểm tra dấu thời gian từ những vệ tinh sống trong một thời gian hơi khác với bạn.",
+        "stat": "38 μs/ngày",
+        "statLabel": "là mức đồng hồ vệ tinh GPS chạy nhanh hơn đồng hồ dưới mặt đất"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-now",
+      "parent": "phy-time",
+      "order": 84,
+      "color": "",
+      "related": [
+        "mys-retro",
+        "vs-whybrain"
+      ],
+      "sources": [
+        {
+          "label": "Relativity of simultaneity (overview)",
+          "url": "https://en.wikipedia.org/wiki/Relativity_of_simultaneity"
+        },
+        {
+          "label": "Sunlight (overview)",
+          "url": "https://en.wikipedia.org/wiki/Sunlight"
+        }
+      ],
+      "en": {
+        "title": "There is no universal 'now'",
+        "tease": "Is 'now' the same moment for everyone?",
+        "key": "Relativity shows that two events simultaneous for you may not be for someone moving differently. And everything you see is already in the past.",
+        "body": "## The idea\nEinstein showed that **simultaneity is relative**: two distant events that happen \"at the same time\" for one observer can happen in a different order for another observer moving at a different speed. There is no single cosmic clock saying what \"now\" is everywhere.\n\n## In your day\n- The sunlight on your face left the Sun about **8 minutes 20 seconds** ago. If the Sun vanished, you'd keep seeing it for eight minutes.\n- The stars at night are light from years, sometimes thousands of years, ago. You are looking at history.\n- On a video call, there is always a small delay. \"Now\" for you and \"now\" for them never match exactly.\n\n## Why it matters\nSome physicists and philosophers take this to support a **block universe**, where past, present and future all equally exist and \"now\" is just where you happen to be standing. Others argue the flow of time is real. The physics allows both readings.\n\n## But wait\nFor everything on Earth, the differences in \"now\" are far too small to notice in daily life. The idea is mind-bending, but it won't make you late for work.\n\n## Try this\nLook at the night sky and pick the brightest star. Ask yourself how old that light is. You are seeing a \"now\" that ended long ago.",
+        "stat": "8 min 20 s",
+        "statLabel": "how old the sunlight reaching your eyes is"
+      },
+      "vi": {
+        "title": "Không có 'bây giờ' chung cho tất cả",
+        "tease": "'Bây giờ' có là cùng một khoảnh khắc với mọi người?",
+        "key": "Thuyết tương đối cho thấy hai sự kiện đồng thời với bạn có thể không đồng thời với người chuyển động khác bạn. Và mọi thứ bạn nhìn thấy đều đã ở trong quá khứ.",
+        "body": "## Ý tưởng\nEinstein chỉ ra rằng **sự đồng thời là tương đối**: hai sự kiện xa nhau xảy ra \"cùng lúc\" với một người quan sát có thể xảy ra theo thứ tự khác với người quan sát khác chuyển động ở tốc độ khác. Không có một chiếc đồng hồ vũ trụ duy nhất nói \"bây giờ\" là gì ở mọi nơi.\n\n## Trong đời thường\n- Ánh nắng trên mặt bạn đã rời Mặt Trời khoảng **8 phút 20 giây** trước. Nếu Mặt Trời biến mất, bạn vẫn thấy nó thêm tám phút.\n- Những ngôi sao ban đêm là ánh sáng từ nhiều năm, đôi khi hàng nghìn năm trước. Bạn đang nhìn vào lịch sử.\n- Trong một cuộc gọi video, luôn có độ trễ nhỏ. \"Bây giờ\" của bạn và của họ không bao giờ khớp hoàn toàn.\n\n## Vì sao điều này quan trọng\nMột số nhà vật lý và triết gia coi đây là cơ sở cho **vũ trụ khối**, nơi quá khứ, hiện tại và tương lai đều tồn tại như nhau và \"bây giờ\" chỉ là chỗ bạn đang đứng. Những người khác cho rằng dòng chảy thời gian là thật. Vật lý cho phép cả hai cách hiểu.\n\n## Nhưng khoan đã\nVới mọi thứ trên Trái Đất, khác biệt về \"bây giờ\" quá nhỏ để nhận ra trong đời thường. Ý tưởng này làm xoắn não, nhưng nó sẽ không làm bạn đi làm muộn.\n\n## Thử ngay\nNhìn bầu trời đêm và chọn ngôi sao sáng nhất. Tự hỏi ánh sáng đó bao nhiêu tuổi. Bạn đang thấy một \"bây giờ\" đã kết thúc từ lâu.",
+        "stat": "8 phút 20 giây",
+        "statLabel": "là tuổi của ánh nắng chạm vào mắt bạn"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "phy-brainlag",
+      "parent": "phy-now",
+      "order": 85,
+      "color": "",
+      "related": [
+        "vs-whybrain",
+        "mys-intuition"
+      ],
+      "sources": [
+        {
+          "label": "Nijhawan (1994), Motion extrapolation in catching, Nature",
+          "url": "https://doi.org/10.1038/370256b0"
+        },
+        {
+          "label": "Eagleman & Sejnowski (2000), Motion integration and postdiction in visual awareness, Science",
+          "url": "https://doi.org/10.1126/science.287.5460.2036"
+        }
+      ],
+      "en": {
+        "title": "Your brain lives slightly in the past",
+        "tease": "How late is your 'present moment'?",
+        "key": "Your brain takes a fraction of a second to build what you see, so it predicts the present and edits the recent past to keep the story smooth.",
+        "body": "## The idea\nLight hits your eyes, signals travel to the brain, and visual areas process them. All of this takes time, roughly a tenth of a second before you consciously see something. To cope, the brain **predicts** where moving things are *now*, and sometimes **rewrites** the last moment after the fact.\n\n## In your day\n- A tennis player hits a ball that, by the time they \"see\" it, has already moved. They're swinging at a prediction.\n- Glance at a clock with a second hand: the first second often seems to last longer (the \"stopped clock\" illusion), because the brain back-dates the moment your eyes landed.\n\n## The evidence\n- **The flash-lag effect** (Nijhawan, 1994): when a light flashes beside a moving object, people see the flash as lagging behind, because the brain projects the moving object forward.\n- **Postdiction** (Eagleman & Sejnowski, 2000): what happens just *after* an event can change how you perceive the event itself. The brain waits a little, then writes the story.\n\n## Why it works this way\nA brain that reacted only to old data would always be late. A brain that predicts and edits can act in time. It's the same prediction engine described in \"Why your brain thinks like that\", working at the scale of milliseconds.\n\n## But wait\nThe exact delays vary by sense and situation; touch and sound are processed at different speeds, and the brain synchronises them. Your \"present\" is a carefully edited live broadcast.\n\n## Try this\nNext time something startles you, notice how your body reacted before you \"knew\" what happened. You just caught your brain acting on a prediction.",
+        "stat": "~0.1 s",
+        "statLabel": "roughly how far behind reality your conscious perception runs"
+      },
+      "vi": {
+        "title": "Não bạn sống hơi chậm trong quá khứ",
+        "tease": "'Hiện tại' của bạn trễ bao lâu?",
+        "key": "Não mất một phần nhỏ của giây để dựng nên những gì bạn thấy, nên nó dự đoán hiện tại và chỉnh sửa quá khứ gần để câu chuyện liền mạch.",
+        "body": "## Ý tưởng\nÁnh sáng chạm vào mắt, tín hiệu đi tới não, và các vùng thị giác xử lý chúng. Tất cả mất thời gian, khoảng một phần mười giây trước khi bạn thấy có ý thức. Để bù lại, não **dự đoán** vật đang chuyển động *bây giờ* ở đâu, và đôi khi **viết lại** khoảnh khắc vừa qua.\n\n## Trong đời thường\n- Một tay vợt đánh quả bóng mà khi họ \"thấy\" nó, nó đã di chuyển rồi. Họ đang vung vợt vào một dự đoán.\n- Liếc nhìn đồng hồ có kim giây: giây đầu tiên thường có vẻ dài hơn (ảo giác \"đồng hồ dừng\"), vì não lùi thời điểm mắt bạn đặt lên đó.\n\n## Bằng chứng\n- **Hiệu ứng chớp trễ** (Nijhawan, 1994): khi một đèn chớp cạnh một vật đang chuyển động, người ta thấy đèn chớp tụt lại phía sau, vì não đẩy vật chuyển động lên trước.\n- **Hậu đoán** (Eagleman & Sejnowski, 2000): điều xảy ra ngay *sau* một sự kiện có thể thay đổi cách bạn nhận thức chính sự kiện đó. Não chờ một chút, rồi mới viết câu chuyện.\n\n## Vì sao lại như vậy\nMột bộ não chỉ phản ứng với dữ liệu cũ sẽ luôn trễ. Một bộ não dự đoán và chỉnh sửa có thể hành động kịp lúc. Đó chính là cỗ máy dự đoán trong bài \"Vì sao não bạn nghĩ như vậy\", hoạt động ở thang mili giây.\n\n## Nhưng khoan đã\nĐộ trễ chính xác thay đổi theo giác quan và tình huống; xúc giác và âm thanh được xử lý ở tốc độ khác nhau, và não đồng bộ chúng. \"Hiện tại\" của bạn là một buổi truyền hình trực tiếp được biên tập kỹ.\n\n## Thử ngay\nLần tới khi điều gì đó làm bạn giật mình, hãy để ý cơ thể đã phản ứng trước cả khi bạn \"biết\" chuyện gì xảy ra. Bạn vừa bắt gặp não hành động theo một dự đoán.",
+        "stat": "~0,1 giây",
+        "statLabel": "là khoảng thời gian nhận thức có ý thức của bạn chạy sau thực tại"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}

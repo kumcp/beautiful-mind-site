@@ -1,0 +1,469 @@
+{
+  "posts": [
+    {
+      "id": "ai",
+      "parent": "root",
+      "order": 1,
+      "color": "ai",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The Future Mind",
+        "tease": "Artificial intelligence: where it is going, where it breaks",
+        "key": "A new kind of mind is waking up. It is brilliant, and it breaks in strange places.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Tâm trí tương lai",
+        "tease": "Trí tuệ nhân tạo: đang đi về đâu, gãy ở chỗ nào",
+        "key": "Một kiểu tâm trí mới đang thức giấc. Nó xuất sắc, và nó gãy ở những chỗ rất lạ.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-t-ahead",
+      "parent": "ai",
+      "order": 25,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "What's coming",
+        "tease": "A forecast, and why forecasts fail",
+        "key": "Everyone predicts the future of AI. Almost everyone gets the timing wrong. Here is a way to be less wrong.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Điều sắp đến",
+        "tease": "Một dự báo, và vì sao các dự báo hay sai",
+        "key": "Ai cũng dự đoán tương lai của AI. Gần như ai cũng sai thời điểm. Đây là cách để bớt sai hơn.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-future",
+      "parent": "ai-t-ahead",
+      "order": 2,
+      "color": "",
+      "related": [
+        "ai-forecast",
+        "soc-matthew"
+      ],
+      "sources": [
+        {
+          "label": "METR: Measuring AI ability to complete long tasks (2025)",
+          "url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
+        },
+        {
+          "label": "Stanford HAI: AI Index Report 2025",
+          "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report"
+        },
+        {
+          "label": "IEA: Energy and AI (2025)",
+          "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+        }
+      ],
+      "en": {
+        "title": "The next ten years, honestly",
+        "tease": "What will AI be doing in 2035?",
+        "key": "The next decade of AI is less about smarter answers and more about longer, independent work. Its limits will be set by reliability, energy and trust, not raw intelligence.",
+        "body": "## The idea\nMost predictions fail because they stretch one curve into the future. A better method is to watch three curves at once: **what AI can do, what it costs, and what it consumes**.\n\n## What the curves say\n- **Task length is growing fast.** The research group METR measures how long a task (in expert-human time) an AI agent can finish with 50% success. From 2019 to 2025 that length doubled roughly every seven months, and newer measurements suggest it may be speeding up. Agents are moving from minutes-long tasks towards days-long projects.\n- **Intelligence is getting cheap.** Stanford's AI Index 2025 found that the cost of querying a model at GPT-3.5 level fell more than 280-fold between November 2022 and October 2024.\n- **Energy demand is climbing.** The International Energy Agency projects data-centre electricity use to roughly double by 2030, to about 945 TWh, slightly more than all of Japan uses today.\n\n## In your day\nToday you ask AI to draft an email. Soon you will hand it \"organise the team offsite\": it compares venues, books, chases replies, and comes back with the three decisions only you can make. The core skill shifts from *doing* to **delegating and judging**.\n- You already delegate small decisions: autocomplete finishes your sentences, maps pick your route, feeds pick your news. The next step is delegating whole errands, not words.\n- Notice how often you now check an AI answer instead of redoing the task yourself. That ratio is the curve, in your own life.\n\n## Three scenarios for 2035\n- **The supervised assistant.** Reliability improves slowly. AI is everywhere, but a human checks most outputs.\n- **The colleague.** Agents handle multi-day work and people manage teams of agents.\n- **The bottleneck.** Energy, chips or regulation cap growth, and AI becomes a utility like electricity: everywhere and boring.\n\n## But wait\nCurves bend. Self-driving cars looked \"five years away\" for over a decade, because the last 1% of reliability can take longer than the first 99%. Treat every forecast, including this one, as a range rather than a date.\n\n## Try this\nWhen you hear an AI prediction, ask two questions: *which curve is it stretching*, and *what would make that curve bend?*",
+        "stat": "7 months",
+        "statLabel": "how often the length of tasks AI agents can finish doubled, 2019–2025"
+      },
+      "vi": {
+        "title": "Mười năm tới, nói thật",
+        "tease": "AI sẽ làm gì vào năm 2035?",
+        "key": "Thập kỷ tới của AI ít liên quan tới câu trả lời thông minh hơn, mà nhiều hơn về những việc dài hơi, tự chủ hơn. Giới hạn của nó sẽ đến từ độ tin cậy, năng lượng và niềm tin, chứ không phải trí thông minh thuần túy.",
+        "body": "## Ý tưởng\nPhần lớn dự báo thất bại vì chỉ kéo dài một đường cong vào tương lai. Cách tốt hơn là theo dõi ba đường cong cùng lúc: **AI làm được gì, tốn bao nhiêu, và tiêu thụ bao nhiêu**.\n\n## Các đường cong nói gì\n- **Độ dài công việc tăng rất nhanh.** Nhóm nghiên cứu METR đo xem một AI agent có thể hoàn thành công việc dài bao lâu (tính theo thời gian của chuyên gia con người) với tỉ lệ thành công 50%. Từ 2019 đến 2025, độ dài đó tăng gấp đôi khoảng bảy tháng một lần, và các đo lường mới cho thấy có thể còn nhanh hơn. Agent đang chuyển từ việc vài phút sang những dự án kéo dài nhiều ngày.\n- **Trí tuệ đang rẻ đi.** Báo cáo AI Index 2025 của Stanford cho thấy chi phí truy vấn một mô hình ở mức GPT-3.5 giảm hơn 280 lần từ tháng 11/2022 đến tháng 10/2024.\n- **Nhu cầu năng lượng đang tăng.** Cơ quan Năng lượng Quốc tế (IEA) dự báo điện năng cho trung tâm dữ liệu sẽ tăng khoảng gấp đôi vào năm 2030, lên khoảng 945 TWh, nhỉnh hơn toàn bộ lượng điện Nhật Bản dùng hiện nay.\n\n## Trong đời thường\nHôm nay bạn nhờ AI viết nháp một email. Sắp tới, bạn sẽ giao cho nó \"lo chuyến offsite của nhóm\": nó so sánh địa điểm, đặt chỗ, nhắc người trả lời, rồi quay lại với ba quyết định chỉ bạn mới làm được. Kỹ năng cốt lõi chuyển từ *tự làm* sang **giao việc và phán đoán**.\n- Bạn vốn đã giao những quyết định nhỏ: gợi ý tự động viết nốt câu, bản đồ chọn đường, newsfeed chọn tin. Bước tiếp theo là giao cả một việc, chứ không chỉ vài chữ.\n- Để ý xem bạn kiểm tra lại câu trả lời của AI thường xuyên đến mức nào so với việc tự làm lại từ đầu. Tỉ lệ đó chính là đường cong, trong cuộc sống của bạn.\n\n## Ba kịch bản cho năm 2035\n- **Trợ lý có giám sát.** Độ tin cậy tăng chậm. AI ở khắp nơi, nhưng con người kiểm tra phần lớn kết quả.\n- **Đồng nghiệp.** Agent xử lý công việc kéo dài nhiều ngày và con người quản lý cả nhóm agent.\n- **Nút thắt cổ chai.** Năng lượng, chip hoặc luật lệ kìm hãm tăng trưởng, và AI trở thành một tiện ích như điện: ở khắp nơi và nhàm chán.\n\n## Nhưng khoan đã\nĐường cong có thể bẻ cong. Xe tự lái từng \"chỉ còn năm năm nữa\" suốt hơn một thập kỷ, vì 1% độ tin cậy cuối cùng có thể mất nhiều thời gian hơn cả 99% đầu tiên. Hãy coi mọi dự báo, kể cả dự báo này, là một khoảng chứ không phải một ngày cụ thể.\n\n## Thử ngay\nKhi nghe một dự đoán về AI, hãy hỏi hai câu: *nó đang kéo dài đường cong nào*, và *điều gì có thể làm đường cong đó bẻ cong?*",
+        "stat": "7 tháng",
+        "statLabel": "là khoảng thời gian để độ dài công việc mà AI agent hoàn thành được tăng gấp đôi, giai đoạn 2019–2025"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-forecast",
+      "parent": "ai-future",
+      "order": 32,
+      "color": "",
+      "related": [
+        "mys-precog",
+        "mys-intuition"
+      ],
+      "sources": [
+        {
+          "label": "Tetlock, P. (2005), Expert Political Judgment, Princeton University Press",
+          "url": "https://en.wikipedia.org/wiki/Expert_Political_Judgment"
+        },
+        {
+          "label": "Tetlock & Gardner (2015), Superforecasting",
+          "url": "https://en.wikipedia.org/wiki/Superforecasting"
+        }
+      ],
+      "en": {
+        "title": "Why forecasts fail",
+        "tease": "Why experts keep missing the date",
+        "key": "We overestimate technology in the short run and underestimate it in the long run. Knowing that pattern is the best forecasting tool there is.",
+        "body": "## The idea\nIn the 1970s, researcher Roy Amara noticed a pattern now called **Amara's law**: we tend to overestimate the effect of a technology in the short run and underestimate it in the long run. The internet was overhyped in 1999 and underhyped in 2005. The same rhythm keeps repeating.\n\n## In your day\n- The \"paperless office\" was promised in the 1970s. Printers still jam. But try running a company today without email.\n- Video calls felt like a gimmick for decades, then became normal in a few months in 2020.\n\n## Why it works this way\nEarly on, we imagine the finished product and forget the slow work of adoption: training, laws, habits, infrastructure. Later, we stop noticing the change because it has become ordinary. Hype and boredom are both perception errors.\n\n## The evidence\nPhilip Tetlock followed 284 experts making about 28,000 predictions over two decades. On average they did only slightly better than chance, and the most famous, confident experts often did worse. A later project found \"superforecasters\": ordinary people who beat experts by thinking in probabilities and updating often.\n\n## But wait\nSome forecasts are right. Moore's law held for decades. The lesson is not \"never predict\", it is \"predict in ranges, and update\".\n\n## Try this\nWrite down one AI prediction you believe, with a probability and a date. Check it in a year. You will learn more about your own judgement than from any article.",
+        "stat": "Amara's law",
+        "statLabel": "overestimate the short run, underestimate the long run"
+      },
+      "vi": {
+        "title": "Vì sao dự báo hay sai",
+        "tease": "Vì sao chuyên gia cứ trật ngày?",
+        "key": "Chúng ta đánh giá quá cao công nghệ trong ngắn hạn và đánh giá quá thấp nó trong dài hạn. Biết quy luật đó là công cụ dự báo tốt nhất.",
+        "body": "## Ý tưởng\nVào những năm 1970, nhà nghiên cứu Roy Amara nhận ra một quy luật nay được gọi là **luật Amara**: chúng ta có xu hướng đánh giá quá cao tác động của một công nghệ trong ngắn hạn và đánh giá quá thấp nó trong dài hạn. Internet bị thổi phồng năm 1999 và bị xem nhẹ năm 2005. Nhịp điệu đó lặp lại mãi.\n\n## Trong đời thường\n- \"Văn phòng không giấy\" được hứa hẹn từ những năm 1970. Máy in vẫn kẹt giấy. Nhưng thử điều hành một công ty hôm nay mà không có email xem.\n- Gọi video từng bị coi là trò lạ suốt hàng chục năm, rồi trở nên bình thường chỉ trong vài tháng năm 2020.\n\n## Vì sao lại như vậy\nLúc đầu, ta hình dung ngay sản phẩm hoàn chỉnh và quên mất phần việc chậm chạp của sự phổ cập: đào tạo, luật lệ, thói quen, hạ tầng. Về sau, ta không còn để ý đến thay đổi vì nó đã trở nên bình thường. Cả sự cuồng nhiệt lẫn sự chán nản đều là lỗi nhận thức.\n\n## Bằng chứng\nPhilip Tetlock theo dõi 284 chuyên gia đưa ra khoảng 28.000 dự đoán trong hai thập kỷ. Trung bình, họ chỉ tốt hơn đoán ngẫu nhiên một chút, và những chuyên gia nổi tiếng, tự tin nhất thường còn tệ hơn. Một dự án sau đó tìm ra những \"siêu dự báo viên\": người bình thường nhưng vượt mặt chuyên gia nhờ nghĩ theo xác suất và cập nhật thường xuyên.\n\n## Nhưng khoan đã\nCó những dự báo đúng. Định luật Moore đã đúng trong nhiều thập kỷ. Bài học không phải là \"đừng bao giờ dự đoán\", mà là \"dự đoán theo khoảng, và cập nhật\".\n\n## Thử ngay\nViết ra một dự đoán về AI mà bạn tin, kèm xác suất và ngày cụ thể. Kiểm tra lại sau một năm. Bạn sẽ hiểu về khả năng phán đoán của chính mình nhiều hơn bất kỳ bài báo nào.",
+        "stat": "Luật Amara",
+        "statLabel": "đánh giá quá cao trong ngắn hạn, quá thấp trong dài hạn"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-t-cracks",
+      "parent": "ai",
+      "order": 26,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Where it breaks",
+        "tease": "Six strange limits",
+        "key": "A mind that writes essays but can't count letters. Six cracks, and the reason behind each one.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Nơi nó gãy",
+        "tease": "Sáu giới hạn kỳ lạ",
+        "key": "Một tâm trí viết được cả bài luận nhưng không đếm nổi chữ cái. Sáu vết nứt, và lý do đằng sau từng vết.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-jagged",
+      "parent": "ai-t-cracks",
+      "order": 3,
+      "color": "",
+      "related": [
+        "psy-practice",
+        "vs-ai"
+      ],
+      "sources": [
+        {
+          "label": "Dziri et al. (2023), Faith and Fate: Limits of Transformers on Compositionality, NeurIPS",
+          "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/deb3c28192f979302c157cb653c15e90-Abstract.html"
+        },
+        {
+          "label": "Wei et al. (2022), Chain-of-Thought Prompting Elicits Reasoning in Large Language Models, NeurIPS",
+          "url": "https://arxiv.org/abs/2201.11903"
+        },
+        {
+          "label": "Dahlkemper et al. (2023), How do physics students evaluate artificial intelligence responses on comprehension questions?",
+          "url": "https://arxiv.org/abs/2304.05906"
+        },
+        {
+          "label": "Dell'Acqua et al. (2023), Navigating the Jagged Technological Frontier, HBS Working Paper",
+          "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=64700"
+        },
+        {
+          "label": "Shumailov et al. (2024), AI models collapse when trained on recursively generated data, Nature 631",
+          "url": "https://www.nature.com/articles/s41586-024-07566-y"
+        },
+        {
+          "label": "Zhao et al. (2025), Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+          "url": "https://arxiv.org/abs/2505.03335"
+        }
+      ],
+      "en": {
+        "title": "The jagged frontier",
+        "tease": "Why does a machine that does calculus trip over a child's puzzle?",
+        "key": "People climb to knowledge step by step, from easy to hard. AI has no steps: it is a projection of human knowledge, and a projection cannot grow by itself.",
+        "body": "## The idea\nPeople learn in levels: from easy to hard, from basic to advanced. We count before we add, and solve for x before we meet calculus. We also see the world that way, with each higher level of understanding built on a lower one. So we expect anyone who can solve the hard problem to solve the easy one too.\n\nAI has no such staircase. To it, knowledge is one whole: solving a calculus equation and finding x in a simple exercise are almost the same kind of work. It goes to the places that hold similar information, then rephrases it or generates something from it. Where information is dense it is strong, and where information is thin it is weak, even if that spot looks easy to us. Its ability is therefore a **jagged frontier**, not a flight of steps.\n\n## In your day\nThe same model that writes a clean legal summary can miscount the letters in a word.\n\nTo get an answer close to what we need, we have to give AI the context:\n- what situation this belongs to,\n- which information matters,\n- what would make the answer right or wrong.\n\nSomeone who knows the trade usually thinks to ask these things. With AI, the user has to say them.\n\n## Who knows the answer is right?\nPeople get things wrong too. But someone who learned the basics well has a good chance of telling whether a piece of information is correct, because they have a lower level to check it against. A strange result on an upper level collides with what they already understand below.\n\nI call the work that makes AI more accurate **modelling what AI does on the way people think**: splitting a problem into steps, giving context, pointing out what must be checked. Today's LLMs do not think like people. Yet the more we give them the way people think, the closer they come to human knowledge.\n\n## A projection of knowledge\nThis leads me to a further idea: **AI is the projection of human knowledge into an infinite future.**\n\nPicture a person who lives for hundreds of thousands of years, and an AI that lasts as long. With no influence other than people themselves, human knowledge still tends to grow. An AI with no influence other than AI could not add to its own knowledge, nor upgrade its own model. A projection grows only when the thing that casts it grows.\n\nSo in my view AI will always trail people in **undirected creativity**: looking for something nobody has told you to look for.\n\n## The evidence\n- **Matching pieces instead of climbing steps.** A 2023 study gave language models multi-digit multiplication and logic puzzles. The models seemed to match pieces of solutions they had met, rather than develop a systematic way of solving.\n- **Human ways of thinking raise accuracy.** Shown eight examples with step-by-step solutions written by people, the PaLM 540B model solved 56.9% of a set of maths word problems, against 17.9% when the examples held only the answers.\n- **Foundations help people spot errors.** In a study of 102 physics students, those who rated their own background knowledge lower found it harder to tell ChatGPT's faulty answers from the correct solution. On a hard question unfamiliar to most, that advantage disappeared.\n- **Wrong but persuasive.** In an experiment with 758 Boston Consulting Group consultants, on a task outside AI's frontier, those using AI were **19 percentage points less likely** to be correct than those working without it.\n- **AI that learns only from AI gets poorer.** A 2024 study in Nature showed that when models are trained again and again on model-generated content, the rare things in the original data gradually disappear.\n\n## But wait\nThe frontier still moves. Yesterday's weakness can be today's strength, because people keep adding data, context and ways of thinking. Any list of \"things AI can't do\" goes out of date. The more lasting question is: does that progress come from AI, or from the people behind it?\n\nThere is also a counterpoint that goes straight at the projection above. In 2025, a study called **Absolute Zero** had a model set its own problems, solve them, and learn from the results. Nobody gave it more exercises or solutions, and it still got better at maths and coding. So can a projection grow by itself after all?\n\nI think the question is still open, for two reasons:\n- It did not start from nothing. The starting model had already learned from a vast amount of human writing.\n- It needed an outside referee: a program that runs code and reports right or wrong. Where there is no such referee, as with a good idea or a question worth asking, it is not clear the method still works.\n\nPerhaps AI is going deeper into the area people have already cast light on. Perhaps it has begun to step outside. What would tell you which one it is?\n\n## Try this\nPick a question in a field whose basics you know well. Ask AI twice: first with only the question, then with the context, what matters most, and how you would think it through step by step. Compare the answers, and note what you recognised as wrong and which piece of basic knowledge let you see it.",
+        "stat": "−19 pts",
+        "statLabel": "in correct answers when consultants used AI on a task just outside its frontier"
+      },
+      "vi": {
+        "title": "Biên giới lởm chởm",
+        "tease": "Vì sao một cỗ máy giải được vi tích phân lại vấp ở bài toán trẻ con?",
+        "key": "Con người leo lên tri thức từng bậc, từ dễ đến khó. AI thì không có bậc thang: nó là hình chiếu của kiến thức con người, và hình chiếu không tự lớn lên được.",
+        "body": "## Ý tưởng\nCon người học theo thứ bậc: từ dễ đến khó, từ cơ bản đến nâng cao. Biết đếm rồi mới cộng, biết tìm x rồi mới tới vi tích phân. Ta cũng nhìn thế giới theo cách đó, mỗi tầng hiểu biết cao hơn được dựng trên một tầng thấp hơn. Vì vậy ta mong ai giải được bài khó thì cũng giải được bài dễ.\n\nAI không có cầu thang ấy. Với nó, kiến thức là một khối tổng thể: giải một phương trình vi tích phân và tìm x trong một bài toán đơn giản gần như là cùng một loại việc. Nó tìm tới những chỗ có thông tin tương tự, rồi diễn đạt lại hoặc sinh ra nội dung từ đó. Chỗ nào dày thông tin thì nó giỏi, chỗ nào mỏng thì nó yếu, dù với ta chỗ đó trông rất dễ. Năng lực của nó vì thế là một **biên giới lởm chởm**, không phải những bậc thang.\n\n## Trong đời thường\nCùng một mô hình viết được bản tóm tắt pháp lý gọn gàng lại có thể đếm sai số chữ cái trong một từ.\n\nMuốn AI trả lời sát với điều mình cần, ta phải đưa cho nó bối cảnh:\n- chuyện này nằm trong hoàn cảnh nào,\n- thông tin nào là quan trọng,\n- điều gì sẽ làm câu trả lời đúng hoặc sai.\n\nMột người có nghề thường tự biết phải hỏi những điều đó. Với AI, người dùng phải nói ra.\n\n## Ai biết câu trả lời là đúng?\nCon người cũng nói sai. Nhưng người học chắc phần căn bản có nhiều khả năng nhận ra một thông tin có đúng hay không, vì họ có tầng dưới để đối chiếu. Một kết quả lạ ở tầng trên sẽ va vào điều họ đã hiểu ở tầng dưới.\n\nTôi gọi những việc giúp AI chính xác hơn là **mô hình hóa cách AI làm việc theo cách con người suy nghĩ**: chia bài toán thành bước, đưa bối cảnh, chỉ ra điều gì phải kiểm tra. LLM hiện nay không suy nghĩ giống con người. Nhưng ta càng đưa cho nó cách con người suy nghĩ, nó càng tiệm cận tri thức của con người.\n\n## Hình chiếu của tri thức\nTừ đó tôi đi tới một ý xa hơn: **AI là hình chiếu của kiến thức con người trong tương lai vô hạn.**\n\nHãy hình dung một người sống hàng trăm nghìn năm, và một AI tồn tại lâu như vậy. Không cần tác động nào ngoài chính con người, kiến thức của con người vẫn có xu hướng tăng lên. Còn AI, nếu không có tác động nào ngoài chính AI, sẽ không tự bổ sung được kiến thức, cũng không tự nâng cấp được mô hình của mình. Hình chiếu chỉ lớn lên khi vật tạo ra nó lớn lên.\n\nVì vậy, theo tôi, AI sẽ luôn kém con người ở **sáng tạo không định hướng**: đi tìm một điều mà chưa ai bảo phải tìm.\n\n## Bằng chứng\n- **Ghép mẫu thay vì leo bậc.** Một nghiên cứu năm 2023 cho mô hình ngôn ngữ làm phép nhân nhiều chữ số và câu đố logic. Các mô hình có vẻ ghép lại những mảnh lời giải đã gặp, thay vì hình thành một cách giải có hệ thống.\n- **Đưa cách nghĩ của người vào thì đúng hơn.** Khi được cho xem tám ví dụ có lời giải từng bước do người viết, mô hình PaLM 540B giải đúng 56,9% một bộ toán đố, so với 17,9% khi ví dụ chỉ có đáp án.\n- **Nền tảng giúp nhận ra cái sai.** Trong một nghiên cứu với 102 sinh viên vật lý, những người tự đánh giá kiến thức nền thấp hơn khó phân biệt câu trả lời sai của ChatGPT với lời giải đúng hơn. Ở câu hỏi khó và lạ với hầu hết mọi người, lợi thế đó biến mất.\n- **Sai mà vẫn thuyết phục.** Trong thí nghiệm với 758 tư vấn viên của Boston Consulting Group, ở một việc nằm ngoài biên giới của AI, người dùng AI có tỉ lệ đúng **thấp hơn 19 điểm phần trăm** so với người không dùng.\n- **AI chỉ học từ AI thì nghèo đi.** Một nghiên cứu trên Nature năm 2024 cho thấy khi mô hình được huấn luyện lặp lại trên nội dung do mô hình sinh ra, những điều hiếm gặp trong dữ liệu gốc dần biến mất.\n\n## Nhưng khoan đã\nBiên giới vẫn dịch chuyển. Điểm yếu hôm qua có thể là thế mạnh hôm nay, vì con người liên tục đưa thêm dữ liệu, bối cảnh và cách nghĩ vào. Danh sách \"những gì AI không làm được\" sẽ lỗi thời. Câu hỏi bền hơn là: phần tiến bộ đó đến từ AI, hay từ con người đứng sau nó?\n\nCòn một phản biện chạm thẳng vào hình chiếu ở trên. Năm 2025, nghiên cứu **Absolute Zero** để một mô hình tự ra đề, tự giải, rồi học từ kết quả. Không ai đưa thêm bài tập hay lời giải, vậy mà nó vẫn giỏi lên ở toán và lập trình. Vậy hình chiếu có tự lớn lên được không?\n\nTôi thấy câu trả lời còn mở, vì hai lẽ:\n- Nó không bắt đầu từ số không. Mô hình ban đầu đã học từ rất nhiều văn bản của con người.\n- Nó cần một trọng tài bên ngoài: một trình chạy code báo đúng hay sai. Ở những việc không có trọng tài như vậy, như một ý tưởng hay hoặc một câu hỏi đáng hỏi, chưa rõ cách này còn dùng được không.\n\nCó thể AI đang đi sâu hơn trong vùng con người đã chiếu tới. Cũng có thể nó đã bắt đầu bước ra ngoài. Theo bạn, điều gì sẽ cho ta biết đó là trường hợp nào?\n\n## Thử ngay\nChọn một câu hỏi trong lĩnh vực bạn nắm chắc phần căn bản. Hỏi AI hai lần: lần đầu chỉ có câu hỏi, lần sau thêm bối cảnh, điều quan trọng nhất và cách bạn sẽ tự suy nghĩ từng bước. So hai câu trả lời, rồi ghi lại chỗ nào bạn nhận ra là sai và nhờ kiến thức nền nào mà bạn nhận ra.",
+        "stat": "−19 điểm",
+        "statLabel": "câu trả lời đúng khi các tư vấn viên dùng AI cho một việc nằm ngay ngoài biên giới của nó"
+      },
+      "composedBy": "ThanhCV",
+      "updatedAt": "2026-12-22T19:50:48.000Z"
+    },
+    {
+      "id": "ai-halluc",
+      "parent": "ai-t-cracks",
+      "order": 4,
+      "color": "",
+      "related": [
+        "ai-memory",
+        "mys-tarot",
+        "vs-whyai"
+      ],
+      "sources": [
+        {
+          "label": "OpenAI (2025), Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "label": "Mata v. Avianca, Inc., S.D.N.Y. 2023 (Wikipedia summary)",
+          "url": "https://en.wikipedia.org/wiki/Mata_v._Avianca,_Inc."
+        }
+      ],
+      "en": {
+        "title": "Confidently wrong",
+        "tease": "Why does AI lie so confidently?",
+        "key": "AI 'hallucinates' because it is trained to always produce a plausible next word, and scored for guessing rather than for saying 'I don't know'.",
+        "body": "## The idea\nA language model's core job is to predict the next piece of text. It has no built-in alarm that rings when it does not know something. A fluent wrong answer and a fluent right answer come from the same machinery.\n\n## In your day\nIn 2023, lawyers in a New York case (*Mata v. Avianca*) filed a brief citing six court decisions that did not exist. ChatGPT had invented them, complete with quotes and case numbers. The judge fined the lawyers $5,000. The fabrications were not random noise. They looked exactly like real cases.\n- The colleague who answers every question confidently, even when guessing. You learn to double-check their details, not to ignore them.\n- Your phone suggests a plausible but wrong word. Same mechanism, smaller scale.\n\n## Why it works this way\n- **Rare facts are hard to learn.** A fact that appears once in training data, such as an obscure person's birthday, cannot be reliably separated from similar-looking facts.\n- **Tests reward guessing.** A 2025 OpenAI paper argues that most evaluations score only accuracy. Like a student on a multiple-choice exam where blanks score zero, a model learns that guessing beats admitting uncertainty.\n\n## The evidence\nThe OpenAI researchers showed that models which abstain more often can be less \"accurate\" on leaderboards yet make far fewer errors. They propose penalising confident errors more than honest uncertainty.\n\n## But wait\nHumans confabulate too. Memory research by Elizabeth Loftus shows people confidently \"remember\" events that never happened. The difference is that humans usually have some feeling of doubt, and we have learned when to trust each other. Grounding AI in documents and search reduces hallucination a lot, but does not remove it.\n\n## Try this\n- Give it the source instead of asking from memory: \"Using only this document, …\"\n- Ask: \"How confident are you, and what would change your answer?\"\n- For anything that matters, check one citation yourself. If one is fake, distrust the rest.",
+        "stat": "6",
+        "statLabel": "court cases ChatGPT invented in one real legal brief, quotes and all"
+      },
+      "vi": {
+        "title": "Sai một cách tự tin",
+        "tease": "Vì sao AI nói dối tự tin đến vậy?",
+        "key": "AI 'ảo giác' vì nó được huấn luyện để luôn đưa ra chữ tiếp theo nghe hợp lý, và được chấm điểm vì đoán chứ không phải vì nói 'tôi không biết'.",
+        "body": "## Ý tưởng\nNhiệm vụ cốt lõi của một mô hình ngôn ngữ là dự đoán đoạn văn tiếp theo. Nó không có chuông báo động nào reo lên khi nó không biết. Một câu trả lời sai trôi chảy và một câu trả lời đúng trôi chảy đến từ cùng một cỗ máy.\n\n## Trong đời thường\nNăm 2023, các luật sư trong một vụ ở New York (*Mata v. Avianca*) nộp bản lập luận trích dẫn sáu phán quyết không hề tồn tại. ChatGPT đã bịa ra chúng, đầy đủ trích dẫn và số hồ sơ. Thẩm phán phạt các luật sư 5.000 USD. Những thứ bịa đặt đó không phải nhiễu ngẫu nhiên. Chúng trông y hệt án thật.\n- Người đồng nghiệp trả lời mọi câu hỏi một cách tự tin, kể cả khi đang đoán. Bạn học cách kiểm tra lại chi tiết của họ, chứ không phải bỏ qua họ.\n- Điện thoại gợi ý một từ nghe hợp lý nhưng sai. Cùng cơ chế, quy mô nhỏ hơn.\n\n## Vì sao lại như vậy\n- **Sự thật hiếm thì khó học.** Một sự thật chỉ xuất hiện một lần trong dữ liệu, như ngày sinh của một người ít tên tuổi, không thể tách bạch đáng tin cậy khỏi những sự thật trông tương tự.\n- **Bài kiểm tra thưởng cho việc đoán.** Một bài báo năm 2025 của OpenAI lập luận rằng phần lớn các bài đánh giá chỉ chấm độ chính xác. Giống học sinh làm trắc nghiệm mà bỏ trống là không điểm, mô hình học được rằng đoán có lợi hơn thừa nhận không chắc.\n\n## Bằng chứng\nCác nhà nghiên cứu OpenAI cho thấy những mô hình chịu từ chối trả lời nhiều hơn có thể kém \"chính xác\" hơn trên bảng xếp hạng nhưng mắc lỗi ít hơn hẳn. Họ đề xuất phạt lỗi tự tin nặng hơn sự không chắc chắn trung thực.\n\n## Nhưng khoan đã\nCon người cũng bịa ký ức. Nghiên cứu về trí nhớ của Elizabeth Loftus cho thấy người ta tự tin \"nhớ\" những sự kiện chưa từng xảy ra. Khác biệt là con người thường có chút cảm giác nghi ngờ, và ta đã học được khi nào nên tin nhau. Gắn AI với tài liệu và công cụ tìm kiếm giảm ảo giác rất nhiều, nhưng không xóa bỏ hoàn toàn.\n\n## Thử ngay\n- Đưa nó nguồn thay vì hỏi theo trí nhớ: \"Chỉ dựa trên tài liệu này, …\"\n- Hỏi: \"Bạn chắc chắn đến mức nào, và điều gì sẽ làm bạn đổi câu trả lời?\"\n- Với việc quan trọng, tự kiểm tra một trích dẫn. Nếu một cái là giả, đừng tin phần còn lại.",
+        "stat": "",
+        "statLabel": "vụ án mà ChatGPT bịa ra trong một bản lập luận pháp lý có thật, kèm cả trích dẫn"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-memory",
+      "parent": "ai-halluc",
+      "order": 33,
+      "color": "",
+      "related": [
+        "mys-dejavu",
+        "mys-tarot"
+      ],
+      "sources": [
+        {
+          "label": "Loftus & Palmer (1974), Reconstruction of automobile destruction",
+          "url": "https://doi.org/10.1016/S0022-5371(74)80011-3"
+        },
+        {
+          "label": "Loftus & Pickrell (1995), The formation of false memories",
+          "url": "https://doi.org/10.3928/0048-5713-19951201-07"
+        },
+        {
+          "label": "Innocence Project: Eyewitness misidentification",
+          "url": "https://innocenceproject.org/eyewitness-misidentification/"
+        }
+      ],
+      "en": {
+        "title": "Your memory makes things up too",
+        "tease": "Are you sure you remember that?",
+        "key": "Human memory does not replay a recording. It rebuilds the past each time, and fills the gaps with whatever fits, just like an AI.",
+        "body": "## The idea\nWe laugh at AI for inventing facts. But the human brain does something very similar. Memory is not a video file. It is a **reconstruction**, assembled fresh each time from fragments plus expectations.\n\n## In your day\n- Two siblings remember the same childhood holiday completely differently, and both are certain.\n- You \"remember\" seeing yourself from outside in an old memory. You never saw that view. Your brain built it.\n\n## The evidence\n- In a classic 1974 study by Elizabeth Loftus and John Palmer, people watched a car crash film. Asked how fast the cars were going when they **\"smashed\"**, they estimated higher speeds than those asked about cars that **\"hit\"**. A week later, the \"smashed\" group was more likely to recall broken glass that was never there.\n- In the \"lost in the mall\" study (Loftus & Pickrell, 1995), about a quarter of participants came to remember, at least partly, a childhood event that had been invented by the researchers.\n- The Innocence Project reports that mistaken eyewitness identification played a role in roughly 69% of convictions in the US later overturned by DNA evidence.\n\n## Why it works this way\nStoring every detail would be expensive. The brain stores the gist and rebuilds the rest using what usually happens. That is efficient, and it is exactly how fluent fabrication happens, in brains and in machines.\n\n## But wait\nMost everyday memories are good enough. The danger is high **confidence**, which does not mean high accuracy.\n\n## Try this\nFor important memories, such as what was agreed in a meeting, write it down the same day. Notes are to memory what sources are to AI.",
+        "stat": "~69%",
+        "statLabel": "of US DNA exonerations involved a mistaken eyewitness (Innocence Project)"
+      },
+      "vi": {
+        "title": "Trí nhớ của bạn cũng bịa chuyện",
+        "tease": "Bạn có chắc mình nhớ đúng?",
+        "key": "Trí nhớ con người không phát lại một đoạn ghi hình. Nó dựng lại quá khứ mỗi lần nhớ, và lấp chỗ trống bằng bất cứ thứ gì vừa khớp, y như AI.",
+        "body": "## Ý tưởng\nTa cười AI vì bịa ra sự thật. Nhưng não người làm điều rất giống vậy. Trí nhớ không phải là một tệp video. Nó là một **sự tái dựng**, được lắp ráp mới mỗi lần từ những mảnh vụn cộng với kỳ vọng.\n\n## Trong đời thường\n- Hai anh em nhớ cùng một kỳ nghỉ thời thơ ấu hoàn toàn khác nhau, và cả hai đều chắc chắn.\n- Bạn \"nhớ\" thấy chính mình từ bên ngoài trong một ký ức cũ. Bạn chưa từng thấy góc nhìn đó. Não bạn đã dựng ra nó.\n\n## Bằng chứng\n- Trong nghiên cứu kinh điển năm 1974 của Elizabeth Loftus và John Palmer, người tham gia xem phim một vụ va chạm xe. Khi được hỏi xe chạy nhanh cỡ nào lúc chúng **\"đâm sầm\"** vào nhau, họ ước tính tốc độ cao hơn so với nhóm được hỏi về xe **\"va\"** vào nhau. Một tuần sau, nhóm \"đâm sầm\" dễ nhớ ra kính vỡ hơn, dù chẳng có mảnh kính nào.\n- Trong nghiên cứu \"lạc trong trung tâm thương mại\" (Loftus & Pickrell, 1995), khoảng một phần tư người tham gia đã nhớ ra, ít nhất một phần, một sự kiện thời thơ ấu do các nhà nghiên cứu bịa ra.\n- Innocence Project cho biết nhân chứng nhận diện sai đóng vai trò trong khoảng 69% các bản án ở Mỹ về sau bị lật lại nhờ bằng chứng ADN.\n\n## Vì sao lại như vậy\nLưu mọi chi tiết thì rất tốn kém. Não lưu ý chính và dựng lại phần còn lại dựa trên những gì thường xảy ra. Điều đó hiệu quả, và cũng chính là cách sự bịa đặt trôi chảy xảy ra, ở cả não người lẫn máy móc.\n\n## Nhưng khoan đã\nPhần lớn ký ức hằng ngày là đủ tốt. Mối nguy là **sự tự tin** cao, vì tự tin không có nghĩa là chính xác.\n\n## Thử ngay\nVới những ký ức quan trọng, như điều đã thống nhất trong một cuộc họp, hãy ghi lại ngay trong ngày. Ghi chép với trí nhớ cũng như nguồn tham khảo với AI.",
+        "stat": "",
+        "statLabel": "số vụ được minh oan nhờ ADN ở Mỹ có liên quan đến nhân chứng nhận diện sai (Innocence Project)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-recon",
+      "parent": "ai-memory",
+      "order": 34,
+      "color": "",
+      "related": [
+        "mh-trauma",
+        "psy-sleep"
+      ],
+      "sources": [
+        {
+          "label": "Nader, Schafe & LeDoux (2000), Fear memories require protein synthesis in the amygdala for reconsolidation after retrieval, Nature",
+          "url": "https://doi.org/10.1038/35021052"
+        },
+        {
+          "label": "Talarico & Rubin (2003), Confidence, not consistency, characterizes flashbulb memories",
+          "url": "https://doi.org/10.1111/1467-9280.02427"
+        }
+      ],
+      "en": {
+        "title": "Every memory is rewritten",
+        "tease": "What happens each time you remember",
+        "key": "Each time you recall a memory, it becomes changeable for a while, then is saved again. Remembering is also rewriting.",
+        "body": "## The idea\nFor a long time scientists believed that once a memory was stored, it was fixed. In 2000, Karim Nader, Glenn Schafe and Joseph LeDoux showed something surprising in rats: when a fear memory was **recalled**, it became fragile again and had to be re-stored. Block that re-storing, and the memory weakened.\n\n## In your day\n- A story you've told many times gets smoother and funnier with each telling. You are not lying. You are editing.\n- The memory of an argument shifts depending on whether you later made up or broke up.\n\n## The evidence\nAfter the 9/11 attacks, Jennifer Talarico and David Rubin asked students to record their memories the next day, then tested them weeks and months later. These vivid \"flashbulb\" memories became less accurate at the same rate as ordinary memories, but people's **confidence stayed high**.\n\n## Why it matters\nReconsolidation is a gift as well as a risk. Therapies for phobias and trauma are exploring how to use the moment of recall to update painful memories with safer meaning.\n\n## But wait\nMuch of this research comes from animals and lab settings. How far it applies to complex human memories is still being studied.\n\n## Try this\nWhen you recall a hard memory, add one true, kinder detail you know now. You are going to re-save it anyway. Save a fairer version.",
+        "stat": "2000",
+        "statLabel": "the year 'reconsolidation' showed recalled memories can be edited"
+      },
+      "vi": {
+        "title": "Mỗi ký ức đều được viết lại",
+        "tease": "Điều gì xảy ra mỗi khi bạn nhớ lại?",
+        "key": "Mỗi lần bạn gợi lại một ký ức, nó trở nên có thể thay đổi trong một lúc, rồi được lưu lại. Nhớ lại cũng là viết lại.",
+        "body": "## Ý tưởng\nTrong thời gian dài, các nhà khoa học tin rằng ký ức một khi đã lưu thì cố định. Năm 2000, Karim Nader, Glenn Schafe và Joseph LeDoux cho thấy một điều bất ngờ ở chuột: khi một ký ức sợ hãi được **gợi lại**, nó trở nên mong manh và phải được lưu lại lần nữa. Chặn quá trình lưu lại đó, và ký ức yếu đi.\n\n## Trong đời thường\n- Một câu chuyện bạn kể nhiều lần cứ trơn tru và hài hước hơn sau mỗi lần kể. Bạn không nói dối. Bạn đang biên tập.\n- Ký ức về một trận cãi nhau thay đổi tùy việc sau đó hai người làm lành hay chia tay.\n\n## Bằng chứng\nSau vụ tấn công 11/9, Jennifer Talarico và David Rubin nhờ sinh viên ghi lại ký ức ngay hôm sau, rồi kiểm tra lại sau vài tuần và vài tháng. Những ký ức \"chớp sáng\" sống động này kém chính xác dần với tốc độ y như ký ức bình thường, nhưng **sự tự tin của mọi người vẫn cao**.\n\n## Vì sao điều này quan trọng\nTái củng cố vừa là món quà vừa là rủi ro. Các liệu pháp cho chứng ám ảnh và sang chấn đang khám phá cách tận dụng khoảnh khắc gợi nhớ để cập nhật ký ức đau đớn với ý nghĩa an toàn hơn.\n\n## Nhưng khoan đã\nPhần lớn nghiên cứu này đến từ động vật và phòng thí nghiệm. Mức độ áp dụng cho ký ức phức tạp của con người vẫn đang được nghiên cứu.\n\n## Thử ngay\nKhi bạn nhớ lại một ký ức khó khăn, hãy thêm vào một chi tiết đúng và tử tế hơn mà bây giờ bạn đã biết. Đằng nào bạn cũng sẽ lưu lại nó. Hãy lưu một phiên bản công bằng hơn.",
+        "stat": "",
+        "statLabel": "năm 'tái củng cố' cho thấy ký ức được gợi lại có thể chỉnh sửa"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-frozen",
+      "parent": "ai-t-cracks",
+      "order": 5,
+      "color": "",
+      "related": [
+        "psy-plastic",
+        "psy-sleep"
+      ],
+      "sources": [
+        {
+          "label": "McCloskey & Cohen (1989), Catastrophic interference in connectionist networks",
+          "url": "https://doi.org/10.1016/S0079-7421(08)60536-8"
+        },
+        {
+          "label": "McClelland, McNaughton & O'Reilly (1995), Complementary learning systems",
+          "url": "https://doi.org/10.1037/0033-295X.102.3.419"
+        }
+      ],
+      "en": {
+        "title": "The frozen mind",
+        "tease": "Does AI remember you tomorrow?",
+        "key": "Most AI models stop learning the day training ends. What feels like memory is notes passed back in, not growth.",
+        "body": "## The idea\nYour brain changes a little with every experience. A deployed AI model does not: its billions of internal weights are fixed. When it seems to \"remember\" you, the app is quietly feeding saved notes back into the conversation.\n\n## In your day\nYou correct an assistant about your company's product name. It apologises and uses the right name for the rest of the chat. Open a new chat tomorrow and the old mistake is back, unless the correction was saved as an instruction or memory note.\n- Re-explaining your order to a new waiter at every visit, because the restaurant keeps no notes about you.\n- Your phone keyboard slowly learns your slang because it stores notes on your device. A fresh chat with an assistant starts from zero unless memory is switched on.\n\n## Why it works this way\nTeaching a trained network something new tends to overwrite what it already knew. Researchers call this **catastrophic forgetting**, first described by McCloskey and Cohen in 1989. Retraining a large model is also expensive, so companies update in big, infrequent releases.\n\nThe brain solved this differently. The **complementary learning systems** theory (McClelland, McNaughton and O'Reilly, 1995) proposes that the hippocampus learns new things quickly, then slowly replays them into the cortex, much of it during sleep, without erasing old knowledge.\n\n## But wait\nBeing frozen has real benefits: the model is predictable, can be safety-tested, and cannot be corrupted by one user's bad input. Continual learning is an active research area, and memory features are improving. Expect this limit to soften, not disappear overnight.\n\n## Try this\nBuild a reusable **context card**: half a page with your role, terms, preferences and constraints. Paste it in, or save it as custom instructions. That card is your AI's long-term memory, and you control it.",
+        "stat": "1989",
+        "statLabel": "the year 'catastrophic forgetting' was described. It still limits AI today"
+      },
+      "vi": {
+        "title": "Tâm trí đóng băng",
+        "tease": "Ngày mai AI có còn nhớ bạn?",
+        "key": "Phần lớn mô hình AI ngừng học vào ngày huấn luyện kết thúc. Thứ trông như trí nhớ thực ra là ghi chú được đưa lại vào, không phải sự trưởng thành.",
+        "body": "## Ý tưởng\nNão bạn thay đổi một chút sau mỗi trải nghiệm. Một mô hình AI đã triển khai thì không: hàng tỉ trọng số bên trong của nó cố định. Khi nó có vẻ \"nhớ\" bạn, ứng dụng đang lặng lẽ đưa các ghi chú đã lưu trở lại vào cuộc trò chuyện.\n\n## Trong đời thường\nBạn sửa cho trợ lý AI tên sản phẩm của công ty. Nó xin lỗi và dùng đúng tên cho tới hết cuộc trò chuyện. Mở một cuộc trò chuyện mới ngày mai, lỗi cũ quay lại, trừ khi lời sửa đó được lưu thành hướng dẫn hoặc ghi chú trí nhớ.\n- Lần nào tới quán cũng phải giải thích lại món mình gọi cho người phục vụ mới, vì quán không ghi chú gì về bạn.\n- Bàn phím điện thoại dần học được tiếng lóng của bạn vì nó lưu ghi chú trên máy. Một cuộc trò chuyện mới với trợ lý bắt đầu từ con số không, trừ khi bật tính năng ghi nhớ.\n\n## Vì sao lại như vậy\nDạy một mạng đã huấn luyện thứ gì đó mới có xu hướng ghi đè lên những gì nó đã biết. Các nhà nghiên cứu gọi đây là **quên thảm khốc** (catastrophic forgetting), được McCloskey và Cohen mô tả lần đầu năm 1989. Huấn luyện lại một mô hình lớn cũng tốn kém, nên các công ty cập nhật theo những đợt phát hành lớn, thưa thớt.\n\nNão giải bài toán này theo cách khác. Lý thuyết **hệ thống học tập bổ trợ** (McClelland, McNaughton và O'Reilly, 1995) cho rằng hồi hải mã học điều mới rất nhanh, rồi chậm rãi phát lại chúng vào vỏ não, phần lớn trong lúc ngủ, mà không xóa kiến thức cũ.\n\n## Nhưng khoan đã\nĐóng băng có lợi ích thật: mô hình dễ đoán, có thể kiểm tra an toàn, và không bị hỏng vì dữ liệu xấu của một người dùng. Học liên tục là lĩnh vực đang được nghiên cứu sôi nổi, và tính năng ghi nhớ đang tốt lên. Giới hạn này sẽ dịu đi, chứ không biến mất sau một đêm.\n\n## Thử ngay\nTạo một **thẻ ngữ cảnh** dùng lại được: nửa trang ghi vai trò, thuật ngữ, sở thích và ràng buộc của bạn. Dán vào, hoặc lưu thành hướng dẫn tùy chỉnh. Tấm thẻ đó là trí nhớ dài hạn của AI, và bạn nắm quyền kiểm soát nó.",
+        "stat": "",
+        "statLabel": "năm 'quên thảm khốc' được mô tả. Nó vẫn giới hạn AI đến hôm nay"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-moravec",
+      "parent": "ai-t-cracks",
+      "order": 6,
+      "color": "",
+      "related": [
+        "vs-split"
+      ],
+      "sources": [
+        {
+          "label": "Moravec, H. (1988), Mind Children, Harvard University Press",
+          "url": "https://www.hup.harvard.edu/books/9780674576186"
+        },
+        {
+          "label": "Moravec's paradox (overview)",
+          "url": "https://en.wikipedia.org/wiki/Moravec%27s_paradox"
+        }
+      ],
+      "en": {
+        "title": "Moravec's paradox",
+        "tease": "Why is laundry harder than chess?",
+        "key": "What is hard for us, like chess or calculus, is easy for machines. What a toddler does without thinking, like walking or grasping, is brutally hard.",
+        "body": "## The idea\nIn 1988 roboticist Hans Moravec noticed something odd: it is comparatively easy to make computers perform like adults on intelligence tests, and very hard to give them the perception and movement skills of a one-year-old.\n\n## In your day\nAI systems score well on professional exams in law and medicine. Meanwhile a robot that reliably folds a basket of mixed laundry in a stranger's home is still a research showcase. The \"simple\" job is the hard one.\n- Dishwashers have existed for a century. A robot that loads one from a messy sink is still rare.\n- A child catching a ball solves, in a blink, physics that robots still find expensive.\n\n## Why it works this way\nEvolution spent hundreds of millions of years refining seeing, balancing and grasping. These skills feel effortless because they are so deeply optimised that we cannot notice the work. Abstract reasoning is a thin, recent layer. It feels hard to us, so we assume it is hard in general.\n\nThere is also a data gap. The internet holds trillions of words, but very little recorded data of hands touching, slipping and adjusting in messy real-world spaces.\n\n## The evidence\nMoravec's observation has held for decades: computers beat world chess champion Garry Kasparov in 1997, while general-purpose household robots remain unsolved today.\n\n## But wait\nRobotics is accelerating. Models trained on video, simulation and large fleets of robot demonstrations are closing the gap. The paradox is shrinking, but the order in which jobs change is still shaped by it.\n\n## Try this\nWhen you wonder which work AI will change first, ask one question: **is it done through a keyboard, or with hands in an unpredictable world?** Keyboard work changes first.",
+        "stat": "1997",
+        "statLabel": "a computer beats the world chess champion. Laundry-folding robots are still a research demo"
+      },
+      "vi": {
+        "title": "Nghịch lý Moravec",
+        "tease": "Vì sao gấp quần áo khó hơn chơi cờ vua?",
+        "key": "Điều khó với ta, như cờ vua hay giải tích, lại dễ với máy. Điều một em bé làm không cần nghĩ, như đi hay cầm nắm, lại cực kỳ khó.",
+        "body": "## Ý tưởng\nNăm 1988, nhà robot học Hans Moravec nhận ra một điều kỳ lạ: khá dễ để máy tính đạt mức người lớn trong các bài kiểm tra trí tuệ, nhưng rất khó để cho chúng khả năng tri giác và vận động của một đứa trẻ một tuổi.\n\n## Trong đời thường\nCác hệ thống AI đạt điểm cao trong các kỳ thi chuyên môn ngành luật và y. Trong khi đó, một robot có thể gấp gọn một giỏ quần áo lẫn lộn trong nhà người lạ vẫn chỉ là màn trình diễn nghiên cứu. Việc \"đơn giản\" lại là việc khó.\n- Máy rửa bát đã tồn tại cả thế kỷ. Một robot xếp bát từ bồn rửa bừa bộn vào máy thì vẫn hiếm.\n- Một đứa trẻ bắt bóng giải trong chớp mắt những bài toán vật lý mà robot vẫn thấy tốn kém.\n\n## Vì sao lại như vậy\nTiến hóa đã dành hàng trăm triệu năm hoàn thiện khả năng nhìn, giữ thăng bằng và cầm nắm. Những kỹ năng này có vẻ dễ dàng vì chúng được tối ưu sâu đến mức ta không thể nhận ra công sức bỏ ra. Suy luận trừu tượng chỉ là một lớp mỏng, mới xuất hiện. Nó có vẻ khó với ta, nên ta tưởng nó khó nói chung.\n\nCòn có một khoảng trống dữ liệu. Internet chứa hàng nghìn tỉ chữ, nhưng rất ít dữ liệu ghi lại cảnh bàn tay chạm, trượt và điều chỉnh trong những không gian bừa bộn ngoài đời thật.\n\n## Bằng chứng\nQuan sát của Moravec đã đúng suốt nhiều thập kỷ: máy tính đánh bại nhà vô địch cờ vua thế giới Garry Kasparov năm 1997, trong khi robot gia đình đa năng đến nay vẫn chưa có lời giải.\n\n## Nhưng khoan đã\nRobot học đang tăng tốc. Các mô hình huấn luyện trên video, mô phỏng và những đội robot lớn đang thu hẹp khoảng cách. Nghịch lý đang co lại, nhưng thứ tự các nghề nghiệp bị thay đổi vẫn chịu ảnh hưởng của nó.\n\n## Thử ngay\nKhi tự hỏi AI sẽ thay đổi công việc nào trước, hãy hỏi một câu: **việc đó làm qua bàn phím, hay bằng đôi tay trong một thế giới khó đoán?** Việc làm bằng bàn phím sẽ đổi trước.",
+        "stat": "",
+        "statLabel": "máy tính thắng nhà vô địch cờ vua thế giới. Robot gấp quần áo vẫn chỉ là bản demo nghiên cứu"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-energy",
+      "parent": "ai-t-cracks",
+      "order": 7,
+      "color": "",
+      "related": [
+        "psy-fatigue",
+        "psy-volume"
+      ],
+      "sources": [
+        {
+          "label": "IEA (2025), Energy and AI: energy demand from AI",
+          "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+        },
+        {
+          "label": "Raichle & Gusnard (2002), Appraising the brain's energy budget, PNAS",
+          "url": "https://doi.org/10.1073/pnas.172399499"
+        }
+      ],
+      "en": {
+        "title": "The 20-watt question",
+        "tease": "What runs on 20 watts and still beats a data centre?",
+        "key": "Your brain runs on about 20 watts, roughly a dim light bulb. Matching AI's breadth takes data centres measured in megawatts. Efficiency is the frontier few people talk about.",
+        "body": "## The idea\nYour brain is about 2% of your body weight but uses roughly 20% of your resting energy, about **20 watts**. With that it sees, moves, talks, plans and feels, all at once, for decades.\n\n## In your day\nA laptop charger draws more power than your whole brain. Global data centres used about **415 TWh** of electricity in 2024 (about 1.5% of the world's total), and the IEA expects that to roughly double by 2030, driven largely by AI.\n- After an exam you feel drained, although your brain used roughly the same power as during a nap. Tiredness is not simply fuel running out.\n- Your phone gets warm running an AI feature. Your head doesn't get warm solving a puzzle.\n\n## Why the brain is so efficient\n- **Sparse activity.** Only a small fraction of neurons fire at any moment.\n- **Memory and compute live together.** Synapses store and process in the same place. Computers spend much of their energy shuttling data between memory and processor.\n- **Event-driven.** Neurons signal only when something changes. There is no clock ticking billions of times a second.\n\n## The evidence\nRaichle and Gusnard (2002) documented the brain's outsized energy share. Neuromorphic chips such as Intel's Loihi and IBM's NorthPole borrow these brain tricks and report large efficiency gains on specific tasks.\n\n## But wait\nThe comparison is not entirely fair. Your brain had billions of years of evolutionary \"training\" plus twenty years of schooling. One AI model serves millions of people at the same time, so per answer it can be surprisingly efficient. Still, the gap shows how much room there is.\n\n## Try this\nUse the smallest tool that does the job: a quick lookup does not need the largest reasoning model. And appreciate the 20-watt marvel you carry around. It is still the most efficient general intelligence we know of.",
+        "stat": "20 W",
+        "statLabel": "the power your brain runs on, about a dim light bulb"
+      },
+      "vi": {
+        "title": "Câu hỏi 20 watt",
+        "tease": "Thứ gì chạy bằng 20 watt mà vẫn thắng cả trung tâm dữ liệu?",
+        "key": "Não bạn chạy bằng khoảng 20 watt, cỡ một bóng đèn mờ. Để đạt độ rộng kiến thức của AI cần những trung tâm dữ liệu tính bằng megawatt. Hiệu suất là biên giới ít ai nói tới.",
+        "body": "## Ý tưởng\nNão chỉ chiếm khoảng 2% trọng lượng cơ thể nhưng dùng khoảng 20% năng lượng lúc nghỉ, chừng **20 watt**. Với chừng đó, nó nhìn, vận động, nói, lập kế hoạch và cảm nhận, cùng một lúc, trong nhiều thập kỷ.\n\n## Trong đời thường\nCục sạc laptop còn tốn điện hơn cả bộ não của bạn. Các trung tâm dữ liệu toàn cầu dùng khoảng **415 TWh** điện năm 2024 (khoảng 1,5% tổng lượng điện thế giới), và IEA dự kiến con số đó tăng khoảng gấp đôi vào năm 2030, phần lớn do AI.\n- Sau một kỳ thi bạn thấy kiệt sức, dù não đã dùng lượng điện gần như lúc ngủ trưa. Mệt mỏi không đơn giản là hết nhiên liệu.\n- Điện thoại nóng lên khi chạy một tính năng AI. Đầu bạn không nóng lên khi giải đố.\n\n## Vì sao não hiệu quả đến vậy\n- **Hoạt động thưa.** Chỉ một phần nhỏ nơ-ron phát xung vào mỗi thời điểm.\n- **Bộ nhớ và tính toán ở cùng một chỗ.** Khớp thần kinh vừa lưu vừa xử lý. Máy tính tốn nhiều năng lượng để chuyển dữ liệu qua lại giữa bộ nhớ và bộ xử lý.\n- **Hoạt động theo sự kiện.** Nơ-ron chỉ phát tín hiệu khi có gì đó thay đổi. Không có đồng hồ tích tắc hàng tỉ lần mỗi giây.\n\n## Bằng chứng\nRaichle và Gusnard (2002) ghi nhận tỉ lệ năng lượng vượt trội của não. Các chip mô phỏng thần kinh như Loihi của Intel và NorthPole của IBM mượn những mẹo này của não và cho thấy hiệu suất tăng mạnh ở một số tác vụ cụ thể.\n\n## Nhưng khoan đã\nSo sánh này không hoàn toàn công bằng. Não bạn có hàng tỉ năm \"huấn luyện\" tiến hóa cộng với hai mươi năm đi học. Một mô hình AI phục vụ hàng triệu người cùng lúc, nên tính trên mỗi câu trả lời, nó có thể hiệu quả đến bất ngờ. Dù vậy, khoảng cách cho thấy còn rất nhiều dư địa.\n\n## Thử ngay\nDùng công cụ nhỏ nhất đủ làm việc: tra cứu nhanh thì không cần mô hình suy luận lớn nhất. Và trân trọng kỳ quan 20 watt bạn mang theo. Nó vẫn là trí tuệ tổng quát hiệu quả nhất mà ta biết.",
+        "stat": "",
+        "statLabel": "là công suất não bạn dùng, cỡ một bóng đèn mờ"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "ai-reversal",
+      "parent": "ai-t-cracks",
+      "order": 8,
+      "color": "",
+      "related": [
+        "psy-learn"
+      ],
+      "sources": [
+        {
+          "label": "Berglund et al. (2023), The Reversal Curse: LLMs trained on 'A is B' fail to learn 'B is A'",
+          "url": "https://arxiv.org/abs/2309.12288"
+        }
+      ],
+      "en": {
+        "title": "The reversal curse",
+        "tease": "Can you know A is B, but not B is A?",
+        "key": "A model that learns 'A is B' does not automatically know 'B is A'. Knowledge inside AI can flow in one direction only.",
+        "body": "## The idea\nIf you know that Paris is the capital of France, you also know which city is France's capital. It is the same fact. Researchers found that language models often do not get this for free.\n\n## In your day\nIn a 2023 study, GPT-4 answered \"Who is Tom Cruise's mother?\" correctly (Mary Lee Pfeiffer) 79% of the time. Asked \"Who is Mary Lee Pfeiffer's son?\", it was right only 33% of the time. Same fact, opposite direction.\n- You recognise a song from its first notes, but can't say which line comes before the chorus.\n- You know a colleague's face instantly but blank on their name. Recognition and recall run in different directions.\n\n## Why it works this way\nA model learns to predict what comes *next* given what came *before*. If training text always says \"Tom Cruise's mother is Mary Lee Pfeiffer\", the link is learned in that order. Famous facts get written both ways, so they survive. Obscure facts often do not.\n\n## The evidence\nBerglund and colleagues (2023) trained models on made-up facts such as \"X is the composer of Y\". The models could answer in the trained direction but performed at chance in reverse. The effect held across model sizes.\n\n## But wait\nHumans have a version of this too: try saying the alphabet backwards. And when both facts sit in the conversation itself, models reverse them easily. The curse applies to knowledge stored during training, not to what you give them directly.\n\n## Try this\nFor anything obscure, ask from more than one direction, or paste the key facts into the prompt. A two-way check takes seconds and catches a whole class of silent errors.",
+        "stat": "79% → 33%",
+        "statLabel": "GPT-4's accuracy on the same fact, asked forwards then backwards"
+      },
+      "vi": {
+        "title": "Lời nguyền đảo chiều",
+        "tease": "Có thể biết A là B mà không biết B là A?",
+        "key": "Một mô hình học được 'A là B' không tự động biết 'B là A'. Kiến thức bên trong AI có thể chỉ chảy theo một chiều.",
+        "body": "## Ý tưởng\nNếu bạn biết Paris là thủ đô của Pháp, bạn cũng biết thành phố nào là thủ đô của Pháp. Đó là cùng một sự thật. Các nhà nghiên cứu phát hiện mô hình ngôn ngữ thường không có được điều này miễn phí.\n\n## Trong đời thường\nTrong một nghiên cứu năm 2023, GPT-4 trả lời đúng câu \"Mẹ của Tom Cruise là ai?\" (Mary Lee Pfeiffer) 79% số lần. Hỏi \"Con trai của Mary Lee Pfeiffer là ai?\", nó chỉ đúng 33%. Cùng một sự thật, ngược chiều.\n- Bạn nhận ra một bài hát từ vài nốt đầu, nhưng không nói được câu nào đứng ngay trước điệp khúc.\n- Bạn nhận ra mặt đồng nghiệp ngay lập tức nhưng quên béng tên họ. Nhận diện và hồi tưởng chạy theo hai hướng khác nhau.\n\n## Vì sao lại như vậy\nMô hình học dự đoán điều đến *sau* dựa trên điều đến *trước*. Nếu văn bản huấn luyện luôn viết \"Mẹ của Tom Cruise là Mary Lee Pfeiffer\", liên kết được học theo đúng thứ tự đó. Sự thật nổi tiếng được viết theo cả hai chiều, nên chúng tồn tại. Sự thật ít người biết thì thường không.\n\n## Bằng chứng\nBerglund và cộng sự (2023) huấn luyện mô hình trên những sự thật bịa ra như \"X là người soạn Y\". Mô hình trả lời được theo chiều đã học nhưng chỉ đúng ngẫu nhiên khi hỏi ngược. Hiệu ứng này xuất hiện ở mọi kích cỡ mô hình.\n\n## Nhưng khoan đã\nCon người cũng có phiên bản của điều này: thử đọc bảng chữ cái ngược xem. Và khi cả hai sự thật nằm ngay trong cuộc trò chuyện, mô hình đảo chiều dễ dàng. Lời nguyền chỉ áp dụng cho kiến thức lưu trong lúc huấn luyện, không phải cho những gì bạn đưa trực tiếp.\n\n## Thử ngay\nVới thứ ít người biết, hãy hỏi từ nhiều chiều, hoặc dán các sự thật chính vào câu lệnh. Kiểm tra hai chiều mất vài giây và bắt được cả một loại lỗi thầm lặng.",
+        "stat": "",
+        "statLabel": "độ chính xác của GPT-4 với cùng một sự thật, hỏi xuôi rồi hỏi ngược"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}

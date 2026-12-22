@@ -1,0 +1,38 @@
+{
+  "version": "2026-12-22T19:50:48.000Z",
+  "categories": [
+    "the-future-mind",
+    "two-kinds-of-mind",
+    "the-human-operating-system",
+    "the-inner-lab",
+    "beyond-the-veil",
+    "the-weather-inside",
+    "the-fabric-of-reality",
+    "the-hive"
+  ],
+  "root": {
+    "id": "root",
+    "parent": null,
+    "order": 0,
+    "color": "",
+    "related": [],
+    "sources": [],
+    "en": {
+      "title": "Beautiful Minds",
+      "tease": "",
+      "key": "Eight regions of the mind. Each light is a door, and some doors open inward.",
+      "body": "Most writing about minds stays on the surface. This map goes down, layer by layer, to the **mechanisms**: why AI makes things up, why your thumb keeps scrolling, why a crowd doesn't help, why your head ages faster than your feet.\n\n## How to read it\n- **Touch a light** and the camera dives in. Regions hold themes, themes hold ideas, and many ideas hold deeper doors of their own, up to five layers down.\n- **Follow the threads.** Faint lines connect ideas across regions. Inside an idea, those threads appear as glowing links at the edge of the screen.\n- Every idea has the same shape: **the idea → in your day → why it works → the evidence → but wait → try this**, with sources.\n- Lost? **Index** (top right) shows everything. Esc, or the path at the top, takes you back out.\n\n## Why this page exists\nThis is a personal page by Thanh. It gathers ideas that are hard to find in one place, written plainly and with sources, for anyone who wants to understand their own mind and the new minds we are building. It is meant to raise good questions, not to settle them.\n\n## How editing works\n- Anyone the page is shared with as a **Contributor** or above can edit ideas, add branches and connect ideas, and everyone sees the change live. People with view-only access can still draft edits, kept in their own browser.\n- New branches start from the same template. Please add at least one source.\n- Every save keeps up to eight earlier versions. Open **Edit** to restore one, or to reset an original idea.\n- Each language is edited separately: editing in English changes only the English version.",
+      "stat": "",
+      "statLabel": ""
+    },
+    "vi": {
+      "title": "Beautiful Minds",
+      "tease": "",
+      "key": "Tám vùng của tâm trí. Mỗi đốm sáng là một cánh cửa, và có những cánh cửa mở vào bên trong.",
+      "body": "Phần lớn các bài viết về tâm trí chỉ dừng ở bề mặt. Bản đồ này đi xuống từng tầng, tới tận **cơ chế**: vì sao AI bịa chuyện, vì sao ngón tay bạn cứ lướt mãi, vì sao đám đông lại ít giúp đỡ, vì sao đầu bạn già nhanh hơn bàn chân.\n\n## Cách đọc bản đồ\n- **Chạm vào một đốm sáng** và máy quay sẽ lặn vào trong. Vùng chứa chủ đề, chủ đề chứa ý tưởng, và nhiều ý tưởng lại có những cánh cửa sâu hơn, tới năm tầng.\n- **Lần theo những sợi chỉ.** Các đường mờ nối những ý tưởng ở các vùng khác nhau. Khi ở trong một ý tưởng, những sợi chỉ đó hiện ra thành các liên kết phát sáng ở mép màn hình.\n- Mỗi ý tưởng có cùng một cấu trúc: **ý tưởng → trong đời thường → vì sao lại như vậy → bằng chứng → nhưng khoan đã → thử ngay**, kèm nguồn tham khảo.\n- Lạc đường? **Mục lục** (góc trên bên phải) cho bạn thấy tất cả. Nhấn Esc, hoặc bấm vào đường dẫn phía trên, để quay ra.\n\n## Vì sao trang này tồn tại\nĐây là trang cá nhân của Thành. Trang gom lại những ý tưởng khó tìm thấy ở cùng một nơi, viết đơn giản và có nguồn, cho bất kỳ ai muốn hiểu tâm trí của chính mình và những tâm trí mới mà chúng ta đang xây dựng. Mục đích là đặt ra những câu hỏi hay, không phải chốt hạ câu trả lời.\n\n## Cách chỉnh sửa\n- Bất kỳ ai được chia sẻ trang với quyền **Contributor** trở lên đều có thể sửa ý tưởng, thêm nhánh và nối các ý tưởng, và mọi người thấy thay đổi ngay lập tức. Người chỉ có quyền xem vẫn có thể soạn bản nháp, lưu trong trình duyệt của họ.\n- Nhánh mới bắt đầu từ cùng một khuôn mẫu. Hãy thêm ít nhất một nguồn.\n- Mỗi lần lưu giữ lại tối đa tám phiên bản trước. Mở **Sửa** để khôi phục, hoặc đưa một ý tưởng gốc về nguyên bản.\n- Mỗi ngôn ngữ được sửa riêng: sửa khi đang ở tiếng Việt sẽ chỉ đổi bản tiếng Việt.",
+      "stat": "",
+      "statLabel": ""
+    },
+    "updatedAt": "2026-12-22T00:00:00.000Z"
+  }
+}

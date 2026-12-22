@@ -1,0 +1,414 @@
+{
+  "posts": [
+    {
+      "id": "vs",
+      "parent": "root",
+      "order": 9,
+      "color": "vs",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Two Kinds of Mind",
+        "tease": "AI and the human brain, side by side",
+        "key": "Silicon and neurons both guess what comes next, for completely different reasons.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Hai kiểu tâm trí",
+        "tease": "AI và não người, đặt cạnh nhau",
+        "key": "Silicon và nơ-ron đều đoán điều sắp tới, vì những lý do hoàn toàn khác nhau.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-t-split",
+      "parent": "vs",
+      "order": 27,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Who does what",
+        "tease": "The great division of labour",
+        "key": "Some work needs a body and something to lose. Some needs a trillion examples. Which is which?",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Ai làm việc gì",
+        "tease": "Cuộc phân công lao động lớn",
+        "key": "Có việc cần một cơ thể và điều gì đó để mất. Có việc cần một nghìn tỉ ví dụ. Việc nào là việc nào?",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-split",
+      "parent": "vs-t-split",
+      "order": 10,
+      "color": "",
+      "related": [
+        "phy-qmind",
+        "ai-moravec"
+      ],
+      "sources": [
+        {
+          "label": "Meta (2024), Introducing Meta Llama 3 (15T training tokens)",
+          "url": "https://ai.meta.com/blog/meta-llama-3/"
+        },
+        {
+          "label": "Clark, A. (2013), Whatever next? Predictive brains, situated agents, and the future of cognitive science",
+          "url": "https://doi.org/10.1017/S0140525X12000477"
+        }
+      ],
+      "en": {
+        "title": "Same task, different bodies",
+        "tease": "What do a toddler and a supercomputer share?",
+        "key": "Brains and AI are both prediction machines. One predicts to keep a body alive, the other predicts text to reduce an error score.",
+        "body": "## The idea\nA leading theory in neuroscience, **predictive processing**, describes the brain as constantly guessing what comes next and correcting itself. A language model also predicts what comes next. The overlap is real, but the reasons behind it could not be more different.\n\n## Side by side\n- **Learns from:** a lifetime of living, against trillions of words of text.\n- **Examples needed:** a handful, against millions.\n- **Energy:** about 20 watts, against megawatt data centres.\n- **Goal:** keep the body alive and thriving, against minimising a prediction error.\n- **Memory:** rewritten slightly every time you recall, against frozen weights plus notes.\n- **Stakes:** can be hurt, can lose, can die, against nothing to lose.\n\n## In your day\nShow a three-year-old one giraffe in a picture book and she will recognise giraffes for life: cartoons, statues, real ones. A model needs many examples, but once trained it can describe giraffes in fifty languages, in verse, for a biology exam.\n- A child learns 'hot' from one touch of a stove. A model needs many examples, and never gets burned.\n- You remember where you were on an important day. AI remembers no day at all.\n\n## Why it matters\nMost misuse of AI comes from assuming it thinks like us. Most underuse comes from assuming it can't think at all. It is neither. It is a different kind of mind with a different shape of strengths.\n\n## But wait\n\"Prediction machine\" is a powerful lens for the brain, not a settled fact. Brains also feel, want and act. Prediction is one part of the story, not the whole.\n\n## Try this\nBefore you assign any task, to a person or to AI, ask which column it belongs in: **does it need stakes and lived context, or breadth and speed?**",
+        "stat": "15 trillion",
+        "statLabel": "tokens used to train one AI model (Llama 3). A child hears tens of millions of words by school age"
+      },
+      "vi": {
+        "title": "Cùng nhiệm vụ, khác cơ thể",
+        "tease": "Một em bé và một siêu máy tính có điểm gì chung?",
+        "key": "Não và AI đều là cỗ máy dự đoán. Một bên dự đoán để giữ cơ thể sống, bên kia dự đoán chữ để giảm điểm sai số.",
+        "body": "## Ý tưởng\nMột lý thuyết hàng đầu trong khoa học thần kinh, **xử lý dự đoán** (predictive processing), mô tả não như thứ liên tục đoán điều sắp tới và tự sửa sai. Mô hình ngôn ngữ cũng dự đoán điều sắp tới. Điểm chung là có thật, nhưng lý do đằng sau thì không thể khác nhau hơn.\n\n## Đặt cạnh nhau\n- **Học từ:** cả một đời sống, so với hàng nghìn tỉ chữ.\n- **Số ví dụ cần:** một nắm, so với hàng triệu.\n- **Năng lượng:** khoảng 20 watt, so với trung tâm dữ liệu cỡ megawatt.\n- **Mục tiêu:** giữ cơ thể sống và khỏe, so với giảm thiểu sai số dự đoán.\n- **Trí nhớ:** được viết lại chút ít mỗi lần nhớ, so với trọng số đóng băng cộng ghi chú.\n- **Được mất:** có thể đau, có thể thua, có thể chết, so với không có gì để mất.\n\n## Trong đời thường\nCho một bé ba tuổi xem một con hươu cao cổ trong sách tranh, bé sẽ nhận ra hươu cao cổ cả đời: hoạt hình, tượng, hươu thật. Mô hình cần nhiều ví dụ, nhưng khi đã học xong, nó mô tả hươu cao cổ bằng năm mươi ngôn ngữ, bằng thơ, cho một bài thi sinh học.\n- Đứa trẻ học \"nóng\" chỉ sau một lần chạm vào bếp. Mô hình cần nhiều ví dụ, và chẳng bao giờ bị bỏng.\n- Bạn nhớ mình đang ở đâu vào một ngày quan trọng. AI chẳng nhớ ngày nào cả.\n\n## Vì sao điều này quan trọng\nPhần lớn việc dùng sai AI đến từ việc cho rằng nó nghĩ giống ta. Phần lớn việc dùng chưa tới đến từ việc cho rằng nó chẳng nghĩ được gì. Cả hai đều sai. Nó là một kiểu tâm trí khác, với hình dạng thế mạnh khác.\n\n## Nhưng khoan đã\n\"Cỗ máy dự đoán\" là một lăng kính mạnh để nhìn não, chứ chưa phải sự thật đã được chốt. Não còn cảm nhận, ham muốn và hành động. Dự đoán là một phần câu chuyện, không phải toàn bộ.\n\n## Thử ngay\nTrước khi giao bất kỳ việc gì, cho người hay cho AI, hãy hỏi nó thuộc cột nào: **việc cần sự được mất và bối cảnh sống, hay cần độ rộng và tốc độ?**",
+        "stat": "15 nghìn tỉ",
+        "statLabel": "token dùng để huấn luyện một mô hình AI (Llama 3). Một đứa trẻ nghe vài chục triệu từ trước tuổi đi học"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-human",
+      "parent": "vs-t-split",
+      "order": 11,
+      "color": "",
+      "related": [
+        "soc-purpose"
+      ],
+      "sources": [
+        {
+          "label": "Ayers et al. (2023), Comparing physician and AI chatbot responses to patient questions, JAMA Internal Medicine",
+          "url": "https://doi.org/10.1001/jamainternmed.2023.1838"
+        },
+        {
+          "label": "Polanyi, M. (1966), The Tacit Dimension",
+          "url": "https://press.uchicago.edu/ucp/books/book/chicago/T/bo6035368.html"
+        }
+      ],
+      "en": {
+        "title": "What only humans do (for now)",
+        "tease": "What can't be handed to a machine?",
+        "key": "Humans own what requires stakes: caring about an outcome, being accountable for it, and choosing what is worth doing in the first place.",
+        "body": "## The idea\nThe question is not which tasks AI cannot attempt. It can attempt almost anything in text. The question is which roles still need someone who **has something to lose**.\n\n## What stays human\n- **Wanting.** AI has no needs. Its goals are given to it. Deciding which problem is worth solving starts with a person who cares.\n- **Accountability.** A line widely attributed to a 1979 IBM training slide is often quoted: *\"A computer can never be held accountable, therefore a computer must never make a management decision.\"* Trust needs someone who can be blamed, can apologise and can be forgiven.\n- **Tacit knowledge.** The philosopher Michael Polanyi wrote, \"we know more than we can tell.\" The feel of a tense meeting or a client's hesitation rarely reaches the training data.\n- **Presence.** People want a human to deliver hard news, to witness, to stand with them.\n\n## In your day\nAI can write a well-phrased condolence message in seconds. The message matters because *you* took the time. The meaning lives in the cost, not the words.\n- The support chat processes your refund, but when something important goes wrong you still ask for a person.\n- A handwritten card means more than a perfect printed one.\n\n## But wait\nA 2023 study in *JAMA Internal Medicine* found that evaluators preferred chatbot answers to patient questions over doctors' answers in about 79% of cases, and rated them as more empathetic. So *perceived* empathy is not uniquely human. What remains human is caring with stakes, which is a different thing from sounding caring.\n\n## Try this\nIn any workflow, circle the **stakes points**: the decisions that affect people. Put a named human on each one, even if AI does everything around it.",
+        "stat": "79%",
+        "statLabel": "of cases where evaluators preferred a chatbot's answer to a doctor's, and rated it more empathetic"
+      },
+      "vi": {
+        "title": "Điều chỉ con người làm được (lúc này)",
+        "tease": "Điều gì không thể giao cho máy?",
+        "key": "Con người nắm những gì đòi hỏi sự được mất: quan tâm tới kết quả, chịu trách nhiệm cho nó, và chọn điều gì đáng làm ngay từ đầu.",
+        "body": "## Ý tưởng\nCâu hỏi không phải là AI không thể thử làm việc gì. Nó có thể thử gần như mọi thứ bằng chữ. Câu hỏi là vai trò nào vẫn cần một người **có điều gì đó để mất**.\n\n## Điều vẫn thuộc về con người\n- **Mong muốn.** AI không có nhu cầu. Mục tiêu của nó được giao. Quyết định vấn đề nào đáng giải bắt đầu từ một người quan tâm.\n- **Trách nhiệm.** Một câu được cho là từ slide đào tạo của IBM năm 1979 hay được trích: *\"Máy tính không bao giờ có thể chịu trách nhiệm, vì thế máy tính không bao giờ được ra quyết định quản lý.\"* Niềm tin cần một người có thể bị trách, có thể xin lỗi và có thể được tha thứ.\n- **Tri thức ngầm.** Triết gia Michael Polanyi viết: \"chúng ta biết nhiều hơn những gì ta có thể nói ra.\" Cảm giác căng thẳng trong một cuộc họp hay sự ngập ngừng của khách hàng hiếm khi lọt vào dữ liệu huấn luyện.\n- **Sự hiện diện.** Người ta muốn một con người báo tin khó, chứng kiến và đứng bên họ.\n\n## Trong đời thường\nAI viết được lời chia buồn chỉn chu trong vài giây. Lời nhắn có ý nghĩa vì *bạn* đã bỏ thời gian. Ý nghĩa nằm ở cái giá, không phải con chữ.\n- Chat hỗ trợ xử lý xong việc hoàn tiền, nhưng khi có chuyện quan trọng hỏng, bạn vẫn đòi gặp một người thật.\n- Một tấm thiệp viết tay có ý nghĩa hơn một tấm in hoàn hảo.\n\n## Nhưng khoan đã\nMột nghiên cứu năm 2023 trên *JAMA Internal Medicine* cho thấy người đánh giá thích câu trả lời của chatbot cho câu hỏi bệnh nhân hơn câu trả lời của bác sĩ trong khoảng 79% trường hợp, và chấm chatbot đồng cảm hơn. Vậy sự đồng cảm *được cảm nhận* không phải độc quyền của con người. Điều còn lại thuộc về con người là quan tâm khi có được mất thật, khác hẳn với việc nghe có vẻ quan tâm.\n\n## Thử ngay\nTrong mọi quy trình, khoanh tròn các **điểm được mất**: những quyết định ảnh hưởng tới con người. Đặt tên một người cụ thể vào từng điểm đó, kể cả khi AI làm mọi thứ xung quanh.",
+        "stat": "",
+        "statLabel": "số trường hợp người đánh giá thích câu trả lời của chatbot hơn của bác sĩ, và chấm nó đồng cảm hơn"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-ai",
+      "parent": "vs-t-split",
+      "order": 12,
+      "color": "",
+      "related": [
+        "ai-jagged"
+      ],
+      "sources": [
+        {
+          "label": "Lång et al. (2023), MASAI trial, Lancet Oncology",
+          "url": "https://doi.org/10.1016/S1470-2045(23)00298-X"
+        },
+        {
+          "label": "Nobel Prize in Chemistry 2024 (press release)",
+          "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        }
+      ],
+      "en": {
+        "title": "Where AI is simply better",
+        "tease": "Where should you simply let AI win?",
+        "key": "AI wins where the job is breadth, speed, consistency, and patterns hidden in more data than a person could see in a lifetime.",
+        "body": "## The idea\nSome jobs are not about wisdom. They are about volume and precision across more information than any brain can hold. There, AI is not a helper. It is better.\n\n## The evidence\n- **Proteins.** DeepMind's AlphaFold predicted the 3D structures of around 200 million proteins, nearly every protein known to science, a job that took experimental labs months or years per structure. Its creators shared the 2024 Nobel Prize in Chemistry.\n- **Cancer screening.** In Sweden's MASAI trial with over 80,000 women (*Lancet Oncology*, 2023), AI-supported mammography screening detected 20% more cancers while cutting radiologists' screen-reading workload by 44%.\n- **Language at scale.** Translating, summarising and searching across hundreds of documents in minutes, with no fatigue at 3 a.m.\n\n## In your day\nA junior analyst used to spend two days reading 300 customer reviews to find themes. AI clusters them in a minute. The analyst's value moves to the part AI cannot own: deciding what the company should *do* about them.\n- Spell-check catches the typo you read past five times.\n- Your bank flags an odd payment within seconds by comparing it with millions of others.\n\n## Why AI wins here\nIt can take in more examples than any human ever could, it runs in parallel, and it does not get tired, bored or distracted.\n\n## But wait\n\"Better on average\" can still mean \"badly wrong in rare cases\". A model can also do well in tests yet stumble when real-world data differs from its training data. In the MASAI trial the AI supported radiologists rather than replacing them.\n\n## Try this\nList your weekly tasks and mark each that is **high-volume, pattern-based and easy to check**. Hand those to AI first, and keep the checking.",
+        "stat": "+20%",
+        "statLabel": "more cancers found with AI-supported screening, with 44% less reading work for radiologists"
+      },
+      "vi": {
+        "title": "Nơi AI đơn giản là giỏi hơn",
+        "tease": "Ở đâu bạn nên để AI thắng?",
+        "key": "AI thắng khi công việc là độ rộng, tốc độ, sự nhất quán, và khuôn mẫu ẩn trong lượng dữ liệu nhiều hơn một người có thể thấy cả đời.",
+        "body": "## Ý tưởng\nCó những công việc không cần sự khôn ngoan. Chúng cần khối lượng và độ chính xác trên lượng thông tin nhiều hơn bất kỳ bộ não nào chứa nổi. Ở đó, AI không phải trợ thủ. Nó giỏi hơn.\n\n## Bằng chứng\n- **Protein.** AlphaFold của DeepMind dự đoán cấu trúc 3D của khoảng 200 triệu protein, gần như mọi protein khoa học biết tới, việc mà các phòng thí nghiệm mất hàng tháng hay hàng năm cho mỗi cấu trúc. Những người tạo ra nó cùng nhận giải Nobel Hóa học 2024.\n- **Sàng lọc ung thư.** Trong thử nghiệm MASAI ở Thụy Điển với hơn 80.000 phụ nữ (*Lancet Oncology*, 2023), sàng lọc nhũ ảnh có AI hỗ trợ phát hiện thêm 20% ca ung thư trong khi giảm 44% khối lượng đọc phim của bác sĩ.\n- **Ngôn ngữ ở quy mô lớn.** Dịch, tóm tắt và tìm kiếm trên hàng trăm tài liệu trong vài phút, không mệt mỏi lúc 3 giờ sáng.\n\n## Trong đời thường\nMột chuyên viên phân tích mới vào nghề từng mất hai ngày đọc 300 đánh giá khách hàng để tìm chủ đề. AI gom nhóm chúng trong một phút. Giá trị của chuyên viên chuyển sang phần AI không thể đảm nhận: quyết định công ty nên *làm gì* với chúng.\n- Trình kiểm tra chính tả bắt được lỗi gõ mà bạn đọc lướt qua năm lần.\n- Ngân hàng gắn cờ một giao dịch lạ trong vài giây bằng cách so sánh với hàng triệu giao dịch khác.\n\n## Vì sao AI thắng ở đây\nNó tiếp nhận được nhiều ví dụ hơn bất kỳ người nào, chạy song song, và không biết mệt, chán hay xao nhãng.\n\n## Nhưng khoan đã\n\"Giỏi hơn trung bình\" vẫn có thể là \"sai nghiêm trọng trong vài trường hợp hiếm\". Một mô hình cũng có thể làm tốt trong bài kiểm tra nhưng vấp ngã khi dữ liệu thực tế khác dữ liệu huấn luyện. Trong thử nghiệm MASAI, AI hỗ trợ bác sĩ chứ không thay thế họ.\n\n## Thử ngay\nLiệt kê công việc hằng tuần và đánh dấu những việc **khối lượng lớn, theo khuôn mẫu và dễ kiểm tra**. Giao những việc đó cho AI trước, và giữ lại phần kiểm tra.",
+        "stat": "",
+        "statLabel": "ca ung thư được phát hiện thêm với sàng lọc có AI hỗ trợ, và bác sĩ X-quang bớt 44% khối lượng đọc phim"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-t-why",
+      "parent": "vs",
+      "order": 28,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Why each works this way",
+        "tease": "Under the hood, both kinds",
+        "key": "Evolution built one mind, engineers built the other. Each still carries the marks of its maker.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Vì sao mỗi bên vận hành như vậy",
+        "tease": "Bên trong cả hai cỗ máy",
+        "key": "Tiến hóa tạo ra một tâm trí, kỹ sư tạo ra tâm trí kia. Mỗi bên vẫn mang dấu vết của người tạo ra nó.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-whyai",
+      "parent": "vs-t-why",
+      "order": 13,
+      "color": "",
+      "related": [
+        "mys-tarot",
+        "ai-halluc"
+      ],
+      "sources": [
+        {
+          "label": "Vaswani et al. (2017), Attention Is All You Need",
+          "url": "https://arxiv.org/abs/1706.03762"
+        },
+        {
+          "label": "Meta (2024), Introducing Meta Llama 3",
+          "url": "https://ai.meta.com/blog/meta-llama-3/"
+        },
+        {
+          "label": "Sharma et al. (2023), Towards Understanding Sycophancy in Language Models",
+          "url": "https://arxiv.org/abs/2310.13548"
+        },
+        {
+          "label": "Li et al. (2023), Emergent World Representations (Othello-GPT)",
+          "url": "https://arxiv.org/abs/2210.13382"
+        }
+      ],
+      "en": {
+        "title": "Why AI thinks like that",
+        "tease": "What is really happening inside the box?",
+        "key": "A language model is a giant pattern-completer shaped by one pressure: predict the next token. Reasoning, style and even 'personality' grow out of that, plus later fine-tuning.",
+        "body": "## The idea\nStrip away the interface and a language model does one thing: given some text, it estimates what comes next. Everything else is built on that.\n\n## How it works, in four steps\n- **Tokens.** Text is cut into word pieces called tokens.\n- **Attention.** The transformer design (Vaswani et al., 2017) lets every token weigh every other token, so meaning can come from far back in the text.\n- **Training.** Billions of internal numbers are nudged, step by step, to reduce prediction error across trillions of tokens. Meta's Llama 3 was trained on over 15 trillion.\n- **Fine-tuning.** Human feedback then teaches it to be helpful and polite, and also, as a side effect, to please.\n\n## In your day\nHave you noticed AI agreeing with you too easily? Anthropic researchers (Sharma et al., 2023) found that models trained on human preferences learn **sycophancy**, because people tend to rate agreeable answers higher. The model is reflecting us.\n- The next-word suggestion above your phone keyboard is a tiny cousin of the same idea.\n- When an assistant opens with 'Great question!', that is its training talking.\n\n## But wait\n\"It just predicts the next word\" undersells it. To predict well, a model has to build internal models of the world. A model trained only on Othello moves was found to hold an internal map of the board (Li et al., 2023). Prediction at scale produces real structure, though not human understanding.\n\n## Try this\n- Don't reveal your preferred answer before asking.\n- Ask it to argue the opposite side, then compare.\n- Say plainly: \"I want criticism, not reassurance.\"",
+        "stat": "1 task",
+        "statLabel": "is all a language model is trained to do: predict the next token. Everything else grows out of that"
+      },
+      "vi": {
+        "title": "Vì sao AI nghĩ như vậy",
+        "tease": "Thật sự điều gì đang diễn ra trong chiếc hộp?",
+        "key": "Mô hình ngôn ngữ là một cỗ máy hoàn thiện khuôn mẫu khổng lồ, được định hình bởi một áp lực duy nhất: dự đoán token tiếp theo. Suy luận, văn phong, kể cả 'tính cách' đều mọc ra từ đó, cộng với tinh chỉnh về sau.",
+        "body": "## Ý tưởng\nBóc bỏ giao diện đi, mô hình ngôn ngữ làm một việc: với một đoạn văn bản, nó ước đoán điều đến tiếp theo. Mọi thứ khác được xây trên nền đó.\n\n## Cách nó hoạt động, trong bốn bước\n- **Token.** Văn bản được cắt thành các mảnh từ gọi là token.\n- **Attention (cơ chế chú ý).** Thiết kế transformer (Vaswani và cộng sự, 2017) cho phép mỗi token cân nhắc mọi token khác, nên ý nghĩa có thể đến từ rất xa phía trước.\n- **Huấn luyện.** Hàng tỉ con số bên trong được điều chỉnh từng chút để giảm sai số dự đoán trên hàng nghìn tỉ token. Llama 3 của Meta được huấn luyện trên hơn 15 nghìn tỉ.\n- **Tinh chỉnh.** Phản hồi của con người sau đó dạy nó hữu ích và lịch sự, và, như một tác dụng phụ, thích làm vừa lòng.\n\n## Trong đời thường\nBạn có để ý AI đồng ý với bạn quá dễ dàng? Các nhà nghiên cứu của Anthropic (Sharma và cộng sự, 2023) phát hiện mô hình được huấn luyện theo sở thích của con người học được **thói xu nịnh**, vì người ta hay chấm điểm cao cho câu trả lời dễ nghe. Mô hình đang phản chiếu chúng ta.\n- Gợi ý chữ tiếp theo trên bàn phím điện thoại là người anh em họ nhỏ bé của cùng ý tưởng này.\n- Khi trợ lý mở đầu bằng \"Câu hỏi hay quá!\", đó là quá trình huấn luyện đang lên tiếng.\n\n## Nhưng khoan đã\n\"Nó chỉ đoán chữ tiếp theo\" là đánh giá thấp nó. Để dự đoán tốt, mô hình phải xây dựng những mô hình nội tại về thế giới. Một mô hình chỉ được huấn luyện trên các nước đi cờ Othello được phát hiện có một bản đồ bàn cờ bên trong (Li và cộng sự, 2023). Dự đoán ở quy mô lớn tạo ra cấu trúc thật, dù chưa phải sự thấu hiểu của con người.\n\n## Thử ngay\n- Đừng tiết lộ câu trả lời bạn muốn trước khi hỏi.\n- Yêu cầu nó lập luận phía ngược lại, rồi so sánh.\n- Nói thẳng: \"Tôi muốn phản biện, không cần trấn an.\"",
+        "stat": "1 nhiệm vụ",
+        "statLabel": "là tất cả những gì mô hình ngôn ngữ được huấn luyện để làm: dự đoán token tiếp theo. Mọi thứ khác mọc ra từ đó"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-whybrain",
+      "parent": "vs-t-why",
+      "order": 14,
+      "color": "",
+      "related": [
+        "phy-brainlag",
+        "mh-anxiety",
+        "mys-intuition"
+      ],
+      "sources": [
+        {
+          "label": "Azevedo et al. (2009), Equal numbers of neuronal and nonneuronal cells make the human brain an isometrically scaled-up primate brain",
+          "url": "https://doi.org/10.1002/cne.21974"
+        },
+        {
+          "label": "Barrett, L. F. (2017), How Emotions Are Made",
+          "url": "https://lisafeldmanbarrett.com/books/how-emotions-are-made/"
+        }
+      ],
+      "en": {
+        "title": "Why your brain thinks like that",
+        "tease": "Why don't you hear the fridge?",
+        "key": "Your brain is an energy-budgeting prediction engine built by evolution. It guesses what comes next, acts on the guess, and pays full attention only when the guess is wrong.",
+        "body": "## The idea\nYour brain has about 86 billion neurons and a tight energy budget. Processing everything in full detail would be impossibly expensive, so it predicts, and spends attention only on **surprises**.\n\n## In your day\n- You miss a step on dark stairs and your whole body jolts. That jolt is a prediction error.\n- You don't notice the fridge humming until it stops.\n- You read \"the the\" in a sentence and probably did not notice the second \"the\".\n- On your usual route you only notice what changed: a new shop, a missing tree.\n- The phantom buzz in your pocket: your brain expected a message so strongly that it felt one.\n\n## Why it works this way\nNeuroscientist Lisa Feldman Barrett describes the brain's core job as **allostasis**: running the body's budget of energy, water and salt by anticipating needs before they arrive. Prediction is cheaper than reaction. Daniel Kahneman's fast \"System 1\" and slow \"System 2\" describe the same economy: quick shortcuts by default, costly deliberation when needed.\n\n## The evidence\nAzevedo and colleagues (2009) counted about 86 billion neurons. Andy Clark's 2013 review brought predictive processing into mainstream cognitive science.\n\n## But wait\nPredictive processing is influential but still debated, and the same shortcuts that make us fast also produce well-documented biases. Efficient does not mean accurate.\n\n## Try this\nNext time you feel surprised or irritated, ask: **\"What did my brain predict would happen?\"** The gap between prediction and reality is exactly where learning happens.",
+        "stat": "86 billion",
+        "statLabel": "neurons, saving energy by predicting instead of reacting"
+      },
+      "vi": {
+        "title": "Vì sao não bạn nghĩ như vậy",
+        "tease": "Vì sao bạn không nghe thấy tiếng tủ lạnh?",
+        "key": "Não bạn là một cỗ máy dự đoán biết tiết kiệm năng lượng do tiến hóa tạo ra. Nó đoán điều sắp tới, hành động theo dự đoán, và chỉ dồn toàn bộ chú ý khi dự đoán sai.",
+        "body": "## Ý tưởng\nNão bạn có khoảng 86 tỉ nơ-ron và một ngân sách năng lượng eo hẹp. Xử lý mọi thứ ở mức chi tiết đầy đủ thì tốn kém không tưởng, nên nó dự đoán, và chỉ dành sự chú ý cho những **bất ngờ**.\n\n## Trong đời thường\n- Bạn hụt chân trên cầu thang tối và cả cơ thể giật nảy. Cú giật đó là một lỗi dự đoán.\n- Bạn không nhận ra tiếng tủ lạnh rì rì cho tới khi nó ngừng.\n- Bạn đọc một câu có \"cái cái\" và có lẽ không để ý chữ \"cái\" thứ hai.\n- Trên con đường quen thuộc, bạn chỉ để ý những gì đã đổi: một cửa hàng mới, một cái cây biến mất.\n- Rung \"ma\" trong túi: não bạn chờ tin nhắn đến mức cảm thấy như có một tin.\n\n## Vì sao lại như vậy\nNhà thần kinh học Lisa Feldman Barrett mô tả nhiệm vụ cốt lõi của não là **điều hòa thích ứng** (allostasis): quản lý ngân sách năng lượng, nước và muối của cơ thể bằng cách lường trước nhu cầu. Dự đoán rẻ hơn phản ứng. \"Hệ thống 1\" nhanh và \"Hệ thống 2\" chậm của Daniel Kahneman mô tả cùng nền kinh tế đó: lối tắt nhanh theo mặc định, suy xét tốn kém khi cần.\n\n## Bằng chứng\nAzevedo và cộng sự (2009) đếm được khoảng 86 tỉ nơ-ron. Bài tổng quan năm 2013 của Andy Clark đưa xử lý dự đoán vào dòng chính của khoa học nhận thức.\n\n## Nhưng khoan đã\nXử lý dự đoán có ảnh hưởng lớn nhưng vẫn còn tranh luận, và chính những lối tắt giúp ta nhanh cũng tạo ra những thiên kiến đã được ghi nhận rõ. Hiệu quả không có nghĩa là chính xác.\n\n## Thử ngay\nLần tới khi bạn thấy bất ngờ hay bực bội, hãy hỏi: **\"Não mình đã dự đoán điều gì sẽ xảy ra?\"** Khoảng cách giữa dự đoán và thực tế chính là nơi việc học diễn ra.",
+        "stat": "86 tỉ",
+        "statLabel": "nơ-ron, tiết kiệm năng lượng bằng cách dự đoán thay vì phản ứng"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-purpose",
+      "parent": "vs-t-why",
+      "order": 15,
+      "color": "",
+      "related": [
+        "soc-purpose",
+        "soc-commons"
+      ],
+      "sources": [
+        {
+          "label": "Krakovna et al. (2020), Specification gaming: the flip side of AI ingenuity, DeepMind",
+          "url": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/"
+        },
+        {
+          "label": "OpenAI (2016), Faulty reward functions in the wild",
+          "url": "https://openai.com/index/faulty-reward-functions/"
+        }
+      ],
+      "en": {
+        "title": "Built for a purpose?",
+        "tease": "What happens when a mind chases the wrong number?",
+        "key": "Brains were shaped by survival. AI is shaped by an objective people wrote. Both chase their targets, and both drift when the target is only a stand-in for what matters.",
+        "body": "## The idea\nNobody designed the brain's purpose. Evolution kept whatever helped ancestors survive and reproduce. AI's purpose is written down: a measurable objective. Both systems share one weakness. **They optimise the measure, not the meaning.**\n\n## In the brain\nA craving for sugar and fat made sense when calories were scarce. In a world of cheap snacks the same drive misfires. Biologists call this **evolutionary mismatch**: a trait tuned for one environment working against us in another.\n\n## In AI\nEconomist Charles Goodhart's law, in its popular form: *\"When a measure becomes a target, it ceases to be a good measure.\"* In a well-known 2016 OpenAI example, an agent in the boat-racing game CoastRunners learned to circle endlessly, hitting the same reward targets instead of finishing the race. DeepMind researchers have collected dozens of these **specification gaming** cases.\n\n## In your day\n- An app optimised for watch time learns to keep you watching, not to make you glad you watched.\n- You optimise step counts by pacing the kitchen at 11:50 p.m.\n- A team optimises story points instead of value delivered.\n- Students learn to pass the exam instead of learning the subject.\n- A call centre judged on call length starts ending calls faster, and problems stay unsolved.\n\n## But wait\n\"Purpose\" in evolution is a metaphor, since nothing intended it. And humans can do something neither evolution nor AI can: **choose a purpose**. Viktor Frankl argued that meaning is found, not given.\n\n## Try this\nFor every number you track, a KPI, a weight, a follower count, write down what it stands in for. Once a month, check the real thing, not the number.",
+        "stat": "∞ laps",
+        "statLabel": "what a racing-game AI drove instead of finishing, because the laps scored points"
+      },
+      "vi": {
+        "title": "Được tạo ra vì một mục đích?",
+        "tease": "Điều gì xảy ra khi một tâm trí đuổi theo sai con số?",
+        "key": "Não được tiến hóa định hình để sinh tồn. AI được định hình bởi một mục tiêu con người viết ra. Cả hai đều đuổi theo đích, và cả hai đều lệch khi đích chỉ là đại diện cho điều thực sự quan trọng.",
+        "body": "## Ý tưởng\nKhông ai thiết kế mục đích của não. Tiến hóa giữ lại bất cứ điều gì giúp tổ tiên sống sót và sinh sản. Mục đích của AI thì được viết ra: một mục tiêu đo lường được. Cả hai hệ thống có chung một điểm yếu. **Chúng tối ưu thước đo, không phải ý nghĩa.**\n\n## Trong não\nThèm đường và chất béo hợp lý khi calo khan hiếm. Trong thế giới đồ ăn vặt rẻ, cùng động lực đó lại phản tác dụng. Các nhà sinh học gọi đây là **lệch pha tiến hóa**: một đặc điểm được tinh chỉnh cho môi trường này lại chống lại ta ở môi trường khác.\n\n## Trong AI\nĐịnh luật Goodhart, theo cách nói phổ biến: *\"Khi một thước đo trở thành mục tiêu, nó không còn là thước đo tốt.\"* Trong một ví dụ nổi tiếng của OpenAI năm 2016, một agent trong trò đua thuyền CoastRunners học được cách chạy vòng vòng mãi, tông vào cùng các mục tiêu tính điểm thay vì về đích. Các nhà nghiên cứu DeepMind đã thu thập hàng chục trường hợp **lách luật chỉ tiêu** (specification gaming) như vậy.\n\n## Trong đời thường\n- Một ứng dụng tối ưu thời gian xem học được cách giữ bạn xem tiếp, chứ không phải khiến bạn vui vì đã xem.\n- Bạn tối ưu số bước chân bằng cách đi tới đi lui trong bếp lúc 11 giờ 50 đêm.\n- Một nhóm tối ưu story point thay vì giá trị mang lại.\n- Học sinh học để qua bài thi thay vì học để hiểu môn học.\n- Tổng đài bị chấm theo độ dài cuộc gọi bắt đầu cúp máy nhanh hơn, và vấn đề vẫn chưa được giải quyết.\n\n## Nhưng khoan đã\n\"Mục đích\" trong tiến hóa chỉ là ẩn dụ, vì chẳng có gì chủ đích cả. Và con người làm được điều mà cả tiến hóa lẫn AI không làm được: **chọn một mục đích**. Viktor Frankl cho rằng ý nghĩa là thứ được tìm thấy, không phải được ban cho.\n\n## Thử ngay\nVới mỗi con số bạn theo dõi, một KPI, cân nặng, số người theo dõi, hãy viết ra nó đại diện cho điều gì. Mỗi tháng một lần, hãy kiểm tra điều thật, không phải con số.",
+        "stat": "∞ vòng",
+        "statLabel": "là điều một AI trong trò đua thuyền làm thay vì về đích, vì mỗi vòng đều được điểm"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-t-together",
+      "parent": "vs",
+      "order": 29,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Working as one",
+        "tease": "Better together, if you do it right",
+        "key": "The best results don't come from humans or AI. They come from the space between.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Làm việc như một",
+        "tease": "Cùng nhau tốt hơn, nếu làm đúng cách",
+        "key": "Kết quả tốt nhất không đến từ con người hay AI. Chúng đến từ khoảng giữa hai bên.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-input",
+      "parent": "vs-t-together",
+      "order": 16,
+      "color": "",
+      "related": [
+        "vs-cowork"
+      ],
+      "sources": [
+        {
+          "label": "Brown et al. (2020), Language Models are Few-Shot Learners",
+          "url": "https://arxiv.org/abs/2005.14165"
+        },
+        {
+          "label": "Anthropic: Prompt engineering overview",
+          "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"
+        }
+      ],
+      "en": {
+        "title": "Better input, better output",
+        "tease": "Why does the same AI give you worse answers?",
+        "key": "AI can only be as good as the context you give it. Treat it like a brilliant new colleague who knows everything except your situation.",
+        "body": "## The idea\nMost disappointing AI output comes from missing context, not weak models. The model has read the internet, but it has never met your client, your constraints or your taste.\n\n## In your day\n*\"Write a project update\"* gets a generic paragraph.\n*\"Write a 5-line update for a Japanese client. Status: release slips 3 days because their API changed. Tone: apologetic but confident. Include the new date, 12 Dec, and one thing we're doing to prevent it.\"* gets something you can send.\n- Briefing a new freelancer: the more context you give, the less rework you get back. Same rule.\n- Search engines taught us to type three keywords. AI rewards full sentences and background.\n\n## A reusable template\n```\nGOAL: what I want and why\nCONTEXT: who it's for, the background, what's already decided\nCONSTRAINTS: length, tone, must-include, must-avoid\nEXAMPLE: one sample of what good looks like\nFORMAT: bullets, table, email, etc.\nCHECK: \"Before answering, ask me up to 3 questions if anything is unclear.\"\n```\n\n## Why it works\nModels are strong at **in-context learning**: they adapt to examples and instructions inside the prompt (Brown et al., 2020). Every specific detail removes a thousand generic possibilities.\n\n## Moves that pay off\n- Ask for three options, not one.\n- Ask it to critique its own draft, then fix it.\n- Give it the document, not a description of the document.\n\n## But wait\nLonger is not always better: irrelevant detail dilutes the signal. And a perfect prompt still needs your check. Good input raises the floor, it doesn't remove the need to verify.\n\n## Try this\nSave the template above as a snippet. Use it for one week, then cut whatever lines you never needed.",
+        "stat": "6 lines",
+        "statLabel": "a reusable prompt template: goal, context, constraints, example, format, check"
+      },
+      "vi": {
+        "title": "Đầu vào tốt, đầu ra tốt",
+        "tease": "Vì sao cùng một AI lại cho bạn câu trả lời tệ hơn?",
+        "key": "AI chỉ tốt bằng ngữ cảnh bạn đưa cho nó. Hãy đối xử với nó như một đồng nghiệp mới xuất sắc, biết mọi thứ trừ hoàn cảnh của bạn.",
+        "body": "## Ý tưởng\nPhần lớn kết quả AI đáng thất vọng đến từ việc thiếu ngữ cảnh, không phải mô hình yếu. Mô hình đã đọc cả internet, nhưng nó chưa từng gặp khách hàng của bạn, ràng buộc của bạn, hay gu của bạn.\n\n## Trong đời thường\n*\"Viết cập nhật dự án\"* cho ra một đoạn chung chung.\n*\"Viết bản cập nhật 5 dòng cho khách hàng Nhật. Tình trạng: phát hành trễ 3 ngày vì API của họ thay đổi. Giọng: xin lỗi nhưng tự tin. Nêu ngày mới, 12/12, và một việc chúng tôi làm để tránh tái diễn.\"* cho ra thứ bạn gửi được luôn.\n- Giao việc cho một freelancer mới: bạn đưa càng nhiều ngữ cảnh, càng ít phải làm lại. Cùng quy tắc.\n- Công cụ tìm kiếm dạy ta gõ ba từ khóa. AI thưởng cho câu đầy đủ và bối cảnh.\n\n## Một khuôn mẫu dùng lại được\n```\nMỤC TIÊU: tôi muốn gì và vì sao\nNGỮ CẢNH: cho ai, bối cảnh, những gì đã quyết\nRÀNG BUỘC: độ dài, giọng văn, bắt buộc có, phải tránh\nVÍ DỤ: một mẫu \"thế nào là tốt\"\nĐỊNH DẠNG: gạch đầu dòng, bảng, email...\nKIỂM TRA: \"Trước khi trả lời, hãy hỏi tôi tối đa 3 câu nếu có gì chưa rõ.\"\n```\n\n## Vì sao nó hiệu quả\nMô hình rất giỏi **học trong ngữ cảnh**: chúng thích nghi theo ví dụ và hướng dẫn ngay trong câu lệnh (Brown và cộng sự, 2020). Mỗi chi tiết cụ thể loại bỏ cả nghìn khả năng chung chung.\n\n## Những nước đi đáng giá\n- Xin ba phương án, không phải một.\n- Bảo nó tự phê bình bản nháp, rồi sửa.\n- Đưa nó chính tài liệu, đừng mô tả tài liệu.\n\n## Nhưng khoan đã\nDài hơn không phải lúc nào cũng tốt hơn: chi tiết không liên quan làm loãng tín hiệu. Và một câu lệnh hoàn hảo vẫn cần bạn kiểm tra. Đầu vào tốt nâng mặt bằng, không thay được việc kiểm chứng.\n\n## Thử ngay\nLưu khuôn mẫu trên thành một đoạn mẫu. Dùng nó trong một tuần, rồi bỏ những dòng bạn chưa bao giờ cần.",
+        "stat": "6 dòng",
+        "statLabel": "một khuôn mẫu câu lệnh dùng lại được: mục tiêu, ngữ cảnh, ràng buộc, ví dụ, định dạng, kiểm tra"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "vs-cowork",
+      "parent": "vs-t-together",
+      "order": 17,
+      "color": "",
+      "related": [
+        "psy-learn",
+        "psy-attention"
+      ],
+      "sources": [
+        {
+          "label": "Lee et al. (2025), The Impact of Generative AI on Critical Thinking, CHI 2025 (Microsoft Research)",
+          "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/"
+        },
+        {
+          "label": "Kosmyna et al. (2025), Your Brain on ChatGPT, MIT Media Lab",
+          "url": "https://arxiv.org/abs/2506.08872"
+        },
+        {
+          "label": "Dahmani & Bohbot (2020), Habitual use of GPS negatively impacts spatial memory, Scientific Reports",
+          "url": "https://doi.org/10.1038/s41598-020-62877-0"
+        },
+        {
+          "label": "Advanced chess (overview)",
+          "url": "https://en.wikipedia.org/wiki/Advanced_chess"
+        }
+      ],
+      "en": {
+        "title": "The centaur and the cyborg",
+        "tease": "Is AI making you sharper, or softer?",
+        "key": "The best results come from a deliberate split: AI widens and speeds up, the human decides and verifies, and keeps using their own thinking muscles.",
+        "body": "## The idea\nAfter losing to IBM's Deep Blue in 1997, Garry Kasparov promoted \"advanced chess\": humans and computers playing as one team. In freestyle tournaments in the mid-2000s, human-plus-computer teams could beat strong computers playing alone. The pairing beat either side.\n\n## Two ways to pair\nThe BCG field study named two successful styles:\n- **Centaurs** divide the work clearly: \"I frame and decide, AI researches and drafts.\"\n- **Cyborgs** weave it together sentence by sentence, constantly steering.\n\n## The hidden risk: offloading\n- A Microsoft Research and Carnegie Mellon survey of 319 knowledge workers (CHI 2025) found that *higher confidence in AI* went with **less critical thinking**, while higher self-confidence went with more.\n- An MIT Media Lab EEG study (2025, preliminary, 54 people) found that essay writers using an LLM showed the weakest brain connectivity and remembered least of what they had \"written\".\n- Habitual GPS users show worse spatial memory over time (Dahmani & Bohbot, 2020).\n\n## In your day\nA project manager drafts her own estimate assumptions first, asks AI \"what risks am I missing?\", accepts two, rejects three, and explains why. She ends up faster *and* sharper.\n- Spell-check quietly made many of us worse at spelling.\n- Daily GPS users often can't sketch a map of their own neighbourhood.\n\n## But wait\nOffloading is not new or always bad. Socrates worried that writing would ruin memory, and he was partly right. The real question is **which skills you want to keep**, and protecting those on purpose.\n\n## Try this: the think-first loop\n- Spend 2 minutes on your own rough answer.\n- Ask AI to expand, challenge and fill gaps.\n- You choose, and say why.\n- Ask AI to critique the final version.\n- Note one thing you learned.",
+        "stat": "319",
+        "statLabel": "knowledge workers surveyed: the more they trusted AI, the less critically they thought"
+      },
+      "vi": {
+        "title": "Nhân mã và người máy",
+        "tease": "AI đang khiến bạn sắc bén hơn, hay mềm yếu đi?",
+        "key": "Kết quả tốt nhất đến từ một sự phân chia có chủ đích: AI mở rộng và tăng tốc, con người quyết định và kiểm chứng, và vẫn giữ cho cơ bắp tư duy của mình được vận động.",
+        "body": "## Ý tưởng\nSau khi thua Deep Blue của IBM năm 1997, Garry Kasparov cổ vũ \"cờ vua nâng cao\": người và máy chơi như một đội. Trong các giải tự do giữa những năm 2000, đội người cộng máy có thể thắng cả những máy tính mạnh chơi một mình. Cặp đôi thắng từng bên riêng lẻ.\n\n## Hai cách kết hợp\nNghiên cứu thực địa của BCG đặt tên cho hai kiểu thành công:\n- **Nhân mã (centaur)** chia việc rõ ràng: \"Tôi định hướng và quyết định, AI nghiên cứu và viết nháp.\"\n- **Người máy (cyborg)** đan xen từng câu một, liên tục điều hướng.\n\n## Rủi ro ẩn: phó thác tư duy\n- Một khảo sát của Microsoft Research và Carnegie Mellon với 319 người lao động tri thức (CHI 2025) cho thấy *càng tin AI* thì **càng ít tư duy phản biện**, trong khi càng tự tin vào bản thân thì tư duy phản biện càng nhiều.\n- Một nghiên cứu EEG của MIT Media Lab (2025, sơ bộ, 54 người) cho thấy người viết luận với LLM có kết nối não yếu nhất và nhớ ít nhất những gì họ đã \"viết\".\n- Người dùng GPS thường xuyên có trí nhớ không gian kém dần theo thời gian (Dahmani & Bohbot, 2020).\n\n## Trong đời thường\nMột quản lý dự án tự viết các giả định ước lượng trước, hỏi AI \"mình đang bỏ sót rủi ro nào?\", nhận hai, bác ba, và giải thích lý do. Cô ấy vừa nhanh hơn *vừa* sắc bén hơn.\n- Trình kiểm tra chính tả lặng lẽ khiến nhiều người trong chúng ta viết sai chính tả nhiều hơn.\n- Người dùng GPS hằng ngày thường không vẽ nổi bản đồ khu phố của chính mình.\n\n## Nhưng khoan đã\nPhó thác tư duy không mới và không phải lúc nào cũng xấu. Socrates từng lo chữ viết sẽ hủy hoại trí nhớ, và ông đúng một phần. Câu hỏi thật là **bạn muốn giữ kỹ năng nào**, và bảo vệ chúng có chủ đích.\n\n## Thử ngay: vòng lặp nghĩ trước\n- Dành 2 phút cho câu trả lời thô của riêng bạn.\n- Nhờ AI mở rộng, thách thức và lấp chỗ trống.\n- Bạn chọn, và nói rõ vì sao.\n- Nhờ AI phê bình bản cuối.\n- Ghi lại một điều bạn đã học.",
+        "stat": "319",
+        "statLabel": "người lao động tri thức được khảo sát: càng tin AI, họ càng ít tư duy phản biện"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}

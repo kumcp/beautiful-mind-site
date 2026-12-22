@@ -1,0 +1,455 @@
+{
+  "posts": [
+    {
+      "id": "soc",
+      "parent": "root",
+      "order": 86,
+      "color": "soc",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The Hive",
+        "tease": "Social behaviour and sociology",
+        "key": "Put people together and new rules appear that nobody wrote.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Tổ ong",
+        "tease": "Hành vi xã hội và xã hội học",
+        "key": "Đặt con người cạnh nhau và những luật lệ mới xuất hiện mà chẳng ai viết ra.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-t-benefit",
+      "parent": "soc",
+      "order": 87,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Groups and benefit",
+        "tease": "Who pays, who takes, who slacks",
+        "key": "Everyone wants the shared kitchen clean. Nobody wants to clean it. Why, and how groups solve it.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Nhóm và lợi ích",
+        "tease": "Ai trả, ai lấy, ai lười",
+        "key": "Ai cũng muốn bếp chung sạch sẽ. Chẳng ai muốn dọn. Vì sao, và các nhóm giải quyết thế nào.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-freeride",
+      "parent": "soc-t-benefit",
+      "order": 90,
+      "color": "",
+      "related": [
+        "psy-bystander",
+        "soc-commons",
+        "soc-loafing"
+      ],
+      "sources": [
+        {
+          "label": "Fehr & Gächter (2000), Cooperation and punishment in public goods experiments, American Economic Review",
+          "url": "https://doi.org/10.1257/aer.90.4.980"
+        },
+        {
+          "label": "Fehr & Gächter (2002), Altruistic punishment in humans, Nature",
+          "url": "https://doi.org/10.1038/415137a"
+        }
+      ],
+      "en": {
+        "title": "The free rider problem",
+        "tease": "Why do group projects go wrong?",
+        "key": "When everyone benefits from a shared good, each person is tempted to let others pay for it. Cooperation collapses, unless people can see and sanction it.",
+        "body": "## The idea\nIn the **public goods game**, each player gets some money and can secretly put any amount into a shared pot. The pot is multiplied and split equally, so the group earns most if everyone contributes fully. But each individual earns most by contributing nothing and taking a share anyway. That's the **free rider** temptation.\n\n## In your day\n- The office kitchen: everyone enjoys clean mugs, few wash them.\n- The group assignment where one person does most of the work and everyone gets the same grade.\n- Open-source software used by millions of companies and maintained by a handful of unpaid volunteers.\n\n## The evidence\nIn repeated games, people usually start by contributing a good share, around half, then contributions fall round after round as cooperators see others free-ride, often drifting towards zero. When Ernst Fehr and Simon Gächter let players pay a small cost to **punish** free riders, cooperation rose and stayed high. Many people will pay to punish unfairness, even when they gain nothing from it.\n\n## Why it works this way\nMost people are **conditional cooperators**: they give if others give. A few free riders make cooperators feel like fools, so they pull back too. Visibility and fair consequences keep the cooperators in.\n\n## But wait\nPunishment can backfire if it's seen as unfair or leads to revenge. Lab games are simplified, and real communities also use reputation, friendship and shared identity.\n\n## Try this\nIn any shared effort, make contributions **visible** (a simple shared board of who did what) and agree upfront what happens if someone doesn't contribute.",
+        "stat": "→ 0",
+        "statLabel": "where contributions drift in public-goods games when nobody can be held to account"
+      },
+      "vi": {
+        "title": "Vấn đề kẻ ăn theo",
+        "tease": "Vì sao làm việc nhóm hay hỏng?",
+        "key": "Khi ai cũng hưởng lợi từ một tài sản chung, mỗi người đều bị cám dỗ để người khác trả tiền. Sự hợp tác sụp đổ, trừ khi mọi người có thể nhìn thấy và chế tài.",
+        "body": "## Ý tưởng\nTrong **trò chơi hàng hóa công**, mỗi người chơi được một ít tiền và có thể bí mật bỏ bao nhiêu tùy ý vào quỹ chung. Quỹ được nhân lên và chia đều, nên cả nhóm lời nhất khi ai cũng góp hết. Nhưng mỗi cá nhân lời nhất khi chẳng góp gì mà vẫn được chia phần. Đó là cám dỗ **ăn theo**.\n\n## Trong đời thường\n- Bếp ở văn phòng: ai cũng thích cốc sạch, ít người rửa.\n- Bài tập nhóm mà một người làm gần hết và cả nhóm cùng điểm.\n- Phần mềm mã nguồn mở được hàng triệu công ty dùng và chỉ một nhúm tình nguyện viên không lương duy trì.\n\n## Bằng chứng\nTrong các trò chơi lặp lại, người ta thường bắt đầu bằng việc góp khá nhiều, khoảng một nửa, rồi mức đóng góp giảm dần qua từng vòng khi người hợp tác thấy người khác ăn theo, thường trôi dần về không. Khi Ernst Fehr và Simon Gächter cho người chơi bỏ một chút chi phí để **phạt** kẻ ăn theo, hợp tác tăng và giữ ở mức cao. Nhiều người sẵn sàng trả giá để phạt sự bất công, kể cả khi họ chẳng được gì.\n\n## Vì sao lại như vậy\nPhần lớn mọi người là **người hợp tác có điều kiện**: họ góp nếu người khác góp. Vài kẻ ăn theo khiến người hợp tác thấy mình bị lợi dụng, nên họ cũng rút lại. Sự minh bạch và hệ quả công bằng giữ chân những người hợp tác.\n\n## Nhưng khoan đã\nPhạt có thể phản tác dụng nếu bị coi là bất công hoặc dẫn tới trả đũa. Trò chơi trong phòng thí nghiệm là đơn giản hóa, và cộng đồng thật còn dùng danh tiếng, tình bạn và bản sắc chung.\n\n## Thử ngay\nTrong mọi nỗ lực chung, hãy làm cho đóng góp **nhìn thấy được** (một bảng chung đơn giản ghi ai làm gì) và thống nhất trước điều gì xảy ra nếu ai đó không đóng góp.",
+        "stat": "→ 0",
+        "statLabel": "là nơi mức đóng góp trôi về trong trò chơi hàng hóa công khi không ai phải chịu trách nhiệm"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-commons",
+      "parent": "soc-t-benefit",
+      "order": 91,
+      "color": "",
+      "related": [
+        "vs-purpose",
+        "soc-freeride"
+      ],
+      "sources": [
+        {
+          "label": "Hardin (1968), The tragedy of the commons, Science",
+          "url": "https://doi.org/10.1126/science.162.3859.1243"
+        },
+        {
+          "label": "Ostrom, E. (1990), Governing the Commons",
+          "url": "https://en.wikipedia.org/wiki/Governing_the_Commons"
+        },
+        {
+          "label": "Nobel Prize in Economic Sciences 2009",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/"
+        }
+      ],
+      "en": {
+        "title": "The tragedy that isn't inevitable",
+        "tease": "Must shared resources always be ruined?",
+        "key": "For decades, people believed shared resources would always be overused. Elinor Ostrom won a Nobel Prize for showing how communities often manage them well.",
+        "body": "## The idea\nIn 1968, ecologist Garrett Hardin wrote \"The Tragedy of the Commons\": if a pasture is open to all, each herder adds more cows, and the pasture is destroyed. The only solutions, he argued, were government control or private ownership.\n\n## The twist\nPolitical economist **Elinor Ostrom** went and looked. She studied fisheries, forests and irrigation systems around the world, from Swiss alpine pastures to Japanese villages and Spanish water courts that had worked for centuries. Many communities managed shared resources sustainably **without** either the state or private ownership. In 2009 she became the first woman to win the Nobel Prize in Economics.\n\n## Her design principles (simplified)\n- Clear boundaries: who can use the resource.\n- Rules that fit local conditions.\n- People affected help make the rules.\n- Monitoring by people accountable to the community.\n- Graduated sanctions: small penalties first.\n- Cheap, local ways to resolve conflict.\n- Outside authorities respect the community's right to organise.\n- For big systems, nested layers of organisation.\n\n## In your day\n- A shared office fridge with a \"Friday clear-out\" rule and a rotating owner works better than a sign saying \"please be considerate\".\n- Wikipedia: open to all, sustained by rules, monitoring and community.\n\n## But wait\nOstrom's principles work best in groups where people know each other and interact often. Global commons, like the climate, are much harder.\n\n## Try this\nPick a shared space at work or home that keeps going wrong. Check it against the principles: which one is missing?",
+        "stat": "8 principles",
+        "statLabel": "Ostrom found in communities that manage shared resources well for centuries"
+      },
+      "vi": {
+        "title": "Bi kịch không tất yếu",
+        "tease": "Tài nguyên chung có nhất định bị hủy hoại?",
+        "key": "Suốt nhiều thập kỷ, người ta tin tài nguyên chung sẽ luôn bị khai thác quá mức. Elinor Ostrom đoạt giải Nobel nhờ chỉ ra các cộng đồng thường quản lý chúng rất tốt.",
+        "body": "## Ý tưởng\nNăm 1968, nhà sinh thái học Garrett Hardin viết \"Bi kịch của mảnh đất công\": nếu một đồng cỏ mở cho tất cả, mỗi người chăn nuôi sẽ thêm bò, và đồng cỏ bị hủy hoại. Ông cho rằng giải pháp duy nhất là nhà nước kiểm soát hoặc tư nhân hóa.\n\n## Cú lật\nNhà kinh tế chính trị **Elinor Ostrom** đã đi xem tận nơi. Bà nghiên cứu nghề cá, rừng và hệ thống thủy lợi khắp thế giới, từ đồng cỏ núi ở Thụy Sĩ tới làng quê Nhật Bản và các tòa án nước ở Tây Ban Nha đã vận hành hàng thế kỷ. Nhiều cộng đồng quản lý tài nguyên chung bền vững **mà không cần** nhà nước hay tư nhân hóa. Năm 2009, bà trở thành người phụ nữ đầu tiên đoạt giải Nobel Kinh tế.\n\n## Các nguyên tắc thiết kế của bà (rút gọn)\n- Ranh giới rõ ràng: ai được dùng tài nguyên.\n- Luật lệ phù hợp điều kiện địa phương.\n- Người bị ảnh hưởng tham gia đặt luật.\n- Giám sát bởi những người chịu trách nhiệm trước cộng đồng.\n- Chế tài theo mức độ: phạt nhẹ trước.\n- Cách giải quyết xung đột rẻ, tại chỗ.\n- Chính quyền bên ngoài tôn trọng quyền tự tổ chức của cộng đồng.\n- Với hệ thống lớn, nhiều tầng tổ chức lồng nhau.\n\n## Trong đời thường\n- Tủ lạnh chung ở văn phòng có luật \"dọn sạch chiều thứ Sáu\" và một người phụ trách luân phiên hoạt động tốt hơn tấm biển \"vui lòng giữ ý\".\n- Wikipedia: mở cho tất cả, được duy trì nhờ luật lệ, giám sát và cộng đồng.\n\n## Nhưng khoan đã\nCác nguyên tắc của Ostrom hiệu quả nhất ở những nhóm mà người ta quen biết và tiếp xúc thường xuyên. Tài nguyên chung toàn cầu, như khí hậu, khó hơn nhiều.\n\n## Thử ngay\nChọn một không gian chung ở chỗ làm hay ở nhà cứ bị lộn xộn. Đối chiếu với các nguyên tắc: thiếu nguyên tắc nào?",
+        "stat": "8 nguyên tắc",
+        "statLabel": "Ostrom tìm thấy ở những cộng đồng quản lý tốt tài nguyên chung qua nhiều thế kỷ"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-loafing",
+      "parent": "soc-t-benefit",
+      "order": 92,
+      "color": "",
+      "related": [
+        "psy-bystander",
+        "soc-freeride"
+      ],
+      "sources": [
+        {
+          "label": "Latané, Williams & Harkins (1979), Many hands make light the work",
+          "url": "https://doi.org/10.1037/0022-3514.37.6.822"
+        },
+        {
+          "label": "Karau & Williams (1993), Social loafing: a meta-analytic review",
+          "url": "https://doi.org/10.1037/0022-3514.65.4.681"
+        }
+      ],
+      "en": {
+        "title": "More people, less effort",
+        "tease": "Why does adding people sometimes slow a team down?",
+        "key": "In groups, individual effort tends to drop as group size rises: social loafing. Small teams with visible contributions fight it.",
+        "body": "## The idea\nOver a century ago, French engineer Maximilien Ringelmann had people pull on a rope, alone and in groups. As groups grew, **each person pulled less hard**. Part of it was coordination, but later studies showed a large part was effort: people simply tried less when their contribution was hidden in the group. This is **social loafing**.\n\n## In your day\n- A meeting with twelve people where nobody prepares, because \"someone else will\".\n- Clapping at a concert: you clap less hard in a big crowd.\n\n## The evidence\nIn 1979, Bibb Latané and colleagues asked people to clap and shout as loudly as they could, alone or in groups, and later with blindfolds and headphones so they only *thought* they were in a group. The noise each person made dropped as the group grew, even when they believed others were shouting with them.\n\n## Why it works this way\nWhen individual effort can't be seen, the link between effort and credit or blame weakens. It overlaps with the bystander effect: responsibility spreads thin.\n\n## How groups fight it\n- **Make contributions identifiable**: named owners for each piece of work.\n- **Keep teams small**: Amazon's well-known \"two-pizza team\" rule, small enough that two pizzas feed everyone.\n- **Make the task meaningful**: loafing drops when people care about the goal or the group.\n\n## But wait\nIn some cultures and close-knit teams, loafing is weaker, and people sometimes work *harder* to make up for weaker teammates when the goal matters (social compensation).\n\n## Try this\nIn your next group task, end with: \"Who owns what, by when?\" Every item gets one name.",
+        "stat": "Rope test",
+        "statLabel": "in Ringelmann's experiments, each person pulled less hard as the group grew"
+      },
+      "vi": {
+        "title": "Càng đông, càng ít sức",
+        "tease": "Vì sao thêm người đôi khi làm nhóm chậm đi?",
+        "key": "Trong nhóm, nỗ lực cá nhân có xu hướng giảm khi nhóm lớn lên: lười biếng xã hội. Nhóm nhỏ với đóng góp nhìn thấy được sẽ chống lại điều này.",
+        "body": "## Ý tưởng\nHơn một thế kỷ trước, kỹ sư người Pháp Maximilien Ringelmann cho người ta kéo dây, một mình và theo nhóm. Khi nhóm lớn hơn, **mỗi người kéo yếu đi**. Một phần do phối hợp, nhưng các nghiên cứu sau cho thấy phần lớn là do nỗ lực: người ta đơn giản là cố ít hơn khi đóng góp của họ bị lẫn vào nhóm. Đây là **lười biếng xã hội**.\n\n## Trong đời thường\n- Cuộc họp mười hai người mà chẳng ai chuẩn bị, vì \"sẽ có người khác lo\".\n- Vỗ tay ở buổi hòa nhạc: bạn vỗ nhẹ hơn trong đám đông lớn.\n\n## Bằng chứng\nNăm 1979, Bibb Latané và cộng sự cho người tham gia vỗ tay và hét to hết mức, một mình hoặc theo nhóm, rồi sau đó bịt mắt và đeo tai nghe để họ chỉ *tưởng* mình đang ở trong nhóm. Tiếng ồn mỗi người tạo ra giảm khi nhóm lớn lên, kể cả khi họ tin người khác đang hét cùng.\n\n## Vì sao lại như vậy\nKhi nỗ lực cá nhân không thể nhìn thấy, mối liên hệ giữa công sức với công trạng hay trách nhiệm yếu đi. Nó chồng lấn với hiệu ứng người ngoài cuộc: trách nhiệm bị chia mỏng.\n\n## Các nhóm chống lại điều này thế nào\n- **Làm cho đóng góp nhận diện được**: mỗi phần việc có một người phụ trách.\n- **Giữ nhóm nhỏ**: quy tắc \"nhóm hai chiếc pizza\" nổi tiếng của Amazon, đủ nhỏ để hai chiếc pizza nuôi được cả nhóm.\n- **Làm cho nhiệm vụ có ý nghĩa**: lười biếng giảm khi người ta quan tâm tới mục tiêu hay tới nhóm.\n\n## Nhưng khoan đã\nỞ một số nền văn hóa và nhóm gắn bó, lười biếng yếu hơn, và đôi khi người ta còn làm *chăm hơn* để bù cho đồng đội yếu khi mục tiêu quan trọng (bù trừ xã hội).\n\n## Thử ngay\nTrong việc nhóm tiếp theo, hãy kết thúc bằng câu: \"Ai phụ trách gì, hạn khi nào?\" Mỗi đầu việc có một cái tên.",
+        "stat": "Kéo dây",
+        "statLabel": "trong thí nghiệm của Ringelmann, mỗi người kéo yếu đi khi nhóm đông hơn"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-t-purpose",
+      "parent": "soc",
+      "order": 88,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Group purpose",
+        "tease": "Why groups exist, and what holds them together",
+        "key": "A group is a story people agree to live inside. Change the story, and the group changes.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Mục đích của nhóm",
+        "tease": "Vì sao nhóm tồn tại, và điều gì giữ họ lại với nhau",
+        "key": "Một nhóm là một câu chuyện mà mọi người đồng ý sống bên trong. Đổi câu chuyện, và nhóm thay đổi.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-purpose",
+      "parent": "soc-t-purpose",
+      "order": 93,
+      "color": "",
+      "related": [
+        "vs-purpose",
+        "vs-human",
+        "mh-friend"
+      ],
+      "sources": [
+        {
+          "label": "Sherif et al. (1961), Intergroup Conflict and Cooperation: The Robbers Cave Experiment",
+          "url": "https://en.wikipedia.org/wiki/Robbers_Cave_experiment"
+        },
+        {
+          "label": "Dunbar (1992), Neocortex size as a constraint on group size in primates",
+          "url": "https://doi.org/10.1016/0047-2484(92)90081-J"
+        },
+        {
+          "label": "Lindenfors, Wartel & Lind (2021), 'Dunbar's number' deconstructed, Biology Letters",
+          "url": "https://doi.org/10.1098/rsbl.2021.0158"
+        }
+      ],
+      "en": {
+        "title": "A purpose bigger than the group",
+        "tease": "What turns rivals into a team?",
+        "key": "Groups in conflict cooperate when they share a goal neither can reach alone. And there's a natural limit to how many people a group can hold together.",
+        "body": "## The idea\nIn the 1954 **Robbers Cave** study, Muzafer Sherif split boys at a summer camp into two groups. Competitions quickly turned them hostile. What reduced the hostility was not contact alone but **superordinate goals**: problems that needed both groups, like a broken water supply and a stuck supply truck that took everyone to pull.\n\n## In your day\n- Two departments that argue constantly pull together during a crisis.\n- A neighbourhood that barely talks unites after a flood.\n\n## How big can a group be?\nAnthropologist Robin Dunbar linked brain size in primates to group size and estimated humans can keep about **150** stable personal relationships. Many organisations notice culture shifting around that size, and some split teams to stay under it.\n\n## But wait\n- Robbers Cave has been criticised: archives suggest the researchers nudged the conflict, and an earlier version of the study didn't go to plan.\n- A 2021 re-analysis using modern statistics found the data are consistent with group limits anywhere from single digits to over 500. \"150\" is a useful image, not a law.\n\n## Why purpose matters\nA shared purpose gives individuals a reason to cooperate that is bigger than personal gain, and makes free riding feel like betraying something, not just saving effort.\n\n## Try this\nIf a team is stuck in internal rivalry, find a real problem that **no subgroup can solve alone**, and put it at the centre.",
+        "stat": "~150",
+        "statLabel": "Dunbar's number: the rough limit of stable personal relationships (debated)"
+      },
+      "vi": {
+        "title": "Một mục đích lớn hơn cả nhóm",
+        "tease": "Điều gì biến đối thủ thành đồng đội?",
+        "key": "Các nhóm đang xung đột sẽ hợp tác khi họ có chung một mục tiêu mà không bên nào tự đạt được. Và có một giới hạn tự nhiên cho số người một nhóm có thể gắn kết.",
+        "body": "## Ý tưởng\nTrong nghiên cứu **Robbers Cave** năm 1954, Muzafer Sherif chia các cậu bé ở một trại hè thành hai nhóm. Các cuộc thi nhanh chóng biến họ thành thù địch. Điều làm giảm thù địch không phải chỉ là tiếp xúc mà là **mục tiêu chung cấp cao**: những vấn đề cần cả hai nhóm, như nguồn nước bị hỏng và chiếc xe chở đồ bị kẹt mà phải tất cả cùng kéo.\n\n## Trong đời thường\n- Hai phòng ban cãi nhau suốt lại cùng chung sức khi có khủng hoảng.\n- Một khu phố hiếm khi trò chuyện bỗng đoàn kết sau trận lụt.\n\n## Một nhóm có thể lớn đến đâu?\nNhà nhân học Robin Dunbar liên hệ kích thước não ở loài linh trưởng với kích thước nhóm và ước tính con người có thể duy trì khoảng **150** mối quan hệ cá nhân ổn định. Nhiều tổ chức nhận thấy văn hóa thay đổi quanh quy mô đó, và một số chia nhỏ nhóm để giữ dưới mức này.\n\n## Nhưng khoan đã\n- Robbers Cave đã bị phê bình: tư liệu lưu trữ cho thấy các nhà nghiên cứu đã đẩy xung đột lên, và một phiên bản trước đó của nghiên cứu không diễn ra như kế hoạch.\n- Một phân tích lại năm 2021 với thống kê hiện đại cho thấy dữ liệu phù hợp với giới hạn nhóm ở bất cứ đâu từ một chữ số tới hơn 500. \"150\" là một hình ảnh hữu ích, không phải định luật.\n\n## Vì sao mục đích quan trọng\nMột mục đích chung cho mỗi cá nhân lý do hợp tác lớn hơn lợi ích riêng, và khiến việc ăn theo có cảm giác như phản bội điều gì đó, chứ không chỉ là tiết kiệm công sức.\n\n## Thử ngay\nNếu một nhóm mắc kẹt trong cạnh tranh nội bộ, hãy tìm một vấn đề thật mà **không nhóm con nào tự giải được**, và đặt nó vào trung tâm.",
+        "stat": "",
+        "statLabel": "Con số Dunbar: giới hạn ước chừng của các mối quan hệ cá nhân ổn định (còn tranh cãi)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-norms",
+      "parent": "soc-t-purpose",
+      "order": 94,
+      "color": "",
+      "related": [
+        "hb-belief",
+        "hb-scroll"
+      ],
+      "sources": [
+        {
+          "label": "Goldstein, Cialdini & Griskevicius (2008), A room with a viewpoint, Journal of Consumer Research",
+          "url": "https://doi.org/10.1086/586910"
+        },
+        {
+          "label": "Hallsworth et al. (2017), The behavioralist as tax collector, Journal of Public Economics",
+          "url": "https://doi.org/10.1016/j.jpubeco.2017.02.003"
+        }
+      ],
+      "en": {
+        "title": "We do what we think others do",
+        "tease": "Why does 'most people do this' change behaviour?",
+        "key": "Telling people what others actually do is one of the strongest levers on behaviour, stronger than explaining why it's good.",
+        "body": "## The idea\nIn a hotel experiment, Noah Goldstein, Robert Cialdini and Vladas Griskevicius tested cards asking guests to reuse towels. The standard environmental message got about **35%** reuse. \"Most guests at this hotel reuse their towels\" got **44%**. \"Most guests who stayed in *this room* reused their towels\" got about **49%**. The closer the group, the stronger the pull.\n\n## In your day\n- You stand on the escalator the way everyone else does in that city.\n- A restaurant that's full looks better than an empty one with the same menu.\n- Littered places attract more litter.\n\n## The evidence\nThe UK's Behavioural Insights Team sent tax letters saying that most people in the recipient's area had already paid on time. Payment rates rose compared with standard letters, bringing in millions in revenue earlier.\n\n## Why it works this way\nFollowing the group is a fast, usually sensible shortcut: if most people do something, it's probably safe or correct. It also signals belonging, linking to why beliefs work like membership cards.\n\n## But wait\nNorms can backfire. \"Too many people are stealing from this forest\" tells people that stealing is common, and can increase it. Always highlight the behaviour you *want* as the common one.\n\n## Try this\nWhen asking a team to change, share what peers already do: \"Most teams already submit by Thursday.\" It persuades more than another reminder about why it matters.",
+        "stat": "35% → 49%",
+        "statLabel": "hotel towel reuse with a standard message vs 'most guests in this room reused theirs'"
+      },
+      "vi": {
+        "title": "Ta làm điều ta nghĩ người khác làm",
+        "tease": "Vì sao câu 'phần lớn mọi người làm vậy' lại thay đổi hành vi?",
+        "key": "Cho người ta biết người khác thực sự làm gì là một trong những đòn bẩy mạnh nhất lên hành vi, mạnh hơn cả giải thích vì sao điều đó tốt.",
+        "body": "## Ý tưởng\nTrong một thí nghiệm ở khách sạn, Noah Goldstein, Robert Cialdini và Vladas Griskevicius thử những tấm thẻ đề nghị khách dùng lại khăn tắm. Thông điệp môi trường thông thường đạt khoảng **35%**. \"Phần lớn khách ở khách sạn này dùng lại khăn\" đạt **44%**. \"Phần lớn khách từng ở *chính phòng này* đã dùng lại khăn\" đạt khoảng **49%**. Nhóm càng gần, sức kéo càng mạnh.\n\n## Trong đời thường\n- Bạn đứng trên thang cuốn theo cách mọi người ở thành phố đó đứng.\n- Một nhà hàng đông khách trông ngon hơn một nhà hàng vắng có cùng thực đơn.\n- Nơi đã có rác thì càng bị xả thêm rác.\n\n## Bằng chứng\nNhóm Behavioural Insights Team của Anh gửi thư thuế nói rằng phần lớn người dân trong khu vực của người nhận đã nộp thuế đúng hạn. Tỉ lệ nộp tăng so với thư thông thường, thu về hàng triệu bảng sớm hơn.\n\n## Vì sao lại như vậy\nLàm theo số đông là một lối tắt nhanh và thường hợp lý: nếu phần lớn mọi người làm vậy, có lẽ nó an toàn hoặc đúng. Nó cũng là tín hiệu thuộc về, gắn với lý do niềm tin hoạt động như thẻ thành viên.\n\n## Nhưng khoan đã\nChuẩn mực có thể phản tác dụng. \"Quá nhiều người đang lấy trộm từ khu rừng này\" cho người ta biết việc lấy trộm là phổ biến, và có thể làm nó tăng lên. Hãy luôn nêu hành vi bạn *muốn* như thể nó là điều phổ biến.\n\n## Thử ngay\nKhi đề nghị một nhóm thay đổi, hãy chia sẻ điều đồng nghiệp đã làm: \"Phần lớn các nhóm đã nộp trước thứ Năm.\" Nó thuyết phục hơn một lời nhắc nữa về lý do vì sao điều đó quan trọng.",
+        "stat": "",
+        "statLabel": "tỉ lệ dùng lại khăn khách sạn với thông điệp thông thường so với 'phần lớn khách ở phòng này đã dùng lại khăn'"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "hb-belief",
+      "parent": "soc-t-purpose",
+      "order": 98,
+      "color": "",
+      "related": [
+        "soc-norms",
+        "psy-sunk",
+        "mys-tarot"
+      ],
+      "sources": [
+        {
+          "label": "Kahan et al. (2017), Motivated numeracy and enlightened self-government, Behavioural Public Policy",
+          "url": "https://doi.org/10.1017/bpp.2016.2"
+        },
+        {
+          "label": "Eisenberger, Lieberman & Williams (2003), Does rejection hurt? Science",
+          "url": "https://doi.org/10.1126/science.1089134"
+        },
+        {
+          "label": "Asch conformity experiments (overview)",
+          "url": "https://en.wikipedia.org/wiki/Asch_conformity_experiments"
+        }
+      ],
+      "en": {
+        "title": "Beliefs as membership cards",
+        "tease": "Why do smart people defend wrong ideas?",
+        "key": "Many beliefs are held not because they are true but because they keep us in our group. For a social species, being cast out once felt as deadly as being wrong.",
+        "body": "## The idea\nWe like to think we hold beliefs because of evidence. Often we hold them because of **who we are with**. For most of human history, losing your group meant losing protection and food. A brain that guarded belonging survived.\n\n## The evidence\n- **Smart people aren't immune.** Dan Kahan and colleagues gave people a data puzzle. When it was framed as a skin cream trial, people good at maths solved it best. When the *same numbers* were about gun control, the maths-skilled became **more** polarised, using their skill to defend their side.\n- **Conformity.** In Solomon Asch's 1950s experiments, about three-quarters of participants went along with an obviously wrong group answer at least once.\n- **Exclusion hurts.** Being left out of a simple online ball-toss game (*Cyberball*) activates brain regions also involved in the distress of physical pain (Eisenberger et al., 2003), a finding still being refined.\n\n## In your day\nA team debate about which framework to use stops being technical and turns into identity: \"we are a *this* kind of team.\" The facts stop mattering because the question has become about belonging.\n- A family dinner where politics comes up and no fact changes anyone's mind.\n- Fans who are sure every referee decision against their team was wrong.\n\n## But wait\nTrusting your group is usually rational. No one can check everything personally. The problem starts when group identity gets attached to **factual** questions, so that changing your mind feels like betrayal.\n\n## Try this\n- Ask yourself: **\"What would I need to see to change my mind?\"** If the answer is \"nothing\", it is identity talking.\n- When persuading others, give them a way to update without losing face: \"Given this new data, it makes sense to…\"",
+        "stat": "75%",
+        "statLabel": "of people in Asch's experiments went along with an obviously wrong group answer at least once"
+      },
+      "vi": {
+        "title": "Niềm tin như thẻ thành viên",
+        "tease": "Vì sao người thông minh lại bảo vệ ý tưởng sai?",
+        "key": "Nhiều niềm tin được giữ không phải vì chúng đúng mà vì chúng giữ ta ở lại trong nhóm. Với một loài sống bầy đàn, bị loại ra từng nguy hiểm như sai lầm chết người.",
+        "body": "## Ý tưởng\nTa thích nghĩ rằng mình tin điều gì đó vì bằng chứng. Thường thì ta tin vì **ta đang ở cùng ai**. Trong phần lớn lịch sử loài người, mất nhóm nghĩa là mất sự che chở và thức ăn. Một bộ não biết giữ sự thuộc về thì sống sót.\n\n## Bằng chứng\n- **Người thông minh không miễn nhiễm.** Dan Kahan và cộng sự đưa cho người tham gia một câu đố dữ liệu. Khi đóng khung là thử nghiệm kem bôi da, người giỏi toán giải tốt nhất. Khi *cùng những con số đó* nói về kiểm soát súng, người giỏi toán lại phân cực **nhiều hơn**, dùng kỹ năng của mình để bảo vệ phe mình.\n- **Sự tuân thủ.** Trong thí nghiệm của Solomon Asch những năm 1950, khoảng ba phần tư người tham gia đi theo câu trả lời sai rành rành của nhóm ít nhất một lần.\n- **Bị loại trừ thì đau.** Bị bỏ rơi trong một trò chơi tung bóng trực tuyến đơn giản (*Cyberball*) kích hoạt những vùng não cũng liên quan đến cảm giác khó chịu của đau thể xác (Eisenberger và cộng sự, 2003), một phát hiện vẫn đang được làm rõ.\n\n## Trong đời thường\nCuộc tranh luận chọn framework trong nhóm thôi còn là chuyện kỹ thuật và biến thành chuyện bản sắc: \"chúng ta là một đội kiểu *này*.\" Sự thật hết quan trọng vì câu hỏi đã thành chuyện thuộc về.\n- Bữa cơm gia đình khi chuyện chính trị nổi lên và chẳng sự thật nào đổi được ý ai.\n- Cổ động viên chắc chắn mọi quyết định của trọng tài chống lại đội mình đều sai.\n\n## Nhưng khoan đã\nTin nhóm của mình thường là hợp lý. Không ai tự kiểm chứng được mọi thứ. Vấn đề bắt đầu khi bản sắc nhóm gắn vào những câu hỏi **về sự thật**, khiến việc đổi ý có cảm giác như phản bội.\n\n## Thử ngay\n- Tự hỏi: **\"Mình cần thấy gì để đổi ý?\"** Nếu câu trả lời là \"không gì cả\", đó là bản sắc đang nói.\n- Khi thuyết phục người khác, hãy cho họ một lối để cập nhật mà không mất mặt: \"Với dữ liệu mới này, hợp lý là…\"",
+        "stat": "",
+        "statLabel": "người trong thí nghiệm của Asch đi theo một câu trả lời sai rành rành của nhóm ít nhất một lần"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-t-pareto",
+      "parent": "soc",
+      "order": 89,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The unequal shape",
+        "tease": "Pareto, power laws and luck",
+        "key": "A few things make most of the difference, again and again. Why the world is so lopsided.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Hình dạng bất cân xứng",
+        "tease": "Pareto, luật lũy thừa và may mắn",
+        "key": "Một số ít thứ tạo ra phần lớn khác biệt, lặp đi lặp lại. Vì sao thế giới lại lệch đến vậy.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-pareto",
+      "parent": "soc-t-pareto",
+      "order": 95,
+      "color": "",
+      "related": [
+        "psy-sunk",
+        "hb-like"
+      ],
+      "sources": [
+        {
+          "label": "Pareto principle (overview)",
+          "url": "https://en.wikipedia.org/wiki/Pareto_principle"
+        },
+        {
+          "label": "Zipf's law (overview)",
+          "url": "https://en.wikipedia.org/wiki/Zipf%27s_law"
+        }
+      ],
+      "en": {
+        "title": "The 80/20 shape of the world",
+        "tease": "Why do 20% of things make 80% of the difference?",
+        "key": "In 1896 Pareto noticed about 80% of Italy's land was owned by about 20% of people. Lopsided patterns like this appear everywhere, though rarely at exactly 80/20.",
+        "body": "## The idea\nEconomist **Vilfredo Pareto** observed that roughly 80% of the land in Italy belonged to about 20% of the population. Decades later, quality expert Joseph Juran named the idea \"the vital few and the trivial many\". It became the **Pareto principle**, or the 80/20 rule.\n\n## In your day\n- A few customers often bring in most of a company's revenue.\n- A few bugs cause most crashes.\n- A few words make up most of what we say: in English, \"the\" is roughly twice as common as the next most common word, a pattern called **Zipf's law**.\n- A few cities hold a large share of a country's population.\n\n## Why it works this way\nMany systems grow through **compounding**: success makes more success easier (see the next layer). When advantages multiply rather than add, outcomes spread into a long tail, with a few giants and many small players. Mathematically, these are **power-law** distributions.\n\n## But wait\n80/20 is a shape, not a constant. Sometimes it's 90/10, sometimes 70/30. And not everything is lopsided: human height, for example, follows a bell curve. Treating every situation as 80/20 can make you ignore the \"trivial many\" that still matter.\n\n## Try this\nList the tasks you did last week and estimate which few produced most of the value. Protect time for those first, then decide whether the rest can shrink, wait, or go.",
+        "stat": "80 / 20",
+        "statLabel": "a common shape, not a law: real ratios range from 60/40 to 99/1"
+      },
+      "vi": {
+        "title": "Hình dạng 80/20 của thế giới",
+        "tease": "Vì sao 20% thứ tạo ra 80% khác biệt?",
+        "key": "Năm 1896, Pareto nhận thấy khoảng 80% đất đai ở Ý thuộc về khoảng 20% dân số. Những khuôn mẫu lệch như vậy xuất hiện khắp nơi, dù hiếm khi đúng 80/20.",
+        "body": "## Ý tưởng\nNhà kinh tế học **Vilfredo Pareto** quan sát thấy khoảng 80% đất đai ở Ý thuộc về khoảng 20% dân số. Nhiều thập kỷ sau, chuyên gia chất lượng Joseph Juran gọi ý tưởng này là \"số ít quan trọng và số nhiều tầm thường\". Nó trở thành **nguyên lý Pareto**, hay quy tắc 80/20.\n\n## Trong đời thường\n- Một số ít khách hàng thường mang lại phần lớn doanh thu của công ty.\n- Một số ít lỗi gây ra phần lớn sự cố.\n- Một số ít từ chiếm phần lớn những gì ta nói: trong tiếng Anh, \"the\" phổ biến gần gấp đôi từ đứng thứ hai, một khuôn mẫu gọi là **định luật Zipf**.\n- Một số ít thành phố chứa phần lớn dân số của một quốc gia.\n\n## Vì sao lại như vậy\nNhiều hệ thống tăng trưởng nhờ **lãi kép**: thành công khiến thành công tiếp theo dễ hơn (xem tầng tiếp theo). Khi lợi thế nhân lên thay vì cộng thêm, kết quả trải ra thành một cái đuôi dài, với vài người khổng lồ và nhiều người nhỏ. Về toán học, đây là các phân phối **luật lũy thừa**.\n\n## Nhưng khoan đã\n80/20 là một hình dạng, không phải hằng số. Có khi là 90/10, có khi 70/30. Và không phải mọi thứ đều lệch: chiều cao con người, chẳng hạn, theo đường cong hình chuông. Coi mọi tình huống là 80/20 có thể khiến bạn bỏ qua \"số nhiều tầm thường\" vẫn có ý nghĩa.\n\n## Thử ngay\nLiệt kê những việc bạn làm tuần trước và ước tính số ít nào tạo ra phần lớn giá trị. Bảo vệ thời gian cho những việc đó trước, rồi quyết định phần còn lại có thể thu nhỏ, chờ, hay bỏ.",
+        "stat": "",
+        "statLabel": "là một hình dạng phổ biến, không phải định luật: tỉ lệ thật dao động từ 60/40 tới 99/1"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-matthew",
+      "parent": "soc-pareto",
+      "order": 96,
+      "color": "",
+      "related": [
+        "hb-like",
+        "ai-future"
+      ],
+      "sources": [
+        {
+          "label": "Salganik, Dodds & Watts (2006), Experimental study of inequality and unpredictability in an artificial cultural market, Science",
+          "url": "https://doi.org/10.1126/science.1121066"
+        },
+        {
+          "label": "Merton (1968), The Matthew effect in science, Science",
+          "url": "https://doi.org/10.1126/science.159.3810.56"
+        },
+        {
+          "label": "Barabási & Albert (1999), Emergence of scaling in random networks, Science",
+          "url": "https://doi.org/10.1126/science.286.5439.509"
+        }
+      ],
+      "en": {
+        "title": "Why the rich get richer",
+        "tease": "Is success mostly quality, or mostly getting an early lead?",
+        "key": "Early advantages attract more advantages. In one experiment, letting people see others' choices made hit songs both more unequal and more unpredictable.",
+        "body": "## The idea\nSociologist Robert Merton noticed that famous scientists get more credit for the same work than unknown ones. He named it the **Matthew effect**, after the Bible verse: \"to everyone who has, more will be given\". Later, physicists Albert-László Barabási and Réka Albert showed how networks like the web grow by **preferential attachment**: new links tend to go to pages that already have many.\n\n## The evidence\nIn **MusicLab** (Salganik, Dodds & Watts, 2006), over 14,000 people listened to unknown songs and could download them. Some saw only song names. Others saw how many times each song had been downloaded, in eight separate \"worlds\". With social information, success became **far more unequal**, and **less predictable**: the same song could be a hit in one world and ignored in another. Quality mattered: the best songs rarely did terribly, and the worst rarely did brilliantly. But luck in the early downloads shaped the rest.\n\n## In your day\n- A restaurant with a long queue gets a longer queue.\n- A video with millions of views gets recommended to millions more.\n- The child who is slightly older in their school year gets picked for teams, gets more practice, and becomes better.\n\n## But wait\nEarly advantages can be overtaken, and genuine quality does pull things up over time. The point is not that merit is irrelevant, but that **it's not the whole story**.\n\n## Try this\nWhen you judge something by its popularity, ask: \"Is it popular because it's good, or good-seeming because it's popular?\"",
+        "stat": "14,341",
+        "statLabel": "participants in MusicLab, an experiment on how popularity snowballs"
+      },
+      "vi": {
+        "title": "Vì sao người giàu càng giàu thêm",
+        "tease": "Thành công phần lớn là nhờ chất lượng, hay nhờ dẫn trước sớm?",
+        "key": "Lợi thế ban đầu hút thêm lợi thế. Trong một thí nghiệm, cho người ta thấy lựa chọn của người khác khiến những bài hát hit vừa bất bình đẳng hơn vừa khó đoán hơn.",
+        "body": "## Ý tưởng\nNhà xã hội học Robert Merton nhận thấy các nhà khoa học nổi tiếng được ghi công nhiều hơn những người vô danh cho cùng một công trình. Ông gọi đó là **hiệu ứng Matthew**, theo câu Kinh Thánh: \"ai đã có, sẽ được cho thêm\". Về sau, các nhà vật lý Albert-László Barabási và Réka Albert cho thấy các mạng lưới như web phát triển nhờ **gắn kết ưu tiên**: liên kết mới có xu hướng trỏ tới những trang đã có nhiều liên kết.\n\n## Bằng chứng\nTrong **MusicLab** (Salganik, Dodds & Watts, 2006), hơn 14.000 người nghe những bài hát chưa ai biết và có thể tải về. Một số chỉ thấy tên bài. Những người khác thấy mỗi bài đã được tải bao nhiêu lần, trong tám \"thế giới\" riêng biệt. Có thông tin xã hội, thành công trở nên **bất bình đẳng hơn nhiều**, và **khó đoán hơn**: cùng một bài có thể là hit ở thế giới này và bị lãng quên ở thế giới khác. Chất lượng có ảnh hưởng: bài hay nhất hiếm khi thất bại thảm hại, bài dở nhất hiếm khi thành công rực rỡ. Nhưng may rủi ở những lượt tải đầu định hình phần còn lại.\n\n## Trong đời thường\n- Quán có hàng dài người chờ lại có hàng dài hơn.\n- Video có hàng triệu lượt xem được đề xuất cho hàng triệu người nữa.\n- Đứa trẻ lớn tháng hơn một chút trong năm học được chọn vào đội, được tập nhiều hơn, và trở nên giỏi hơn.\n\n## Nhưng khoan đã\nLợi thế ban đầu có thể bị vượt qua, và chất lượng thật sự vẫn kéo mọi thứ lên theo thời gian. Ý ở đây không phải là thực lực không quan trọng, mà là **nó không phải toàn bộ câu chuyện**.\n\n## Thử ngay\nKhi đánh giá điều gì theo độ nổi tiếng, hãy hỏi: \"Nó nổi tiếng vì nó hay, hay trông có vẻ hay vì nó nổi tiếng?\"",
+        "stat": "14.341",
+        "statLabel": "người tham gia MusicLab, một thí nghiệm về cách độ nổi tiếng lăn cầu tuyết"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "soc-luck",
+      "parent": "soc-matthew",
+      "order": 97,
+      "color": "",
+      "related": [
+        "psy-practice"
+      ],
+      "sources": [
+        {
+          "label": "Pluchino, Biondo & Rapisarda (2018), Talent versus luck: the role of randomness in success and failure, Advances in Complex Systems",
+          "url": "https://doi.org/10.1142/S0219525918500145"
+        },
+        {
+          "label": "Relative age effect (overview)",
+          "url": "https://en.wikipedia.org/wiki/Relative_age_effect"
+        }
+      ],
+      "en": {
+        "title": "The hidden role of luck",
+        "tease": "Are the most successful people the most talented?",
+        "key": "Computer models suggest that in a world of compounding advantages, the most successful are rarely the most talented, but the moderately talented who were also lucky.",
+        "body": "## The idea\nIn 2018, physicists Alessandro Pluchino, Alessio Biondo and Andrea Rapisarda built a simulation. Each virtual person had a fixed talent level and, over a simulated 40-year career, randomly met lucky and unlucky events. Talent helped people make the most of lucky events. The result: wealth became extremely lopsided, Pareto-style, and the richest were usually people of **average-to-good talent who happened to be lucky**, not the most talented.\n\n## In your day\n- Two equally skilled friends apply for jobs. One gets hired just before a company booms. Ten years later, their careers look completely different.\n- The birth month effect: in many youth sports, players born early in the selection year are over-represented, because they were slightly bigger when teams were first picked.\n\n## Why it matters\nIf luck plays a big role, then judging people only by outcomes is unfair, and rewarding past winners alone can miss hidden talent. The authors suggest that spreading opportunities more widely may find more talent than concentrating them.\n\n## But wait\nThis is a simplified model, not proof about the real world. Real careers involve effort, choices and networks that the simulation doesn't capture. It's a thinking tool, not a verdict.\n\n## Try this\nWhen you're successful, name one lucky break that helped. When others struggle, consider the unlucky breaks you can't see. It makes for better judgement, and better company.",
+        "stat": "Moderate talent",
+        "statLabel": "plus luck: what the most successful agents had in a 'talent vs luck' simulation"
+      },
+      "vi": {
+        "title": "Vai trò ẩn của may mắn",
+        "tease": "Người thành công nhất có phải người tài nhất?",
+        "key": "Các mô hình máy tính cho thấy trong một thế giới lợi thế cộng dồn, người thành công nhất hiếm khi là người tài nhất, mà là người tài vừa phải nhưng may mắn.",
+        "body": "## Ý tưởng\nNăm 2018, các nhà vật lý Alessandro Pluchino, Alessio Biondo và Andrea Rapisarda xây một mô phỏng. Mỗi người ảo có một mức tài năng cố định và, trong một sự nghiệp mô phỏng 40 năm, gặp ngẫu nhiên những sự kiện may và rủi. Tài năng giúp người ta tận dụng sự kiện may mắn. Kết quả: của cải trở nên cực kỳ lệch, kiểu Pareto, và người giàu nhất thường là những người **tài năng trung bình tới khá nhưng gặp may**, không phải người tài nhất.\n\n## Trong đời thường\n- Hai người bạn giỏi ngang nhau cùng đi xin việc. Một người được tuyển ngay trước khi công ty bùng nổ. Mười năm sau, sự nghiệp của họ trông hoàn toàn khác.\n- Hiệu ứng tháng sinh: trong nhiều môn thể thao trẻ, cầu thủ sinh đầu năm tuyển chọn chiếm tỉ lệ cao hơn hẳn, vì họ to con hơn một chút khi đội được chọn lần đầu.\n\n## Vì sao điều này quan trọng\nNếu may mắn đóng vai trò lớn, đánh giá con người chỉ qua kết quả là không công bằng, và chỉ thưởng cho người thắng trong quá khứ có thể bỏ sót tài năng ẩn. Các tác giả gợi ý rằng phân bổ cơ hội rộng hơn có thể tìm ra nhiều tài năng hơn là dồn chúng lại.\n\n## Nhưng khoan đã\nĐây là một mô hình đơn giản hóa, không phải bằng chứng về thế giới thật. Sự nghiệp thật bao gồm nỗ lực, lựa chọn và mạng lưới mà mô phỏng không nắm bắt được. Nó là một công cụ để suy nghĩ, không phải phán quyết.\n\n## Thử ngay\nKhi thành công, hãy gọi tên một cơ hội may mắn đã giúp bạn. Khi người khác chật vật, hãy nghĩ tới những rủi ro bạn không thấy được. Điều đó giúp bạn phán đoán tốt hơn, và là người dễ mến hơn.",
+        "stat": "Tài năng vừa phải",
+        "statLabel": "cộng may mắn: điều những 'người' thành công nhất có trong mô phỏng 'tài năng và may mắn'"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}

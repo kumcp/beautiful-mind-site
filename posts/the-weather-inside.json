@@ -1,0 +1,515 @@
+{
+  "posts": [
+    {
+      "id": "mh",
+      "parent": "root",
+      "order": 63,
+      "color": "mh",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "The Weather Inside",
+        "tease": "Mind health",
+        "key": "Every mind has storms. Some last longer than others. All of them can be understood, and most can be eased.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Thời tiết bên trong",
+        "tease": "Sức khỏe tinh thần",
+        "key": "Tâm trí nào cũng có những cơn bão. Có cơn kéo dài hơn những cơn khác. Tất cả đều có thể được thấu hiểu, và phần lớn có thể được xoa dịu.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-t-storms",
+      "parent": "mh",
+      "order": 64,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Understand Your Mind",
+        "tease": "What happens inside when life feels stuck, flat or heavy",
+        "key": "Not weakness, not laziness. Systems built to protect you, running too loud, too long, or with nothing new to feed on.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Thấu hiểu tâm trí bạn",
+        "tease": "Bên trong chuyện gì đang xảy ra khi cuộc sống thấy bế tắc, nhạt nhẽo hay nặng nề",
+        "key": "Không phải yếu đuối, không phải lười biếng. Những hệ thống sinh ra để bảo vệ bạn, đang chạy quá to, quá lâu, hoặc không còn gì mới để nuôi dưỡng.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-drought",
+      "parent": "mh-t-storms",
+      "order": 66,
+      "color": "",
+      "related": [
+        "hb-want",
+        "mh-depression",
+        "psy-practice",
+        "hb-scroll",
+        "mh-boredom"
+      ],
+      "sources": [
+        {
+          "label": "Amabile & Kramer (2011), The Progress Principle, Harvard Business Review Press",
+          "url": "https://hbr.org/2011/05/the-power-of-small-wins"
+        },
+        {
+          "label": "Bandura & Schunk (1981), Cultivating competence, self-efficacy, and intrinsic interest through proximal self-motivation",
+          "url": "https://doi.org/10.1037/0022-3514.41.3.586"
+        },
+        {
+          "label": "Kivetz, Urminsky & Zheng (2006), The goal-gradient hypothesis resurrected, Journal of Marketing Research",
+          "url": "https://doi.org/10.1509/jmkr.43.1.39"
+        }
+      ],
+      "en": {
+        "title": "The achievement drought",
+        "tease": "What happens when you go years without a win?",
+        "key": "When a goal is too far away, or results stay invisible for too long, the brain's reward system goes quiet. Small, low-stakes wins can teach it to light up again.",
+        "body": "## The idea\nSome people live inside an **achievement drought** (sometimes called an achievement crisis): they have chased one big, long-term goal for years, or worked a long time without seeing any visible result. It is not an official diagnosis, but the feeling is familiar: effort keeps going in, nothing seems to come out, and slowly the question appears: *\"What's the point?\"*\n\n## In your day\n- A PhD student in year four, with the thesis still \"almost done\".\n- A founder whose product has no paying customers after two years.\n- Learning a language for 18 months and still freezing in real conversations.\n- A job where nobody ever says \"this went well\", and nothing is ever finished, only handed on.\n\n## Why it works this way\nYour reward system learns from **signals of progress**. Dopamine neurons fire most when things go *better than expected*, and they also respond to cues that a reward is getting closer. A distant goal sends almost no such signals. Week after week, the brain's prediction becomes \"effort leads to nothing\", and the **wanting** system goes quiet. You haven't become lazy; your brain has stopped expecting a payoff.\n\n## The evidence\n- **Small wins.** Teresa Amabile and Steven Kramer analysed nearly 12,000 diary entries from 238 professionals. The single strongest booster of motivation and mood was **making progress in meaningful work, even small progress**. Progress appeared on 76% of people's best days.\n- **Near goals beat far goals.** In a classic 1981 study by Albert Bandura and Dale Schunk, children learning maths with **small, near-term sub-goals** progressed faster, felt more capable and became more interested than children given only one distant goal.\n- **The finish line pulls.** In a coffee-shop loyalty study (Kivetz, Urminsky & Zheng, 2006), customers bought coffee more often as they got closer to a free one. Motivation rises as a goal feels near.\n\n## How to get out of the drought\n- **Cut the mountain into weekly peaks.** One goal per week that can be clearly finished: \"send 10 emails to possible customers\", not \"grow the company\".\n- **Add practice wins.** Pick small challenges where winning or losing doesn't really matter: a game of chess, a puzzle, a 5 km run, a new recipe, one level of a game. The point is not the trophy. It is to let the brain feel the loop again: **try → quick feedback → small reward**. Low stakes make it safe to try, and the quick result restarts the reward signal.\n- **Make progress visible.** Keep a \"done list\" next to your to-do list, or mark a calendar every day you move forward.\n- **Close the loop on purpose.** When something is finished, pause and mark it: tell someone, tick it off, take a short walk.\n- **Keep the big goal, but look at it less often.** Check it once a month or quarter. Day to day, live inside the weekly goals.\n\n## But wait\n- \"Releasing dopamine\" is a simplification. Dopamine is more about learning and wanting than pleasure, and nobody can switch it on precisely. The practical idea still holds: frequent, clear feedback re-teaches the brain that effort pays.\n- Games can become an escape if they quietly replace the real goal. Keep practice wins **bounded**: one match, not the whole night.\n- If losing interest has lasted for weeks and comes with low mood, sleep changes or hopelessness, it may be more than a drought. See \"Depression: when the colour drains\" and talk to a professional.\n\n## Try this: the 3-1-1 week\n- **3** tiny tasks that move the big goal forward.\n- **1** practice win just for fun, with no stakes.\n- **1** line on Sunday: \"What moved this week?\"",
+        "stat": "76%",
+        "statLabel": "of people's best workdays included a sense of progress, often a small one (Amabile & Kramer)"
+      },
+      "vi": {
+        "title": "Khủng hoảng thành quả",
+        "tease": "Điều gì xảy ra khi bạn đi nhiều năm mà không có một chiến thắng nào?",
+        "key": "Khi mục tiêu quá xa, hoặc kết quả vô hình quá lâu, hệ thống phần thưởng của não im lặng dần. Những chiến thắng nhỏ, không áp lực có thể dạy nó sáng lên trở lại.",
+        "body": "## Ý tưởng\nCó những người sống trong một **khủng hoảng thành quả**: họ theo đuổi một mục tiêu lớn, dài hạn trong nhiều năm, hoặc làm việc một thời gian dài mà không thấy một kết quả hay thành tựu nào hiện ra. Đây không phải một chẩn đoán chính thức, nhưng cảm giác thì rất quen: công sức cứ bỏ vào, chẳng thấy gì đi ra, và dần dần câu hỏi xuất hiện: *\"Rốt cuộc để làm gì?\"*\n\n## Trong đời thường\n- Nghiên cứu sinh năm thứ tư, luận án vẫn \"sắp xong\".\n- Nhà sáng lập có sản phẩm chưa có khách hàng trả tiền sau hai năm.\n- Học ngoại ngữ 18 tháng mà vẫn cứng họng khi nói chuyện thật.\n- Một công việc chẳng ai nói \"việc này làm tốt lắm\", và không có gì thực sự hoàn thành, chỉ được chuyển tiếp.\n\n## Vì sao lại như vậy\nHệ thống phần thưởng của bạn học từ **tín hiệu tiến bộ**. Nơ-ron dopamine phát xung mạnh nhất khi mọi thứ *tốt hơn mong đợi*, và chúng cũng phản ứng với dấu hiệu cho thấy phần thưởng đang tới gần. Một mục tiêu xa xôi gần như không gửi tín hiệu nào như vậy. Tuần này qua tuần khác, dự đoán của não thành \"bỏ công chẳng được gì\", và hệ thống **muốn** dần im lặng. Bạn không trở nên lười. Não bạn đã thôi chờ đợi phần thưởng.\n\n## Bằng chứng\n- **Những chiến thắng nhỏ.** Teresa Amabile và Steven Kramer phân tích gần 12.000 trang nhật ký của 238 người đi làm. Yếu tố mạnh nhất thúc đẩy động lực và tâm trạng là **tiến bộ trong công việc có ý nghĩa, kể cả tiến bộ nhỏ**. Tiến bộ xuất hiện trong 76% những ngày tốt nhất của mọi người.\n- **Mục tiêu gần thắng mục tiêu xa.** Trong một nghiên cứu kinh điển năm 1981 của Albert Bandura và Dale Schunk, trẻ em học toán với **những mục tiêu con nhỏ, gần** tiến bộ nhanh hơn, tự tin hơn và hứng thú hơn những em chỉ có một mục tiêu xa.\n- **Vạch đích có sức kéo.** Trong một nghiên cứu thẻ tích điểm ở quán cà phê (Kivetz, Urminsky & Zheng, 2006), khách mua cà phê thường xuyên hơn khi càng gần ly miễn phí. Động lực tăng khi mục tiêu có cảm giác gần.\n\n## Cách thoát khỏi khủng hoảng\n- **Chia ngọn núi thành những đỉnh hằng tuần.** Mỗi tuần một mục tiêu có thể hoàn thành rõ ràng: \"gửi 10 email cho khách hàng tiềm năng\", chứ không phải \"phát triển công ty\".\n- **Thêm những chiến thắng luyện tập.** Chọn những thử thách nhỏ mà thắng hay thua đều không quá quan trọng: một ván cờ, một trò giải đố, chạy 5 km, một món ăn mới, một màn trong game. Mục đích không phải chiếc cúp. Mà là để não cảm nhận lại vòng lặp: **thử → phản hồi nhanh → phần thưởng nhỏ**. Áp lực thấp khiến việc thử trở nên an toàn, và kết quả nhanh khởi động lại tín hiệu phần thưởng, kích thích não tiết dopamine để luyện lại cảm giác hứng thú sau quãng thời gian quá dài không có.\n- **Làm cho tiến bộ nhìn thấy được.** Giữ một \"danh sách đã xong\" cạnh danh sách việc cần làm, hoặc đánh dấu lịch mỗi ngày bạn tiến lên.\n- **Khép vòng lặp có chủ đích.** Khi xong một việc, hãy dừng lại và ghi nhận: kể cho ai đó, đánh dấu hoàn thành, đi dạo một chút.\n- **Giữ mục tiêu lớn, nhưng ít nhìn vào nó hơn.** Xem lại mỗi tháng hay mỗi quý. Hằng ngày, hãy sống trong các mục tiêu tuần.\n\n## Nhưng khoan đã\n- \"Tiết dopamine\" là cách nói đơn giản hóa. Dopamine liên quan tới việc học và sự muốn nhiều hơn là khoái cảm, và không ai bật nó lên chính xác được. Ý tưởng thực tế vẫn đúng: phản hồi thường xuyên, rõ ràng dạy lại cho não rằng công sức có đền đáp.\n- Trò chơi có thể thành chỗ trốn nếu chúng lặng lẽ thay thế mục tiêu thật. Hãy giữ chiến thắng luyện tập **có giới hạn**: một ván, chứ không phải cả đêm.\n- Nếu mất hứng thú đã kéo dài nhiều tuần và đi kèm tâm trạng chán nản, thay đổi giấc ngủ hay cảm giác vô vọng, có thể đó không chỉ là khủng hoảng thành quả. Hãy xem bài \"Trầm cảm: khi màu sắc phai đi\" và nói chuyện với chuyên gia.\n\n## Thử ngay: tuần 3-1-1\n- **3** việc tí hon đưa mục tiêu lớn tiến lên.\n- **1** chiến thắng luyện tập chỉ để vui, không áp lực.\n- **1** dòng vào Chủ nhật: \"Tuần này điều gì đã nhích lên?\"",
+        "stat": "76%",
+        "statLabel": "những ngày làm việc tốt nhất của mọi người có cảm giác tiến bộ, thường chỉ là tiến bộ nhỏ (Amabile & Kramer)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-boredom",
+      "parent": "mh-t-storms",
+      "order": 67,
+      "color": "",
+      "related": [
+        "hb-habit",
+        "hb-like",
+        "vs-cowork",
+        "ai-moravec",
+        "psy-plastic",
+        "mh-drought"
+      ],
+      "sources": [
+        {
+          "label": "Kool et al. (2010), Decision making and the avoidance of cognitive demand",
+          "url": "https://doi.org/10.1037/a0020198"
+        },
+        {
+          "label": "Wilson et al. (2014), Just think: the challenges of the disengaged mind, Science",
+          "url": "https://doi.org/10.1126/science.1250830"
+        },
+        {
+          "label": "Inzlicht, Shenhav & Olivola (2018), The effort paradox, Trends in Cognitive Sciences",
+          "url": "https://doi.org/10.1016/j.tics.2018.01.007"
+        },
+        {
+          "label": "Norton, Mochon & Ariely (2012), The IKEA effect",
+          "url": "https://doi.org/10.1016/j.jcps.2011.08.002"
+        },
+        {
+          "label": "Westgate & Wilson (2018), Boring thoughts and bored minds",
+          "url": "https://doi.org/10.1037/rev0000097"
+        },
+        {
+          "label": "RIAA (2022), Year-end music industry revenue report",
+          "url": "https://www.riaa.com/reports/2022-year-end-music-industry-revenue-report-riaa/"
+        }
+      ],
+      "en": {
+        "title": "Why the familiar turns dull",
+        "tease": "Why does a life that works start to feel empty?",
+        "key": "The brain prefers reusing what it knows, because learning is slow and costly. But a life of pure reuse starves a deeper need to grow, which may be why people return to slow, old, hands-on ways.",
+        "body": "## The idea\nRecognising and learning something new is **slower and more costly** for the brain than reusing what it already knows. So the brain economises: it turns repeated tasks into routines and leans on shortcuts. Over time that economy has a price. When everything is familiar there is nothing to learn, no challenge, no surprise, and the days start to feel the same. That flatness is **boredom**, and it is a signal, not a flaw.\n\n## In your day\n- The dream job that feels like \"same old\" after a year.\n- The joy of a new phone, gone within weeks.\n- Letting an app plan the route, write the email and pick the film: easier every time, and a little less satisfying.\n\n## Why it works this way\n- **Repetition fades the signal.** Neurons respond less each time the same thing repeats (neuroscientists call it repetition suppression). The familiar literally makes less noise in the brain.\n- **No surprise, no reward signal.** The reward system reacts to the unexpected. A perfectly predictable day gives it nothing to react to.\n- **The brain avoids mental effort.** Offered two ways to earn the same result, people reliably choose the one that needs less thinking (Kool et al., 2010). It is energy-saving and sensible, and it is also why convenience is so tempting. Over time we want results with less thinking, so we exercise our thinking less and learn fewer new things.\n- **But growth is a need.** Self-determination theory (Ryan & Deci) holds that feeling **competent**, growing and mastering things, is a basic psychological need. When reuse leaves no room to grow, boredom appears as an alarm: *\"change something\"* (Westgate & Wilson, 2018).\n\n## The evidence\n- In a 2014 study by Timothy Wilson and colleagues, people were left alone in a room for 15 minutes with nothing but a button that gave a mild electric shock. **67% of men and 25% of women** pressed it at least once. Many preferred an unpleasant sensation to no stimulation at all.\n- **The effort paradox.** Researchers Michael Inzlicht, Amitai Shenhav and Christopher Olivola point out that although effort is costly, people also **value things more because they took effort**: marathons, mountain climbs, homemade bread.\n- **The IKEA effect.** People value furniture they assembled themselves more than identical ready-made pieces (Norton, Mochon & Ariely, 2012).\n\n## Why people return to old ways\nHere is a reasonable line of thinking, partly supported by the research above. After long exposure to technology that removes effort, many people seek out **slow, physical, \"old\" activities** again: cycling when cars exist, running when treadmills exist, weaving cloth by hand when machines are faster, baking sourdough, writing letters, playing vinyl records (in the US, vinyl outsold CDs in 2022 for the first time since 1987).\nThese activities bring back what convenience took away: **effort that means something, visible progress, clear feedback, and the body in action.** They give the brain something to learn again.\n\n## But wait\n- Not everyone returns to old ways, and those who do have many reasons: nostalgia, health, identity, community.\n- \"Technology makes people lazier\" is too strong. Convenience frees time and attention. The real question is what we do with what it frees.\n- Novelty isn't always better: constant novelty (endless feeds) can make the familiar feel even duller.\n\n## Try this\n- **One deliberate friction a week**: do one thing the slow way: cook from scratch, walk without a map, fix something yourself, handwrite a note.\n- **Learn one small new skill each month**, just enough to feel like a beginner again.\n- **Vary the routine slightly**: a new route, a new order, a new partner for the same task. Small surprises keep the familiar alive.",
+        "stat": "67%",
+        "statLabel": "of men in one study gave themselves an electric shock rather than sit 15 minutes with nothing to do"
+      },
+      "vi": {
+        "title": "Vì sao điều quen thuộc lại thành nhàm chán",
+        "tease": "Vì sao một cuộc sống đang ổn lại thấy trống rỗng?",
+        "key": "Não thích dùng lại những gì đã biết, vì học điều mới vừa chậm vừa tốn kém. Nhưng một cuộc sống chỉ toàn dùng lại bỏ đói một nhu cầu sâu hơn là được phát triển, và có lẽ đó là lý do con người quay về những cách làm chậm, cũ, bằng tay.",
+        "body": "## Ý tưởng\nNhận biết và học một điều mới **chậm hơn và tốn năng lượng hơn** đối với não so với việc tận dụng những gì đã có sẵn. Vì thế não tiết kiệm: nó biến những việc lặp lại thành thói quen và dựa vào lối tắt. Lâu dần, sự tiết kiệm đó có cái giá. Khi mọi thứ đều quen thuộc, không còn gì để học, không thử thách, không bất ngờ, và ngày nào cũng giống ngày nào. Sự nhạt nhẽo đó là **chán nản**, và nó là một tín hiệu, không phải khiếm khuyết.\n\n## Trong đời thường\n- Công việc mơ ước thành \"vẫn như mọi khi\" sau một năm.\n- Niềm vui có điện thoại mới biến mất sau vài tuần.\n- Để ứng dụng lên lộ trình, viết email và chọn phim: lần nào cũng dễ hơn, và lần nào cũng kém thỏa mãn hơn một chút.\n\n## Vì sao lại như vậy\n- **Lặp lại làm phai tín hiệu.** Nơ-ron phản ứng yếu dần mỗi lần cùng một thứ lặp lại (các nhà thần kinh học gọi là ức chế do lặp lại). Điều quen thuộc theo đúng nghĩa đen tạo ra ít \"tiếng ồn\" hơn trong não.\n- **Không bất ngờ, không tín hiệu phần thưởng.** Hệ thống phần thưởng phản ứng với điều không ngờ tới. Một ngày hoàn toàn dễ đoán chẳng cho nó gì để phản ứng.\n- **Não né tránh nỗ lực trí óc.** Khi có hai cách đạt cùng một kết quả, người ta luôn chọn cách ít phải nghĩ hơn (Kool và cộng sự, 2010). Điều này tiết kiệm năng lượng và hợp lý, và cũng là lý do sự tiện lợi hấp dẫn đến vậy. Theo thời gian, con người muốn bớt suy nghĩ mà vẫn có thành quả, và vì thế ít vận động tư duy, ít học điều mới hơn.\n- **Nhưng phát triển là một nhu cầu.** Thuyết tự quyết (Ryan & Deci) cho rằng cảm giác **có năng lực**, được phát triển và làm chủ, là một nhu cầu tâm lý cơ bản. Khi việc dùng lại không chừa chỗ cho phát triển, chán nản xuất hiện như một chuông báo: *\"hãy thay đổi điều gì đó\"* (Westgate & Wilson, 2018).\n\n## Bằng chứng\n- Trong một nghiên cứu năm 2014 của Timothy Wilson và cộng sự, người tham gia ngồi một mình trong phòng 15 phút, chỉ có một nút bấm gây sốc điện nhẹ. **67% nam và 25% nữ** bấm ít nhất một lần. Nhiều người thích một cảm giác khó chịu hơn là không có kích thích nào.\n- **Nghịch lý nỗ lực.** Các nhà nghiên cứu Michael Inzlicht, Amitai Shenhav và Christopher Olivola chỉ ra rằng dù nỗ lực tốn kém, con người cũng **trân trọng mọi thứ hơn chính vì đã bỏ công**: chạy marathon, leo núi, bánh mì tự làm.\n- **Hiệu ứng IKEA.** Người ta đánh giá đồ nội thất tự lắp cao hơn đồ y hệt được lắp sẵn (Norton, Mochon & Ariely, 2012).\n\n## Vì sao con người quay về những cách làm cũ\nĐây là một hướng suy nghĩ, tương đối hợp lý và được nghiên cứu ở trên ủng hộ một phần. Sau một thời gian dài tiếp xúc với công nghệ xóa bỏ nỗ lực, nhiều người lại tìm đến những hoạt động **chậm, dùng cơ thể, \"xưa cũ\"**: đạp xe khi đã có ô tô, chạy bộ khi đã có máy chạy, dệt vải thủ công khi máy móc nhanh hơn nhiều, nướng bánh mì men tự nhiên, viết thư tay, nghe đĩa than (ở Mỹ, năm 2022 đĩa than bán nhiều hơn CD lần đầu tiên kể từ 1987).\nNhững hoạt động này trả lại những gì sự tiện lợi đã lấy đi: **nỗ lực có ý nghĩa, tiến bộ nhìn thấy được, phản hồi rõ ràng, và cơ thể được vận động.** Chúng cho não thứ gì đó để học lại.\n\n## Nhưng khoan đã\n- Không phải ai cũng quay về cách làm cũ, và những người làm vậy có nhiều lý do: hoài niệm, sức khỏe, bản sắc, cộng đồng.\n- \"Công nghệ khiến con người lười hơn\" là nói quá. Sự tiện lợi giải phóng thời gian và sự chú ý. Câu hỏi thật là ta làm gì với phần được giải phóng.\n- Mới lạ không phải lúc nào cũng tốt hơn: mới lạ liên tục (những newsfeed vô tận) có thể khiến điều quen thuộc càng nhạt hơn.\n\n## Thử ngay\n- **Mỗi tuần một \"ma sát có chủ đích\"**: làm một việc theo cách chậm: nấu từ đầu, đi bộ không cần bản đồ, tự sửa một món đồ, viết tay một lời nhắn.\n- **Mỗi tháng học một kỹ năng nhỏ mới**, vừa đủ để thấy mình lại là người mới bắt đầu.\n- **Thay đổi nhẹ thói quen**: một lộ trình mới, một thứ tự mới, một người cùng làm mới cho cùng một việc. Những bất ngờ nhỏ giữ cho điều quen thuộc còn sống.",
+        "stat": "67%",
+        "statLabel": "đàn ông trong một nghiên cứu tự chích điện mình còn hơn ngồi 15 phút không làm gì"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-map",
+      "parent": "mh-t-storms",
+      "order": 68,
+      "color": "",
+      "related": [
+        "vs-whybrain",
+        "psy-spotlight"
+      ],
+      "sources": [
+        {
+          "label": "WHO (2022), World mental health report",
+          "url": "https://www.who.int/publications/i/item/9789240049338"
+        },
+        {
+          "label": "WHO: Mental disorders fact sheet",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-disorders"
+        }
+      ],
+      "en": {
+        "title": "A map of the inner weather",
+        "tease": "How common is struggling, really?",
+        "key": "About one in eight people worldwide lives with a mental health condition. The most common are anxiety and depression, and most are treatable.",
+        "body": "## The idea\nThe World Health Organization estimates that in 2019, about **970 million people**, one in eight, were living with a mental disorder. Anxiety disorders (around 300 million) and depression (around 280 million) were the most common.\n\n## In your day\n- In a room of 30 colleagues, statistically three or four are dealing with something right now, often silently.\n- \"I'm fine, just tired\" is one of the most common phrases people use to hide a hard time.\n\n## The main families\n- **Anxiety-related**: generalised anxiety, panic, social anxiety, phobias.\n- **Mood**: depression, and bipolar disorder (cycles of low and very high mood).\n- **Trauma-related**: such as post-traumatic stress disorder.\n- **Obsessive-compulsive**: unwanted intrusive thoughts and rituals to relieve them.\n- **Neurodevelopmental**: such as ADHD and autism, which are differences in how a brain develops rather than illnesses that come and go.\n- **Psychotic disorders**, **eating disorders** and **substance use disorders**.\n\n## Why the line is blurry\nEveryone feels anxious or low sometimes. A condition is usually defined by **how long** it lasts, **how intense** it is, and **how much it interferes** with work, relationships and daily life. That line is drawn by trained professionals for good reason, so reading a list is not a diagnosis.\n\n## But wait\nLabels can help people find the right treatment and feel less alone. They can also stick too tightly. A diagnosis describes a pattern you are going through, not who you are.\n\n## If you need help now\nThis is general information, not a diagnosis. If you are struggling, talk to a doctor or someone you trust. If you or someone else is in danger, contact your local emergency number. **findahelpline.com** lists free, confidential support lines by country.",
+        "stat": "1 in 8",
+        "statLabel": "people worldwide were living with a mental disorder in 2019 (WHO)"
+      },
+      "vi": {
+        "title": "Bản đồ thời tiết bên trong",
+        "tease": "Việc chật vật thực ra phổ biến đến mức nào?",
+        "key": "Khoảng một trong tám người trên thế giới sống với một tình trạng sức khỏe tâm thần. Phổ biến nhất là lo âu và trầm cảm, và phần lớn có thể điều trị.",
+        "body": "## Ý tưởng\nTổ chức Y tế Thế giới ước tính năm 2019, khoảng **970 triệu người**, cứ tám người thì có một, sống với một rối loạn tâm thần. Rối loạn lo âu (khoảng 300 triệu) và trầm cảm (khoảng 280 triệu) là phổ biến nhất.\n\n## Trong đời thường\n- Trong một phòng 30 đồng nghiệp, theo thống kê có ba bốn người đang đối mặt với điều gì đó ngay lúc này, thường trong im lặng.\n- \"Mình ổn, chỉ hơi mệt\" là một trong những câu phổ biến nhất người ta dùng để giấu một giai đoạn khó khăn.\n\n## Các nhóm chính\n- **Liên quan lo âu**: lo âu lan tỏa, hoảng sợ, lo âu xã hội, ám ảnh sợ.\n- **Khí sắc**: trầm cảm, và rối loạn lưỡng cực (chu kỳ khí sắc thấp và rất cao).\n- **Liên quan sang chấn**: như rối loạn căng thẳng sau sang chấn.\n- **Ám ảnh cưỡng chế**: những ý nghĩ xâm nhập không mong muốn và các nghi thức để giải tỏa chúng.\n- **Phát triển thần kinh**: như ADHD và tự kỷ, là những khác biệt trong cách một bộ não phát triển hơn là bệnh đến rồi đi.\n- **Rối loạn loạn thần**, **rối loạn ăn uống** và **rối loạn sử dụng chất**.\n\n## Vì sao ranh giới mờ\nAi cũng có lúc lo lắng hay buồn bã. Một tình trạng thường được xác định bởi **kéo dài bao lâu**, **dữ dội đến đâu**, và **ảnh hưởng bao nhiêu** tới công việc, các mối quan hệ và sinh hoạt hằng ngày. Ranh giới đó do chuyên gia được đào tạo vạch ra, và có lý do chính đáng, nên đọc một danh sách không phải là chẩn đoán.\n\n## Nhưng khoan đã\nNhãn gọi có thể giúp người ta tìm đúng cách điều trị và thấy mình bớt cô đơn. Chúng cũng có thể dính quá chặt. Một chẩn đoán mô tả một khuôn mẫu bạn đang trải qua, không phải con người bạn.\n\n## Nếu bạn cần giúp đỡ ngay\nĐây là thông tin chung, không phải chẩn đoán. Nếu bạn đang gặp khó khăn, hãy nói chuyện với bác sĩ hoặc một người bạn tin tưởng. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy gọi số khẩn cấp tại địa phương (ở Việt Nam: 115). **findahelpline.com** liệt kê các đường dây hỗ trợ miễn phí, bảo mật theo từng quốc gia.",
+        "stat": "1 / 8",
+        "statLabel": "người trên thế giới sống với một rối loạn tâm thần năm 2019 (WHO)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-anxiety",
+      "parent": "mh-t-storms",
+      "order": 69,
+      "color": "",
+      "related": [
+        "vs-whybrain",
+        "hb-scroll",
+        "psy-spotlight"
+      ],
+      "sources": [
+        {
+          "label": "Balban et al. (2023), Brief structured respiration practices enhance mood and reduce physiological arousal, Cell Reports Medicine",
+          "url": "https://doi.org/10.1016/j.xcrm.2022.100895"
+        },
+        {
+          "label": "NHS: Generalised anxiety disorder",
+          "url": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder/overview/"
+        }
+      ],
+      "en": {
+        "title": "Anxiety: the alarm that won't switch off",
+        "tease": "Why does the body panic when nothing is wrong?",
+        "key": "Anxiety is the brain's threat alarm firing for dangers that are unlikely or not there. Avoiding the trigger feels like relief but teaches the alarm it was right.",
+        "body": "## How it feels\nA racing heart, tight chest, shallow breathing. A mind full of \"what if…\". Trouble sleeping, irritability, feeling on edge. In a panic attack, the body can feel like it is having a heart attack, even when it's completely safe.\n\n## In your day\n- The Sunday-evening dread before a work week, multiplied and lasting all week.\n- Rehearsing a phone call ten times, then not making it.\n- Feeling everyone in the room is judging you (see the spotlight effect).\n\n## Why it happens\nYour brain is a **prediction machine**, and anxiety is prediction tilted towards danger. The threat system (including the amygdala) is designed to have false alarms rather than miss a real threat. In anxiety disorders, the alarm is set too sensitive. The trap is **avoidance**: each time you avoid the feared situation, anxiety drops, and the brain learns \"avoiding kept me safe\", so the alarm gets louder next time.\n\n## What helps\n- **Cognitive behavioural therapy (CBT)**, especially gradual **exposure**: facing feared situations step by step until the alarm recalibrates. It is one of the best-supported treatments.\n- **Slow breathing with long exhales**. In a 2023 study, five minutes a day of \"cyclic sighing\" (two inhales through the nose, one long exhale) improved mood and reduced anxiety more than a matched mindfulness practice.\n- Regular exercise, enough sleep, and less caffeine.\n- Medication, prescribed by a doctor, for some people.\n\n## But wait\nSome anxiety is useful: it sharpens you before an exam. The goal is not zero anxiety but an alarm that matches reality.\n\n## If you need help now\nThis is general information, not a diagnosis. If you are struggling, talk to a doctor or someone you trust. If you or someone else is in danger, contact your local emergency number. **findahelpline.com** lists free, confidential support lines by country.",
+        "stat": "~300 million",
+        "statLabel": "people live with an anxiety disorder worldwide"
+      },
+      "vi": {
+        "title": "Lo âu: chiếc chuông báo không tắt",
+        "tease": "Vì sao cơ thể hoảng loạn khi chẳng có gì sai?",
+        "key": "Lo âu là chuông báo mối nguy của não reo lên vì những nguy hiểm không chắc xảy ra hoặc không có thật. Né tránh tác nhân có cảm giác nhẹ nhõm nhưng dạy cho chuông báo rằng nó đã đúng.",
+        "body": "## Cảm giác thế nào\nTim đập nhanh, ngực thắt lại, thở nông. Đầu óc đầy những \"lỡ như…\". Khó ngủ, dễ cáu, luôn bồn chồn. Trong cơn hoảng sợ, cơ thể có thể như đang lên cơn đau tim, dù hoàn toàn an toàn.\n\n## Trong đời thường\n- Nỗi sợ tối Chủ nhật trước một tuần làm việc, nhân lên và kéo dài cả tuần.\n- Tập dượt một cuộc gọi mười lần, rồi không gọi.\n- Cảm thấy mọi người trong phòng đang đánh giá mình (xem hiệu ứng đèn sân khấu).\n\n## Vì sao nó xảy ra\nNão bạn là một **cỗ máy dự đoán**, và lo âu là dự đoán bị nghiêng về phía nguy hiểm. Hệ thống phát hiện mối nguy (bao gồm hạch hạnh nhân) được thiết kế để thà báo nhầm còn hơn bỏ sót mối nguy thật. Trong rối loạn lo âu, chuông báo được đặt quá nhạy. Cái bẫy là **né tránh**: mỗi lần bạn né tình huống đáng sợ, lo âu giảm, và não học được \"né tránh giữ mình an toàn\", nên lần sau chuông reo to hơn.\n\n## Điều giúp ích\n- **Liệu pháp nhận thức hành vi (CBT)**, đặc biệt là **phơi nhiễm** từng bước: đối mặt với tình huống đáng sợ dần dần cho tới khi chuông báo được hiệu chỉnh lại. Đây là một trong những phương pháp điều trị có nhiều bằng chứng nhất.\n- **Thở chậm với hơi thở ra dài**. Trong một nghiên cứu năm 2023, năm phút mỗi ngày \"thở dài theo chu kỳ\" (hít vào hai lần bằng mũi, thở ra một hơi dài) cải thiện tâm trạng và giảm lo âu nhiều hơn một bài thiền chánh niệm tương đương.\n- Vận động đều đặn, ngủ đủ, và bớt cà phê.\n- Thuốc, do bác sĩ kê, với một số người.\n\n## Nhưng khoan đã\nMột chút lo âu có ích: nó giúp bạn tỉnh táo trước kỳ thi. Mục tiêu không phải là không lo âu, mà là một chuông báo khớp với thực tế.\n\n## Nếu bạn cần giúp đỡ ngay\nĐây là thông tin chung, không phải chẩn đoán. Nếu bạn đang gặp khó khăn, hãy nói chuyện với bác sĩ hoặc một người bạn tin tưởng. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy gọi số khẩn cấp tại địa phương (ở Việt Nam: 115). **findahelpline.com** liệt kê các đường dây hỗ trợ miễn phí, bảo mật theo từng quốc gia.",
+        "stat": "~300 triệu",
+        "statLabel": "người trên thế giới sống với rối loạn lo âu"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-trauma",
+      "parent": "mh-anxiety",
+      "order": 70,
+      "color": "",
+      "related": [
+        "ai-recon",
+        "mys-dream"
+      ],
+      "sources": [
+        {
+          "label": "Kessler et al. (2017), Trauma and PTSD in the WHO World Mental Health Surveys, European Journal of Psychotraumatology",
+          "url": "https://doi.org/10.1080/20008198.2017.1353383"
+        },
+        {
+          "label": "NICE (2018), Post-traumatic stress disorder guideline NG116",
+          "url": "https://www.nice.org.uk/guidance/ng116"
+        }
+      ],
+      "en": {
+        "title": "When the past stays present",
+        "tease": "Why do some memories feel like they're happening again?",
+        "key": "Most people face at least one traumatic event in life, and most recover naturally. For some, the memory stays 'live', and that can be treated.",
+        "body": "## The idea\nA large WHO survey across 24 countries found that about **70%** of people experience at least one traumatic event in their lives. Only around **5.6%** of those exposed go on to develop post-traumatic stress disorder. **Recovery is the most common outcome.**\n\n## How PTSD feels\nThe memory doesn't feel like the past. It intrudes as flashbacks or nightmares, as if it is happening now. People avoid reminders, feel constantly on guard, startle easily, and may feel numb or cut off from others.\n\n## In your day\n- A car backfires and a veteran's body reacts before their mind does.\n- Someone who survived an accident avoids that road for years, adding twenty minutes to every journey.\n\n## Why it happens\nUnder extreme stress, a memory may be stored with its full emotional and physical charge but without its \"timestamp\", so the brain treats reminders as present danger. Avoidance then prevents the memory from being updated as \"over\".\n\n## What helps\nTrauma-focused therapies, such as trauma-focused CBT and EMDR, have strong evidence. They help process the memory safely so it can finally be filed as past. Support from others in the weeks after a trauma is also protective.\n\n## But wait\nForcing people to talk about a trauma right after it happened, through mandatory \"debriefing\", has not been shown to help and may harm some people. Support should follow the person's pace.\n\n## If you need help now\nThis is general information, not a diagnosis. If you are struggling, talk to a doctor or someone you trust. If you or someone else is in danger, contact your local emergency number. **findahelpline.com** lists free, confidential support lines by country.",
+        "stat": "70% vs 5.6%",
+        "statLabel": "people who experience trauma in life, vs trauma-exposed people who develop PTSD"
+      },
+      "vi": {
+        "title": "Khi quá khứ vẫn còn hiện tại",
+        "tease": "Vì sao có những ký ức như đang xảy ra lần nữa?",
+        "key": "Phần lớn mọi người gặp ít nhất một sự kiện sang chấn trong đời, và phần lớn tự hồi phục. Với một số người, ký ức vẫn 'còn sống', và điều đó có thể điều trị.",
+        "body": "## Ý tưởng\nMột khảo sát lớn của WHO tại 24 quốc gia cho thấy khoảng **70%** mọi người trải qua ít nhất một sự kiện sang chấn trong đời. Chỉ khoảng **5,6%** trong số đó mắc rối loạn căng thẳng sau sang chấn (PTSD). **Hồi phục là kết quả phổ biến nhất.**\n\n## PTSD cảm giác thế nào\nKý ức không có cảm giác là quá khứ. Nó xâm nhập dưới dạng hồi tưởng hay ác mộng, như thể đang xảy ra lúc này. Người ta né tránh những gì gợi nhớ, luôn cảnh giác, dễ giật mình, và có thể thấy tê liệt hay xa cách với người khác.\n\n## Trong đời thường\n- Một tiếng nổ lốp xe và cơ thể một cựu chiến binh phản ứng trước cả tâm trí.\n- Một người sống sót sau tai nạn né con đường đó nhiều năm, thêm hai mươi phút vào mỗi chuyến đi.\n\n## Vì sao nó xảy ra\nDưới căng thẳng tột độ, một ký ức có thể được lưu với toàn bộ sức nặng cảm xúc và cơ thể nhưng thiếu \"dấu thời gian\", nên não coi những thứ gợi nhớ là nguy hiểm hiện tại. Né tránh sau đó ngăn ký ức được cập nhật thành \"đã qua\".\n\n## Điều giúp ích\nCác liệu pháp tập trung vào sang chấn, như CBT tập trung sang chấn và EMDR, có bằng chứng mạnh. Chúng giúp xử lý ký ức một cách an toàn để cuối cùng nó được xếp vào quá khứ. Sự hỗ trợ từ người khác trong những tuần sau sang chấn cũng có tác dụng bảo vệ.\n\n## Nhưng khoan đã\nÉp người ta kể về sang chấn ngay sau khi nó xảy ra, qua những buổi \"giải tỏa\" bắt buộc, chưa được chứng minh là có ích và có thể gây hại cho một số người. Sự hỗ trợ nên theo nhịp độ của người đó.\n\n## Nếu bạn cần giúp đỡ ngay\nĐây là thông tin chung, không phải chẩn đoán. Nếu bạn đang gặp khó khăn, hãy nói chuyện với bác sĩ hoặc một người bạn tin tưởng. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy gọi số khẩn cấp tại địa phương (ở Việt Nam: 115). **findahelpline.com** liệt kê các đường dây hỗ trợ miễn phí, bảo mật theo từng quốc gia.",
+        "stat": "70% so với 5,6%",
+        "statLabel": "người trải qua sang chấn trong đời, so với số người từng trải qua sang chấn mắc PTSD"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-depression",
+      "parent": "mh-t-storms",
+      "order": 71,
+      "color": "",
+      "related": [
+        "hb-want",
+        "mh-tools"
+      ],
+      "sources": [
+        {
+          "label": "Richards et al. (2016), Cost and Outcome of Behavioural Activation versus CBT for depression (COBRA), The Lancet",
+          "url": "https://doi.org/10.1016/S0140-6736(16)31140-0"
+        },
+        {
+          "label": "Noetel et al. (2024), Effect of exercise for depression, BMJ",
+          "url": "https://doi.org/10.1136/bmj-2023-075847"
+        }
+      ],
+      "en": {
+        "title": "Depression: when the colour drains",
+        "tease": "Why is depression not the same as sadness?",
+        "key": "Depression is often less like sadness and more like the colour draining out of life. Waiting to feel motivated rarely works. Small actions come first.",
+        "body": "## How it feels\nNot only sadness: often **numbness**. Things that used to bring joy feel flat (this is called anhedonia). Energy drops, sleep and appetite change, thinking slows, and the mind fills with harsh thoughts like \"I'm a burden\" or \"nothing will change\". It can be physically exhausting.\n\n## In your day\n- Leaving messages unanswered for weeks, not out of rudeness but because replying feels like climbing a mountain.\n- Watching friends laugh at something you'd usually love, and feeling nothing.\n\n## Why it happens\nThere is no single cause. Genes, stress, loss, isolation, illness, and changes in sleep and the body all play a part. One useful lens: depression disrupts the **wanting** system. The brain stops predicting that effort will be rewarded, so nothing seems worth starting, which then removes the very experiences that could lift mood.\n\n## What helps\n- **Behavioural activation**: scheduling small, valued activities *before* motivation arrives. A major 2016 trial (COBRA, in *The Lancet*) found it as effective as CBT.\n- **Exercise**: a 2024 *BMJ* review of 218 trials found walking, jogging, yoga and strength training all reduced depression symptoms.\n- **Therapy and medication**, guided by professionals, often combined.\n- **Connection**: one honest conversation can lighten more than days of thinking alone.\n\n## But wait\nDepression is not a choice or a character flaw, and \"just think positive\" doesn't work. It is a health condition that deserves the same seriousness as any other.\n\n## If you need help now\nThis is general information, not a diagnosis. If you are struggling, talk to a doctor or someone you trust. If you or someone else is in danger, contact your local emergency number. **findahelpline.com** lists free, confidential support lines by country.",
+        "stat": "Action first",
+        "statLabel": "in depression, motivation tends to follow action, not the other way round"
+      },
+      "vi": {
+        "title": "Trầm cảm: khi màu sắc phai đi",
+        "tease": "Vì sao trầm cảm không giống với buồn?",
+        "key": "Trầm cảm thường ít giống nỗi buồn mà giống như màu sắc rút khỏi cuộc sống. Chờ có động lực hiếm khi hiệu quả. Hành động nhỏ đến trước.",
+        "body": "## Cảm giác thế nào\nKhông chỉ buồn: thường là **tê liệt cảm xúc**. Những thứ từng mang lại niềm vui trở nên nhạt nhẽo (gọi là mất khoái cảm). Năng lượng giảm, giấc ngủ và ăn uống thay đổi, suy nghĩ chậm lại, và đầu óc đầy những ý nghĩ khắc nghiệt như \"mình là gánh nặng\" hay \"chẳng gì thay đổi được\". Nó có thể khiến cơ thể kiệt sức.\n\n## Trong đời thường\n- Để tin nhắn không trả lời nhiều tuần, không phải vì bất lịch sự mà vì trả lời giống như leo núi.\n- Nhìn bạn bè cười vì điều bạn thường rất thích, và chẳng cảm thấy gì.\n\n## Vì sao nó xảy ra\nKhông có một nguyên nhân duy nhất. Gen, căng thẳng, mất mát, cô lập, bệnh tật, thay đổi giấc ngủ và cơ thể đều góp phần. Một lăng kính hữu ích: trầm cảm làm rối loạn hệ thống **muốn**. Não thôi dự đoán rằng nỗ lực sẽ được đền đáp, nên chẳng có gì đáng bắt đầu, và điều đó lại lấy đi chính những trải nghiệm có thể nâng tâm trạng lên.\n\n## Điều giúp ích\n- **Kích hoạt hành vi**: lên lịch những hoạt động nhỏ, có giá trị *trước khi* động lực tới. Một thử nghiệm lớn năm 2016 (COBRA, trên *The Lancet*) cho thấy nó hiệu quả ngang CBT.\n- **Vận động**: một tổng quan năm 2024 trên *BMJ* gồm 218 thử nghiệm cho thấy đi bộ, chạy bộ, yoga và tập sức mạnh đều giảm triệu chứng trầm cảm.\n- **Trị liệu và thuốc**, do chuyên gia hướng dẫn, thường kết hợp.\n- **Kết nối**: một cuộc trò chuyện thành thật có thể làm nhẹ lòng hơn nhiều ngày suy nghĩ một mình.\n\n## Nhưng khoan đã\nTrầm cảm không phải là lựa chọn hay khiếm khuyết tính cách, và \"cứ nghĩ tích cực lên\" không hiệu quả. Nó là một tình trạng sức khỏe đáng được nghiêm túc như mọi tình trạng khác.\n\n## Nếu bạn cần giúp đỡ ngay\nĐây là thông tin chung, không phải chẩn đoán. Nếu bạn đang gặp khó khăn, hãy nói chuyện với bác sĩ hoặc một người bạn tin tưởng. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy gọi số khẩn cấp tại địa phương (ở Việt Nam: 115). **findahelpline.com** liệt kê các đường dây hỗ trợ miễn phí, bảo mật theo từng quốc gia.",
+        "stat": "Hành động trước",
+        "statLabel": "trong trầm cảm, động lực thường đến sau hành động, không phải ngược lại"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-burnout",
+      "parent": "mh-t-storms",
+      "order": 72,
+      "color": "",
+      "related": [
+        "psy-fatigue",
+        "psy-willpower"
+      ],
+      "sources": [
+        {
+          "label": "WHO (2019), Burn-out an 'occupational phenomenon'",
+          "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases"
+        },
+        {
+          "label": "Maslach & Leiter (2016), Understanding the burnout experience, World Psychiatry",
+          "url": "https://doi.org/10.1002/wps.20311"
+        }
+      ],
+      "en": {
+        "title": "Burnout is not weakness",
+        "tease": "When does tiredness become something else?",
+        "key": "Burnout is exhaustion, distance from your work, and feeling ineffective, caused by chronic work stress that hasn't been managed. It's a signal about the situation, not just the person.",
+        "body": "## The idea\nIn 2019 the WHO included burnout in its classification of diseases, not as a medical condition but as an **occupational phenomenon** resulting from chronic workplace stress that has not been successfully managed. It has three parts: **exhaustion**, **mental distance or cynicism** about your job, and **reduced professional effectiveness**.\n\n## How it feels\nA weekend no longer restores you. You dread opening your laptop. Work that once mattered feels pointless, and you care less about the people it serves. You work longer but achieve less.\n\n## In your day\n- The colleague who used to bring ideas to every meeting and now says \"whatever works\".\n- Sunday afternoon already feels like Monday.\n\n## Why it happens\nResearch by Christina Maslach and Michael Leiter points to six mismatches between people and their work: **workload**, **control**, **reward**, **community**, **fairness**, and **values**. Burnout grows where several of these stay out of balance for a long time. That's why yoga classes alone rarely fix it.\n\n## What helps\n- Name the mismatch: is it too much work, too little control, or a values conflict?\n- Recovery that truly detaches: time when work is not checked at all.\n- Conversations with managers about load and priorities. Organisations that fix workload and fairness see less burnout.\n- If exhaustion is deep, low mood persists, or sleep is broken, see a doctor: burnout and depression can overlap.\n\n## But wait\nBurnout is not an official medical diagnosis, and definitions vary between countries. The label matters less than taking the signals seriously.",
+        "stat": "3 signs",
+        "statLabel": "exhaustion, mental distance or cynicism, and reduced effectiveness (WHO ICD-11)"
+      },
+      "vi": {
+        "title": "Kiệt sức không phải yếu đuối",
+        "tease": "Khi nào mệt mỏi trở thành điều gì đó khác?",
+        "key": "Kiệt sức (burnout) là cạn năng lượng, xa cách với công việc, và cảm thấy mình kém hiệu quả, do căng thẳng công việc kéo dài chưa được kiểm soát. Nó là tín hiệu về hoàn cảnh, không chỉ về con người.",
+        "body": "## Ý tưởng\nNăm 2019, WHO đưa kiệt sức vào bảng phân loại bệnh, không phải như một bệnh lý mà là một **hiện tượng nghề nghiệp** do căng thẳng công việc kéo dài chưa được kiểm soát thành công. Nó có ba phần: **cạn kiệt năng lượng**, **xa cách hoặc hoài nghi** về công việc, và **giảm hiệu quả chuyên môn**.\n\n## Cảm giác thế nào\nCuối tuần không còn giúp bạn hồi phục. Bạn sợ mở laptop. Công việc từng có ý nghĩa giờ thấy vô nghĩa, và bạn bớt quan tâm tới những người nó phục vụ. Bạn làm lâu hơn mà đạt được ít hơn.\n\n## Trong đời thường\n- Người đồng nghiệp từng mang ý tưởng tới mọi cuộc họp giờ chỉ nói \"sao cũng được\".\n- Chiều Chủ nhật đã có cảm giác như thứ Hai.\n\n## Vì sao nó xảy ra\nNghiên cứu của Christina Maslach và Michael Leiter chỉ ra sáu điểm lệch giữa con người và công việc: **khối lượng**, **quyền kiểm soát**, **sự ghi nhận**, **cộng đồng**, **sự công bằng**, và **giá trị**. Kiệt sức lớn lên khi vài điểm trong số này mất cân bằng trong thời gian dài. Vì thế chỉ đi tập yoga hiếm khi giải quyết được.\n\n## Điều giúp ích\n- Gọi tên điểm lệch: quá nhiều việc, quá ít quyền kiểm soát, hay xung đột giá trị?\n- Phục hồi thật sự tách rời: khoảng thời gian hoàn toàn không xem việc.\n- Trao đổi với quản lý về khối lượng và ưu tiên. Những tổ chức sửa được khối lượng và sự công bằng thấy ít kiệt sức hơn.\n- Nếu kiệt quệ sâu, tâm trạng thấp kéo dài, hay giấc ngủ rối loạn, hãy gặp bác sĩ: kiệt sức và trầm cảm có thể chồng lấn.\n\n## Nhưng khoan đã\nKiệt sức không phải chẩn đoán y khoa chính thức, và định nghĩa khác nhau giữa các nước. Cái nhãn ít quan trọng hơn việc nghiêm túc với các tín hiệu.",
+        "stat": "3 dấu hiệu",
+        "statLabel": "cạn kiệt năng lượng, xa cách hay hoài nghi về tinh thần, và giảm hiệu quả (WHO ICD-11)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-adhd",
+      "parent": "mh-t-storms",
+      "order": 73,
+      "color": "",
+      "related": [
+        "psy-attention",
+        "hb-bits",
+        "hb-want"
+      ],
+      "sources": [
+        {
+          "label": "Song et al. (2021), The prevalence of adult ADHD: a global systematic review and meta-analysis, Journal of Global Health",
+          "url": "https://doi.org/10.7189/jogh.11.04009"
+        },
+        {
+          "label": "NHS: ADHD in adults",
+          "url": "https://www.nhs.uk/conditions/attention-deficit-hyperactivity-disorder-adhd/"
+        }
+      ],
+      "en": {
+        "title": "ADHD: attention that steers differently",
+        "tease": "Is ADHD a lack of attention, or something else?",
+        "key": "ADHD is less a lack of attention than difficulty regulating it: hard to start boring tasks, easy to hyperfocus on interesting ones. Around 2–3% of adults have persistent ADHD.",
+        "body": "## The idea\nAttention-deficit/hyperactivity disorder is a **neurodevelopmental** condition: a difference in how the brain develops that usually starts in childhood and often continues into adulthood. A 2021 review estimated about **2.6%** of adults have persistent ADHD.\n\n## How it feels\nNot a shortage of attention but trouble **steering** it. Boring tasks feel physically hard to start, even important ones. Interesting tasks can swallow hours (hyperfocus). Time feels like \"now\" or \"not now\". Keys, deadlines and appointments slip away. Many adults describe a lifetime of being called lazy when they were trying very hard.\n\n## In your day\n- Cleaning the whole kitchen to avoid one five-minute email.\n- Starting three projects with real excitement and finishing none.\n\n## Why it happens\nADHD is strongly heritable. It involves differences in brain networks that handle motivation, timing and self-regulation, including dopamine signalling. The brain responds strongly to interest, novelty and urgency, and weakly to \"should\".\n\n## What helps\n- A professional assessment, then a mix of approaches: medication works well for many people; coaching and CBT adapted for ADHD help with organisation.\n- **Make it external**: visible timers, calendars with alarms, lists on paper.\n- **Body doubling**: working alongside someone else, even on a video call.\n- Make tasks interesting or urgent: tiny deadlines, music, novelty.\n\n## But wait\nEveryone loses focus sometimes, especially with phones everywhere. ADHD is diagnosed only when difficulties are persistent, start early, and affect several areas of life. Online quizzes can't tell the difference.",
+        "stat": "~2.6%",
+        "statLabel": "of adults worldwide have persistent ADHD, by one large estimate"
+      },
+      "vi": {
+        "title": "ADHD: sự chú ý lái theo cách khác",
+        "tease": "ADHD là thiếu chú ý, hay là điều gì khác?",
+        "key": "ADHD ít là thiếu chú ý mà là khó điều chỉnh nó: khó bắt đầu việc nhàm chán, dễ siêu tập trung vào việc thú vị. Khoảng 2–3% người lớn có ADHD kéo dài.",
+        "body": "## Ý tưởng\nRối loạn tăng động giảm chú ý (ADHD) là một tình trạng **phát triển thần kinh**: một khác biệt trong cách não phát triển, thường bắt đầu từ thời thơ ấu và hay kéo dài tới tuổi trưởng thành. Một tổng quan năm 2021 ước tính khoảng **2,6%** người lớn có ADHD kéo dài.\n\n## Cảm giác thế nào\nKhông phải thiếu chú ý mà là khó **lái** nó. Việc nhàm chán khó bắt đầu như thể khó về thể chất, kể cả việc quan trọng. Việc thú vị có thể nuốt trọn hàng giờ (siêu tập trung). Thời gian chỉ có \"bây giờ\" và \"không phải bây giờ\". Chìa khóa, hạn chót và lịch hẹn cứ tuột mất. Nhiều người lớn kể rằng cả đời bị gọi là lười trong khi họ đã cố gắng rất nhiều.\n\n## Trong đời thường\n- Dọn cả căn bếp để né một email mất năm phút.\n- Bắt đầu ba dự án với hứng khởi thật sự và chẳng xong cái nào.\n\n## Vì sao nó xảy ra\nADHD có tính di truyền cao. Nó liên quan tới khác biệt ở các mạng lưới não xử lý động lực, thời gian và tự điều chỉnh, bao gồm cả tín hiệu dopamine. Não phản ứng mạnh với hứng thú, mới lạ và gấp gáp, và yếu với chữ \"nên\".\n\n## Điều giúp ích\n- Một đánh giá chuyên môn, rồi kết hợp các cách: thuốc hiệu quả với nhiều người; coaching và CBT điều chỉnh cho ADHD giúp tổ chức công việc.\n- **Đưa ra bên ngoài**: đồng hồ hẹn giờ nhìn thấy được, lịch có báo thức, danh sách trên giấy.\n- **Làm việc có người bên cạnh** (body doubling): làm cùng một người khác, kể cả qua cuộc gọi video.\n- Làm cho việc trở nên thú vị hoặc gấp: hạn chót tí hon, âm nhạc, sự mới lạ.\n\n## Nhưng khoan đã\nAi cũng có lúc mất tập trung, nhất là khi điện thoại ở khắp nơi. ADHD chỉ được chẩn đoán khi khó khăn kéo dài, bắt đầu sớm, và ảnh hưởng tới nhiều mặt cuộc sống. Bài trắc nghiệm trên mạng không phân biệt được điều đó.",
+        "stat": "~2,6%",
+        "statLabel": "người lớn trên thế giới có ADHD kéo dài, theo một ước tính lớn"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-t-shelter",
+      "parent": "mh",
+      "order": 65,
+      "color": "",
+      "related": [],
+      "sources": [],
+      "en": {
+        "title": "Shelter",
+        "tease": "What helps, and when to get help",
+        "key": "What you can do today, what to say to a friend, and when it's time for a professional.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "vi": {
+        "title": "Nơi trú ẩn",
+        "tease": "Điều gì giúp ích, và khi nào cần tìm trợ giúp",
+        "key": "Những gì bạn làm được hôm nay, những gì nên nói với một người bạn, và khi nào là lúc gặp chuyên gia.",
+        "body": "",
+        "stat": "",
+        "statLabel": ""
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-tools",
+      "parent": "mh-t-shelter",
+      "order": 74,
+      "color": "",
+      "related": [
+        "hb-habit",
+        "psy-sleep",
+        "mh-depression"
+      ],
+      "sources": [
+        {
+          "label": "Lieberman et al. (2007), Putting feelings into words, Psychological Science",
+          "url": "https://doi.org/10.1111/j.1467-9280.2007.01916.x"
+        },
+        {
+          "label": "WHO: Mental health, strengthening our response",
+          "url": "https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response"
+        }
+      ],
+      "en": {
+        "title": "First aid for your own mind",
+        "tease": "What can you do today, in ten minutes?",
+        "key": "Small, boring basics change brain chemistry more than you'd think: sleep, movement, light, connection, and naming what you feel.",
+        "body": "## The idea\nProfessional care matters for serious difficulties. But everyone can practise **mental first aid**: simple actions that lower stress and protect mood, the way washing hands protects the body.\n\n## In your day\n- A ten-minute walk after a stressful call lowers the tension more than another coffee.\n- Saying \"I'm anxious about tomorrow\" out loud to a friend makes it feel smaller.\n\n## Five basics with evidence\n- **Name the feeling.** In a brain-imaging study, simply labelling an emotional image (\"angry\") reduced activity in the amygdala (Lieberman et al., 2007). Words act like a brake.\n- **Move.** Even walking counts. Exercise has robust effects on mood.\n- **Protect sleep.** Regular wake-up times and less screen time late at night. Poor sleep amplifies every emotion.\n- **Connect.** A short real conversation beats hours of scrolling. Loneliness is a stressor in its own right.\n- **Ground yourself.** When anxiety spikes, notice 5 things you can see, 4 you can hear, 3 you can touch, 2 you can smell, 1 you can taste. It pulls attention back to now.\n\n## Why it works\nMost of these tell the body's threat system that you are safe, and give the prediction machine new, calmer data.\n\n## But wait\nThese are supports, not cures. If you've tried the basics for a few weeks and still feel stuck, that is not failure; it is information that more help is needed.\n\n## If you need help now\nThis is general information, not a diagnosis. If you are struggling, talk to a doctor or someone you trust. If you or someone else is in danger, contact your local emergency number. **findahelpline.com** lists free, confidential support lines by country.",
+        "stat": "Name it",
+        "statLabel": "putting a feeling into words calms the brain's alarm response (affect labelling)"
+      },
+      "vi": {
+        "title": "Sơ cứu cho chính tâm trí bạn",
+        "tease": "Bạn có thể làm gì hôm nay, trong mười phút?",
+        "key": "Những điều cơ bản, nhàm chán thay đổi hóa học não nhiều hơn bạn nghĩ: giấc ngủ, vận động, ánh sáng, kết nối, và gọi tên điều bạn cảm thấy.",
+        "body": "## Ý tưởng\nChăm sóc chuyên môn quan trọng với những khó khăn nghiêm trọng. Nhưng ai cũng có thể tập **sơ cứu tinh thần**: những hành động đơn giản giúp giảm căng thẳng và bảo vệ tâm trạng, giống như rửa tay bảo vệ cơ thể.\n\n## Trong đời thường\n- Mười phút đi bộ sau một cuộc gọi căng thẳng làm dịu hơn thêm một ly cà phê.\n- Nói thành lời \"mình đang lo về ngày mai\" với một người bạn khiến nỗi lo nhỏ lại.\n\n## Năm điều cơ bản có bằng chứng\n- **Gọi tên cảm xúc.** Trong một nghiên cứu chụp não, chỉ việc gán nhãn cho một hình ảnh cảm xúc (\"giận dữ\") đã giảm hoạt động ở hạch hạnh nhân (Lieberman và cộng sự, 2007). Lời nói hoạt động như một chiếc phanh.\n- **Vận động.** Đi bộ cũng tính. Vận động có tác động vững chắc lên tâm trạng.\n- **Bảo vệ giấc ngủ.** Giờ thức dậy đều đặn và ít màn hình về khuya. Ngủ kém khuếch đại mọi cảm xúc.\n- **Kết nối.** Một cuộc trò chuyện thật ngắn ngủi tốt hơn hàng giờ lướt mạng. Cô đơn tự nó là một tác nhân gây căng thẳng.\n- **Neo mình lại.** Khi lo âu dâng lên, hãy để ý 5 thứ bạn thấy, 4 thứ bạn nghe, 3 thứ bạn chạm được, 2 thứ bạn ngửi, 1 thứ bạn nếm. Nó kéo sự chú ý về hiện tại.\n\n## Vì sao nó hiệu quả\nPhần lớn những điều này báo cho hệ thống phát hiện mối nguy của cơ thể rằng bạn an toàn, và cho cỗ máy dự đoán những dữ liệu mới, bình tĩnh hơn.\n\n## Nhưng khoan đã\nĐây là hỗ trợ, không phải chữa trị. Nếu bạn đã thử những điều cơ bản vài tuần mà vẫn thấy mắc kẹt, đó không phải thất bại; đó là thông tin cho thấy cần thêm sự giúp đỡ.\n\n## Nếu bạn cần giúp đỡ ngay\nĐây là thông tin chung, không phải chẩn đoán. Nếu bạn đang gặp khó khăn, hãy nói chuyện với bác sĩ hoặc một người bạn tin tưởng. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy gọi số khẩn cấp tại địa phương (ở Việt Nam: 115). **findahelpline.com** liệt kê các đường dây hỗ trợ miễn phí, bảo mật theo từng quốc gia.",
+        "stat": "Gọi tên nó",
+        "statLabel": "diễn đạt cảm xúc thành lời làm dịu phản ứng báo động của não (gán nhãn cảm xúc)"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-friend",
+      "parent": "mh-tools",
+      "order": 75,
+      "color": "",
+      "related": [
+        "soc-purpose",
+        "psy-bystander"
+      ],
+      "sources": [
+        {
+          "label": "Dazzi et al. (2014), Does asking about suicide induce suicidal ideation? Psychological Medicine",
+          "url": "https://doi.org/10.1017/S0033291714001299"
+        },
+        {
+          "label": "Find A Helpline (international directory)",
+          "url": "https://findahelpline.com"
+        }
+      ],
+      "en": {
+        "title": "How to help someone who is struggling",
+        "tease": "What do you say when a friend is not okay?",
+        "key": "You don't need the right words. Listening without fixing, and asking directly, help more than advice.",
+        "body": "## The idea\nWhen someone we care about is struggling, we often freeze, or rush to fix. What usually helps most is simpler: **being there, listening, and asking honestly.**\n\n## In your day\n- A friend says \"I'm fine\" in a voice that isn't fine. You change the subject because you don't know what to say.\n\n## What helps\n- **Notice and reach out.** \"You've seemed low lately. How are you really?\"\n- **Listen more than you talk.** Reflect back: \"That sounds exhausting.\" Resist offering solutions straight away.\n- **Avoid shrinking it.** \"Others have it worse\" or \"just think positive\" make people feel unheard.\n- **Ask directly if you're worried about their safety.** \"Are you thinking about suicide?\" Research reviews find that asking does not increase risk and can bring relief, because someone finally sees how bad it is.\n- **Help them connect with support**: a doctor, a counsellor, a helpline. Offer to sit with them while they call or book.\n- **Look after yourself too.** You can be a support without being the whole safety net.\n\n## But wait\nIf someone is in immediate danger, don't wait: contact local emergency services, and stay with them if it is safe to do so.\n\n## If you need help now\nThis is general information, not a diagnosis. If you are struggling, talk to a doctor or someone you trust. If you or someone else is in danger, contact your local emergency number. **findahelpline.com** lists free, confidential support lines by country.",
+        "stat": "Ask directly",
+        "statLabel": "asking about suicide does not put the idea in someone's head; it can reduce distress"
+      },
+      "vi": {
+        "title": "Cách giúp một người đang chật vật",
+        "tease": "Bạn nói gì khi một người bạn không ổn?",
+        "key": "Bạn không cần những lời hoàn hảo. Lắng nghe mà không vội sửa, và hỏi thẳng, giúp ích hơn lời khuyên.",
+        "body": "## Ý tưởng\nKhi một người ta thương đang chật vật, ta thường đứng hình, hoặc vội vàng sửa chữa. Điều thường giúp nhất thì đơn giản hơn: **ở bên, lắng nghe, và hỏi thật lòng.**\n\n## Trong đời thường\n- Một người bạn nói \"mình ổn\" bằng giọng không ổn chút nào. Bạn đổi chủ đề vì không biết nói gì.\n\n## Điều giúp ích\n- **Để ý và chủ động hỏi.** \"Dạo này trông bạn có vẻ buồn. Thật ra bạn thế nào?\"\n- **Nghe nhiều hơn nói.** Phản chiếu lại: \"Nghe thật mệt mỏi.\" Kìm lại việc đưa ra giải pháp ngay.\n- **Đừng thu nhỏ nó.** \"Người khác còn khổ hơn\" hay \"cứ nghĩ tích cực lên\" khiến người ta thấy không được lắng nghe.\n- **Hỏi thẳng nếu bạn lo cho sự an toàn của họ.** \"Bạn có đang nghĩ tới chuyện tự tử không?\" Các tổng quan nghiên cứu cho thấy hỏi như vậy không làm tăng nguy cơ và có thể mang lại nhẹ nhõm, vì cuối cùng cũng có người thấy mọi thứ tệ đến mức nào.\n- **Giúp họ kết nối với hỗ trợ**: bác sĩ, chuyên gia tư vấn, đường dây nóng. Đề nghị ngồi cạnh khi họ gọi điện hay đặt lịch.\n- **Chăm sóc cả bản thân.** Bạn có thể là chỗ dựa mà không phải gánh toàn bộ.\n\n## Nhưng khoan đã\nNếu ai đó đang gặp nguy hiểm ngay lập tức, đừng chờ: hãy gọi dịch vụ khẩn cấp tại địa phương, và ở bên họ nếu an toàn.\n\n## Nếu bạn cần giúp đỡ ngay\nĐây là thông tin chung, không phải chẩn đoán. Nếu bạn đang gặp khó khăn, hãy nói chuyện với bác sĩ hoặc một người bạn tin tưởng. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy gọi số khẩn cấp tại địa phương (ở Việt Nam: 115). **findahelpline.com** liệt kê các đường dây hỗ trợ miễn phí, bảo mật theo từng quốc gia.",
+        "stat": "Hỏi thẳng",
+        "statLabel": "hỏi về ý định tự tử không gieo ý nghĩ đó vào đầu ai; nó có thể làm giảm đau khổ"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "id": "mh-help",
+      "parent": "mh-t-shelter",
+      "order": 76,
+      "color": "",
+      "related": [
+        "mh-map"
+      ],
+      "sources": [
+        {
+          "label": "Find A Helpline (international directory)",
+          "url": "https://findahelpline.com"
+        },
+        {
+          "label": "NHS: Mental health services",
+          "url": "https://www.nhs.uk/mental-health/"
+        }
+      ],
+      "en": {
+        "title": "When and how to get help",
+        "tease": "How do you know it's time?",
+        "key": "If it lasts more than two weeks, gets in the way of daily life, or includes thoughts of not wanting to live, it's time to talk to a professional.",
+        "body": "## When to seek help\n- Low mood, anxiety or exhaustion lasting **more than two weeks**.\n- It's interfering with work, study, relationships or self-care.\n- You're using alcohol or other substances to cope.\n- You have thoughts of hurting yourself or not wanting to live. **This one is urgent**: reach out today.\n\n## In your day\n- \"I'll wait until it gets really bad\" is the most common reason people delay, often for years. Earlier help usually means faster recovery.\n\n## Who does what\n- **A general doctor (GP)** is often the first door: they can check physical causes and refer you.\n- **Psychologists and counsellors** provide talking therapies such as CBT.\n- **Psychiatrists** are medical doctors who can diagnose and prescribe medication.\n- **Helplines and peer support** offer someone to talk to quickly, often anonymously.\n\n## Making it easier\n- Write down what you've noticed and for how long before the appointment.\n- It's okay to try another therapist if the first isn't a good fit. The relationship matters.\n- Many workplaces offer free, confidential counselling through employee assistance programmes.\n\n## But wait\nStigma is real, but it's shrinking. Seeing a professional for your mind is the same kind of decision as seeing one for your back: sensible, not dramatic.\n\n## If you need help now\nThis is general information, not a diagnosis. If you are struggling, talk to a doctor or someone you trust. If you or someone else is in danger, contact your local emergency number. **findahelpline.com** lists free, confidential support lines by country.",
+        "stat": "2 weeks",
+        "statLabel": "a common rule of thumb: persistent symptoms for this long deserve a professional opinion"
+      },
+      "vi": {
+        "title": "Khi nào và cách tìm trợ giúp",
+        "tease": "Làm sao biết đã đến lúc?",
+        "key": "Nếu nó kéo dài hơn hai tuần, cản trở cuộc sống hằng ngày, hoặc có ý nghĩ không muốn sống, đã đến lúc nói chuyện với chuyên gia.",
+        "body": "## Khi nào nên tìm trợ giúp\n- Tâm trạng thấp, lo âu hay kiệt sức kéo dài **hơn hai tuần**.\n- Nó đang cản trở công việc, việc học, các mối quan hệ hay việc chăm sóc bản thân.\n- Bạn đang dùng rượu bia hay chất khác để chống chọi.\n- Bạn có ý nghĩ làm hại bản thân hoặc không muốn sống. **Điều này cần làm ngay**: hãy tìm sự giúp đỡ hôm nay.\n\n## Trong đời thường\n- \"Để khi nào tệ hẳn rồi tính\" là lý do phổ biến nhất khiến người ta trì hoãn, thường hàng năm trời. Giúp đỡ sớm hơn thường có nghĩa là hồi phục nhanh hơn.\n\n## Ai làm gì\n- **Bác sĩ đa khoa** thường là cánh cửa đầu tiên: họ có thể kiểm tra nguyên nhân thể chất và giới thiệu bạn đi tiếp.\n- **Nhà tâm lý học và chuyên viên tư vấn** cung cấp các liệu pháp trò chuyện như CBT.\n- **Bác sĩ tâm thần** là bác sĩ y khoa có thể chẩn đoán và kê thuốc.\n- **Đường dây nóng và hỗ trợ đồng đẳng** cho bạn một người để nói chuyện nhanh chóng, thường ẩn danh.\n\n## Làm cho dễ hơn\n- Ghi lại những gì bạn để ý và kéo dài bao lâu trước buổi hẹn.\n- Thử một nhà trị liệu khác nếu người đầu tiên không phù hợp cũng không sao. Mối quan hệ rất quan trọng.\n- Nhiều nơi làm việc có dịch vụ tư vấn miễn phí, bảo mật qua các chương trình hỗ trợ nhân viên.\n\n## Nhưng khoan đã\nKỳ thị là có thật, nhưng đang giảm dần. Gặp chuyên gia vì tâm trí cũng là một quyết định giống như gặp chuyên gia vì đau lưng: hợp lý, không phải làm quá.\n\n## Nếu bạn cần giúp đỡ ngay\nĐây là thông tin chung, không phải chẩn đoán. Nếu bạn đang gặp khó khăn, hãy nói chuyện với bác sĩ hoặc một người bạn tin tưởng. Nếu bạn hoặc ai đó đang gặp nguy hiểm, hãy gọi số khẩn cấp tại địa phương (ở Việt Nam: 115). **findahelpline.com** liệt kê các đường dây hỗ trợ miễn phí, bảo mật theo từng quốc gia.",
+        "stat": "2 tuần",
+        "statLabel": "một quy tắc thường dùng: triệu chứng kéo dài chừng này đáng được chuyên gia xem xét"
+      },
+      "updatedAt": "2026-12-22T00:00:00.000Z"
+    }
+  ]
+}
